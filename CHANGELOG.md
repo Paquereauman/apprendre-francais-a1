@@ -14,6 +14,15 @@ git checkout main            # revenir à la dernière version
 
 ---
 
+## v7.0 — 2026-12-06 — Niveau A2
+
+- Parcours : 12 chapitres A2 après les 17 chapitres A1 (« Nouvelles vies » … « La nature »), d'après `Progression A2.md`.
+- Chaque unité : une fiche vocabulaire (mots + verbes nouveaux) et une fiche grammaire en phrases ; ~490 mots et phrases avec API, chinois, pinyin et voix.
+- Quiz de fin de chapitre A2 corrigés par le serveur (`server/vocab-fr.json`, clés `a2u1` … `a2u12`).
+- Nouveau fichier `data-fr-a2.js` (pris en compte par `export-vocab.js` et `gen-audio-fr.py`) ; cache `jpb-v5`.
+
+---
+
 ## v6.50 — 2026-11-01 — Illustrations : bannière et mascotte baguette
 
 - Accueil : bannière illustrée (la mascotte baguette entre la tour Eiffel et une pagode).
