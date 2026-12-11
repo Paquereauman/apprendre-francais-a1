@@ -14,6 +14,11 @@ git checkout main            # revenir à la dernière version
 
 ---
 
+## v7.1 — 2026-12-11 — Niveau A2 sur sa page, bonnes voix
+
+- **Page A2 à part** : l'accueil ne montre plus que les 17 chapitres A1 ; le bouton 🎓 « Niveau A2 » ouvre une page avec les 12 chapitres A2 et leur progression. Le fil d'Ariane et le retour d'une fiche A2 ramènent à cette page.
+- **Voix A2** : les mots et phrases A2 utilisent la voix Denise, comme l'A1 (l'ancienne table des audios restait en cache, d'où la voix du navigateur) ; cache `jpb-v6`.
+
 ## v7.0 — 2026-12-06 — Niveau A2
 
 - Parcours : 12 chapitres A2 après les 17 chapitres A1 (« Nouvelles vies » … « La nature »), d'après `Progression A2.md`.
