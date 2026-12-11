@@ -14,6 +14,13 @@ git checkout main            # revenir à la dernière version
 
 ---
 
+## v7.6 — 2026-12-11 — Cours en tableaux, nouvelles fiches et images Gemini
+- Cours présentés en tableaux colorés (m. bleu, f. rose, pl. vert) avant chaque exercice.
+- Indices dans les exercices : genre du nom (m., f., pl., voyelle) et sens de l'article (je connais, je ne connais pas, une partie) ; traduction chinoise sous chaque phrase.
+- Nouvelles fiches : les trois articles, ce/cet/cette/ces, notre/votre/leur, accord des adjectifs et couleurs, BANGS (phrases à deux adjectifs), j'aime / je n'aime pas, j'aime + infinitif et faire/jouer, sur/sous/dans, placer l'adverbe, jours et dates, heure, météo, maison, chez le médecin.
+- Fiches illustrées (images Gemini numérotées) : visage, pièces de la maison, fruits et légumes, au restaurant.
+- Exercices de traduction chinois → français (ch. 1, 9, 10).
+
 ## v7.5 — 2026-12-11 — Grammaire dans le Parcours, bouton Prononciation
 - Carte « Grammaire » dans le Parcours (fiches illustrées et exercices) ; fil d'Ariane Parcours › Grammaire.
 - Le bouton « Ressources » de la barre du bas devient « Prononciation ».

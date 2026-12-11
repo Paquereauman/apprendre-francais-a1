@@ -399,29 +399,29 @@ window.EXO=[
 "theme": "Les adjectifs possessifs",
 "tfr": "Mon, ma, mes...",
 "tzh": "主有形容词",
-"rfr": "L'adjectif possessif s'accorde avec le nom, pas avec le possesseur. On dit « mon père », « ma mère » et « mes parents ». Devant une voyelle, « ma » devient « mon » : « mon amie ».",
-"rzh": "主有形容词和名词配合，而不是和拥有者配合。我们说「mon père」（我的父亲）、「ma mère」（我的母亲）和「mes parents」（我的父母）。在元音前，「ma」变成「mon」：「mon amie」（我的女性朋友）。",
+"rfr": "Le possessif s'accorde avec la **chose** (le nom), pas avec la personne.\n| | {m:m.} | {f:f.} | {p:pl.} |\n| je | mon | ma | mes |\n| tu | ton | ta | tes |\n| il / elle | son | sa | ses |\n| nous | notre | notre | nos |\n| vous | votre | votre | vos |\n| ils / elles | leur | leur | leurs |\n**mon** père, **ma** mère, **mes** parents · **leur** fils, **leurs** enfants.\nNom féminin qui commence par une voyelle → mon, ton, son : **mon** amie, **son** école.\n**sa** sœur = la sœur de Paul OU la sœur de Marie : on regarde le nom « sœur » (f.), pas la personne.",
+"rzh": "物主形容词与被拥有的“东西”（名词）配合，而不是与人配合。\n| | {m:阳性} | {f:阴性} | {p:复数} |\n| je 我 | mon | ma | mes |\n| tu 你 | ton | ta | tes |\n| il / elle 他/她 | son | sa | ses |\n| nous 我们 | notre | notre | nos |\n| vous 你们/您 | votre | votre | vos |\n| ils / elles 他们 | leur | leur | leurs |\n以元音开头的阴性名词用 mon, ton, son：mon amie。\nsa sœur 可以是“他的”或“她的”姐妹：看名词 sœur（阴性），不看人。",
 "exo": [
 {
-"q": "Voici ___ livre. (je)",
+"q": "Voici ___ livre. (je) [m.]",
 "a": "mon",
 "alt": [],
 "zh": "这是我的书。"
 },
 {
-"q": "C'est ___ sœur. (je)",
+"q": "C'est ___ sœur. (je) [f.]",
 "a": "ma",
 "alt": [],
 "zh": "这是我的姐妹。"
 },
 {
-"q": "Ce sont ___ amis. (je)",
+"q": "Ce sont ___ amis. (je) [pl.]",
 "a": "mes",
 "alt": [],
 "zh": "这些是我的朋友。"
 },
 {
-"q": "___ amie est gentille. (je)",
+"q": "___ amie est gentille. (je) [f. voyelle]",
 "a": "Mon",
 "alt": [
 "mon"
@@ -429,25 +429,25 @@ window.EXO=[
 "zh": "我的女性朋友很友善。"
 },
 {
-"q": "Tu aimes ___ chien ? (tu)",
+"q": "Tu aimes ___ chien ? (tu) [m.]",
 "a": "ton",
 "alt": [],
 "zh": "你喜欢你的狗吗？"
 },
 {
-"q": "C'est ___ maison ? (tu)",
+"q": "C'est ___ maison ? (tu) [f.]",
 "a": "ta",
 "alt": [],
 "zh": "这是你的房子吗？"
 },
 {
-"q": "Il parle à ___ père. (il)",
+"q": "Il parle à ___ père. (il) [m.]",
 "a": "son",
 "alt": [],
 "zh": "他和他的父亲说话。"
 },
 {
-"q": "Ils cherchent ___ clés. (ils)",
+"q": "Ils cherchent ___ clés. (ils) [f. pl.]",
 "a": "leurs",
 "alt": [],
 "zh": "他们在找他们的钥匙。"
@@ -458,61 +458,74 @@ window.EXO=[
 "id": "g-adjectifs",
 "lvl": "A1",
 "ch": 8,
-"theme": "L'accord des adjectifs",
-"tfr": "Vert, verte, verts...",
-"tzh": "形容词配合",
-"rfr": "L'adjectif s'accorde en genre et en nombre avec le nom. On dit « un pull vert », « une robe verte » et « des chaussures vertes ». « Blanc » devient « blanche », mais « marron » ne change jamais.",
-"rzh": "形容词要和名词的性和数配合。我们说「un pull vert」（一件绿色毛衣）、「une robe verte」（一条绿色裙子）和「des chaussures vertes」（绿色的鞋子）。「blanc」变成「blanche」，但「marron」永远不变。",
+"theme": "Les couleurs",
+"tfr": "L'accord des adjectifs et les couleurs",
+"tzh": "颜色形容词",
+"rfr": "L'adjectif s'accorde avec le nom : genre ({m:m.} / {f:f.}) et nombre (singulier / {p:pl.}).\n| | {m:m.} | {f:f.} | {m:m. pl.} | {f:f. pl.} |\n| règle | vert | vert**e** | vert**s** | vert**es** |\n| finit par -e | rouge | rouge | rouge**s** | rouge**s** |\n| finit par -s | gris | gris**e** | gris | gris**es** |\n| blanc | blanc | blan**che** | blanc**s** | blan**ches** |\n| violet | violet | violet**te** | violet**s** | violet**tes** |\nLes couleurs qui ne changent **jamais** : **marron**, **orange**, et les couleurs à deux mots (**bleu clair**, **vert foncé**) : des chaussures marron, une jupe bleu clair.\nExercice : écris la couleur bien accordée avec le nom.",
+"rzh": "形容词要与名词的性（阳/阴）和数（单/复）配合。\n| | {m:阳单} | {f:阴单} | {m:阳复} | {f:阴复} |\n| 规则 | vert | verte | verts | vertes |\n| 以 -e 结尾 | rouge | rouge | rouges | rouges |\n| 以 -s 结尾 | gris | grise | gris | grises |\n| blanc | blanc | blanche | blancs | blanches |\n永远不变的颜色：marron、orange，以及两个词的颜色（bleu clair、vert foncé）。",
 "exo": [
 {
-"q": "Il porte un pull ___. (vert)",
-"a": "vert",
-"alt": [],
-"zh": "他穿着一件绿色毛衣。"
-},
-{
-"q": "Elle porte une robe ___. (vert)",
+"q": "Une pomme ___. (vert)",
 "a": "verte",
 "alt": [],
-"zh": "她穿着一条绿色裙子。"
+"zh": "一个绿色的苹果。"
 },
 {
-"q": "Elles portent des chaussures ___. (vert)",
+"q": "Des feuilles ___. (vert)",
 "a": "vertes",
 "alt": [],
-"zh": "她们穿着绿色的鞋子。"
+"zh": "绿色的叶子。"
 },
 {
-"q": "Il porte un pantalon ___. (blanc)",
-"a": "blanc",
-"alt": [],
-"zh": "他穿着一条白色裤子。"
-},
-{
-"q": "Elle porte une chemise ___. (blanc)",
+"q": "Une chemise ___. (blanc)",
 "a": "blanche",
 "alt": [],
-"zh": "她穿着一件白色衬衫。"
+"zh": "一件白衬衫。"
 },
 {
-"q": "Elle a des sacs ___. (marron)",
+"q": "Des cheveux ___. (blanc)",
+"a": "blancs",
+"alt": [],
+"zh": "白头发。"
+},
+{
+"q": "Une fleur ___. (violet)",
+"a": "violette",
+"alt": [],
+"zh": "一朵紫色的花。"
+},
+{
+"q": "Des fleurs ___. (rouge)",
+"a": "rouges",
+"alt": [],
+"zh": "红色的花。"
+},
+{
+"q": "Des chaussures ___. (marron)",
 "a": "marron",
 "alt": [],
-"zh": "她有棕色的包。"
+"zh": "棕色的鞋子。"
 },
 {
-"q": "C'est une fille ___. (grand)",
-"a": "grande",
+"q": "Des sacs ___. (orange)",
+"a": "orange",
 "alt": [],
-"zh": "她是一个高个子女孩。"
+"zh": "橙色的包。"
 },
 {
-"q": "Ce sont des livres ___. (intéressant)",
-"a": "intéressants",
+"q": "Une jupe ___. (bleu clair)",
+"a": "bleu clair",
 "alt": [],
-"zh": "这些是有趣的书。"
+"zh": "一条浅蓝色的裙子。"
+},
+{
+"q": "Des yeux ___. (bleu foncé)",
+"a": "bleu foncé",
+"alt": [],
+"zh": "深蓝色的眼睛。"
 }
-]
+],
+"img": "couleurs"
 },
 {
 "id": "g-partitifs",
@@ -525,49 +538,49 @@ window.EXO=[
 "rzh": "部分冠词是「du」「de la」「de l'」和「des」。我们说「je mange du pain」（我吃面包）和「elle boit de l'eau」（她喝水）。否定时用「pas de」或「pas d'」。",
 "exo": [
 {
-"q": "Je mange ___ pain.",
+"q": "Je mange ___ pain. [m. · une partie]",
 "a": "du",
 "alt": [],
 "zh": "我吃面包。"
 },
 {
-"q": "Elle boit ___ eau.",
+"q": "Elle boit ___ eau. [f. voyelle · une partie]",
 "a": "de l'",
 "alt": [],
 "zh": "她喝水。"
 },
 {
-"q": "Il prend ___ soupe.",
+"q": "Il prend ___ soupe. [f. · une partie]",
 "a": "de la",
 "alt": [],
 "zh": "他喝汤。"
 },
 {
-"q": "Nous achetons ___ fruits.",
+"q": "Nous achetons ___ fruits. [m. pl. · une partie]",
 "a": "des",
 "alt": [],
 "zh": "我们买水果。"
 },
 {
-"q": "Tu veux ___ café ?",
+"q": "Tu veux ___ café ? [m. · une partie]",
 "a": "du",
 "alt": [],
 "zh": "你想喝咖啡吗？"
 },
 {
-"q": "Je ne mange pas ___ viande.",
+"q": "Je ne mange pas ___ viande. [f.]",
 "a": "de",
 "alt": [],
 "zh": "我不吃肉。"
 },
 {
-"q": "Il n'y a pas ___ lait.",
+"q": "Il n'y a pas ___ lait. [m.]",
 "a": "de",
 "alt": [],
 "zh": "没有牛奶。"
 },
 {
-"q": "Nous ne buvons pas ___ alcool.",
+"q": "Nous ne buvons pas ___ alcool. [m. voyelle]",
 "a": "d'",
 "alt": [],
 "zh": "我们不喝酒。"
@@ -585,112 +598,52 @@ window.EXO=[
 "rzh": "数量词后面总是用「de」。我们说「un kilo de pommes」（一公斤苹果）和「beaucoup de travail」（很多工作）。在元音前，「de」变成「d'」：「une bouteille d'eau」（一瓶水）。",
 "exo": [
 {
-"q": "J'achète un kilo ___ pommes.",
+"q": "J'achète un kilo ___ pommes. [f. pl.]",
 "a": "de",
 "alt": [],
 "zh": "我买一公斤苹果。"
 },
 {
-"q": "Elle prend une bouteille ___ eau.",
+"q": "Elle prend une bouteille ___ eau. [f. voyelle]",
 "a": "d'",
 "alt": [],
 "zh": "她拿一瓶水。"
 },
 {
-"q": "Il achète un paquet ___ biscuits.",
+"q": "Il achète un paquet ___ biscuits. [m. pl.]",
 "a": "de",
 "alt": [],
 "zh": "他买一包饼干。"
 },
 {
-"q": "Nous avons beaucoup ___ travail.",
+"q": "Nous avons beaucoup ___ travail. [m.]",
 "a": "de",
 "alt": [],
 "zh": "我们有很多工作。"
 },
 {
-"q": "Tu veux un peu ___ sucre ?",
+"q": "Tu veux un peu ___ sucre ? [m.]",
 "a": "de",
 "alt": [],
 "zh": "你想要一点糖吗？"
 },
 {
-"q": "Il y a beaucoup ___ étudiants.",
+"q": "Il y a beaucoup ___ étudiants. [m. pl. voyelle]",
 "a": "d'",
 "alt": [],
 "zh": "有很多学生。"
 },
 {
-"q": "Elle achète une tasse ___ café.",
+"q": "Elle achète une tasse ___ café. [m.]",
 "a": "de",
 "alt": [],
 "zh": "她买一杯咖啡。"
 },
 {
-"q": "Nous avons un litre ___ lait.",
+"q": "Nous avons un litre ___ lait. [m.]",
 "a": "de",
 "alt": [],
 "zh": "我们有一升牛奶。"
-}
-]
-},
-{
-"id": "g-faire-jouer",
-"lvl": "A1",
-"ch": 14,
-"theme": "Faire et jouer",
-"tfr": "Du sport et de la musique",
-"tzh": "faire 和 jouer 的用法",
-"rfr": "On dit « faire du sport » : faire du, de la ou de l'. Pour les jeux et certains sports, on dit « jouer au », « à la » ou « aux ». Pour les instruments, on dit « jouer du » ou « de la ».",
-"rzh": "我们说「faire du sport」（做运动）：用 faire du、de la 或 de l'。对于游戏和某些运动，用「jouer au」「à la」或「aux」。对于乐器，用「jouer du」或「de la」。",
-"exo": [
-{
-"q": "Je fais ___ tennis.",
-"a": "du",
-"alt": [],
-"zh": "我打网球。"
-},
-{
-"q": "Elle fait ___ natation.",
-"a": "de la",
-"alt": [],
-"zh": "她游泳。"
-},
-{
-"q": "Nous faisons ___ équitation.",
-"a": "de l'",
-"alt": [],
-"zh": "我们骑马。"
-},
-{
-"q": "Il joue ___ football.",
-"a": "au",
-"alt": [],
-"zh": "他踢足球。"
-},
-{
-"q": "Elles jouent ___ cartes.",
-"a": "aux",
-"alt": [],
-"zh": "她们打牌。"
-},
-{
-"q": "Tu joues ___ guitare.",
-"a": "de la",
-"alt": [],
-"zh": "你弹吉他。"
-},
-{
-"q": "Elle joue ___ piano.",
-"a": "du",
-"alt": [],
-"zh": "她弹钢琴。"
-},
-{
-"q": "Ils font ___ vélo.",
-"a": "du",
-"alt": [],
-"zh": "他们骑自行车。"
 }
 ]
 },
@@ -1820,6 +1773,1619 @@ window.EXO=[
 "a": "lavé",
 "alt": [],
 "zh": "她洗了手。"
+}
+]
+},
+{
+"id": "g-jours-dates",
+"lvl": "A1",
+"ch": 5,
+"theme": "Jours et dates",
+"tfr": "Les jours et les dates",
+"tzh": "星期与日期",
+"rfr": "Les jours et les mois ne prennent pas de majuscule. On dit « le lundi » pour une habitude et « lundi » pour un seul jour. Pour les mois, on dit « en janvier » ou « au mois de janvier ». Pour une date, on dit « le 14 juillet » et « Nous sommes le... ».",
+"rzh": "星期和月份名称不大写。表示习惯用 « le lundi »，表示某一个星期一用 « lundi »。月份前用 « en janvier » 或 « au mois de janvier »。说日期用 « le 14 juillet » 和 « Nous sommes le... »。",
+"exo": [
+{
+"q": "Nous sommes ___ 12 mai. [m. · je connais]",
+"a": "le",
+"alt": [],
+"zh": "今天是5月12日。"
+},
+{
+"q": "Nous sommes ___ janvier.",
+"a": "en",
+"alt": [],
+"zh": "现在是一月。"
+},
+{
+"q": "Les vacances commencent ___ mois de janvier. [m. · je connais]",
+"a": "au",
+"alt": [],
+"zh": "假期从一月开始。"
+},
+{
+"q": "Le ___ jour de la semaine est lundi.",
+"a": "premier",
+"alt": [],
+"zh": "一周的第一天是星期一。"
+},
+{
+"q": "Je vais au marché ___ dimanche, tous les dimanches. [m. · je connais]",
+"a": "le",
+"alt": [],
+"zh": "我每个星期天都去市场。"
+},
+{
+"q": "Mon anniversaire est ___ mars.",
+"a": "en",
+"alt": [
+"au mois de"
+],
+"zh": "我的生日在三月。"
+},
+{
+"q": "C'est quand ton anniversaire ? — ___ 15 juin. [m. · je connais]",
+"a": "Le",
+"alt": [
+"le"
+],
+"zh": "你的生日是什么时候？——6月15日。"
+},
+{
+"q": "Le 1er janvier, c'est le ___ de l'année.",
+"a": "premier jour",
+"alt": [],
+"zh": "1月1日是一年的第一天。"
+}
+]
+},
+{
+"id": "g-heure",
+"lvl": "A1",
+"ch": 6,
+"theme": "L'heure",
+"tfr": "Dire l'heure",
+"tzh": "说时间",
+"rfr": "Pour dire l'heure, on dit « Il est + nombre + heure(s) ». On ajoute « et quart », « et demie » ou « moins le quart ». À 12 heures, on dit « midi » ; à 0 heure, on dit « minuit ». On demande « Quelle heure est-il ? » et « À quelle heure... ? ».",
+"rzh": "说法语时间用 « Il est + 数字 + heure(s) »。可以用 « et quart »（一刻）、« et demie »（半）或 « moins le quart »（差一刻）。12点说 « midi »，0点说 « minuit »。提问用 « Quelle heure est-il ? » 和 « À quelle heure... ? »。",
+"exo": [
+{
+"q": "8 h 15 : il est huit heures et ___.",
+"a": "quart",
+"alt": [],
+"zh": "8点15分：现在是8点一刻。"
+},
+{
+"q": "9 h 30 : il est neuf heures et ___.",
+"a": "demie",
+"alt": [],
+"zh": "9点30分：现在是9点半。"
+},
+{
+"q": "12 h 30 : il est midi et ___.",
+"a": "demi",
+"alt": [
+"demie"
+],
+"zh": "12点30分：现在是中午12点半。"
+},
+{
+"q": "Il est ___, tout le monde dort.",
+"a": "minuit",
+"alt": [],
+"zh": "现在是午夜，大家都在睡觉。"
+},
+{
+"q": "10 h 45 : il est onze heures moins le ___.",
+"a": "quart",
+"alt": [],
+"zh": "10点45分：现在是差一刻11点。"
+},
+{
+"q": "Il est 7 h 50 : il est huit heures ___ dix.",
+"a": "moins",
+"alt": [],
+"zh": "7点50分：现在是8点差10分。"
+},
+{
+"q": "___ heure est-il ?",
+"a": "Quelle",
+"alt": [],
+"zh": "现在几点？"
+},
+{
+"q": "À ___ heure part le bus ? — À 8 heures.",
+"a": "quelle",
+"alt": [],
+"zh": "公共汽车几点出发？——8点。"
+}
+]
+},
+{
+"id": "g-meteo",
+"lvl": "A1",
+"ch": 7,
+"theme": "La météo",
+"tfr": "Le temps qu'il fait",
+"tzh": "天气",
+"rfr": "Pour parler du temps, on dit « il fait beau / chaud / froid ». On dit « il pleut », « il neige », « il y a du vent / du soleil / des nuages ». Les saisons : « en été », « en automne », « en hiver », mais « au printemps ».",
+"rzh": "谈论天气用 « il fait beau / chaud / froid »。下雨说 « il pleut »，下雪说 « il neige »，还可以说 « il y a du vent / du soleil / des nuages »。季节前用 « en été »、« en automne »、« en hiver »，但春天用 « au printemps »。",
+"exo": [
+{
+"q": "Il fait ___ aujourd'hui : le ciel est bleu.",
+"a": "beau",
+"alt": [],
+"zh": "今天天气很好：天空是蓝色的。"
+},
+{
+"q": "En été, il fait ___.",
+"a": "chaud",
+"alt": [],
+"zh": "夏天很热。"
+},
+{
+"q": "En hiver, il fait ___.",
+"a": "froid",
+"alt": [],
+"zh": "冬天很冷。"
+},
+{
+"q": "Le ciel est gris : il y a des ___.",
+"a": "nuages",
+"alt": [],
+"zh": "天空是灰色的：有云。"
+},
+{
+"q": "En automne, il ___ souvent. (pleuvoir)",
+"a": "pleut",
+"alt": [],
+"zh": "秋天经常下雨。"
+},
+{
+"q": "En hiver, il ___ dans les montagnes. (neiger)",
+"a": "neige",
+"alt": [],
+"zh": "冬天山里下雪。"
+},
+{
+"q": "___ printemps, il y a du soleil. [m. · je connais]",
+"a": "Au",
+"alt": [
+"au"
+],
+"zh": "春天有阳光。"
+},
+{
+"q": "Il y a du ___ : les arbres bougent.",
+"a": "vent",
+"alt": [],
+"zh": "有风：树在动。"
+}
+]
+},
+{
+"id": "g-bangs",
+"lvl": "A1",
+"ch": 9,
+"theme": "Place de l'adjectif",
+"tfr": "La place de l'adjectif : la méthode BANGS",
+"tzh": "形容词的位置",
+"rfr": "En général, l'adjectif se place APRÈS le nom : une voiture rapide, un pull vert.\nMais les adjectifs courts BANGS se placent DEVANT le nom :\nB = beauté (beau, joli) · A = âge (jeune, vieux, nouveau) · N = nombre (premier, deuxième, dernier) · G = bon ou mauvais (bon, mauvais, gentil) · S = taille (grand, petit, gros).\nAvec deux adjectifs : l'adjectif BANGS devant, l'autre derrière → un joli pull vert, une belle robe rouge.\nLes adjectifs s'accordent avec le nom (une petite maison blanche), sauf les couleurs invariables : les petites chaussures marron.\nDevant un nom masculin qui commence par une voyelle ou un h muet : beau → bel, vieux → vieil, nouveau → nouvel (un bel homme, un nouvel appartement).\nExercice : écris le nom avec ses deux adjectifs, à la bonne place et bien accordés.",
+"rzh": "一般来说，形容词放在名词后面：une voiture rapide, un pull vert。\n但简短的 BANGS 形容词放在名词前面：B=美（beau, joli）· A=年龄（jeune, vieux, nouveau）· N=序数（premier, deuxième, dernier）· G=好坏（bon, mauvais, gentil）· S=大小（grand, petit, gros）。\n有两个形容词时：BANGS 形容词在前，另一个在后 → un joli pull vert。\n形容词要与名词性数配合（une petite maison blanche），但不变的颜色词除外：les petites chaussures marron。\n阳性名词以元音或哑音 h 开头时：beau → bel，vieux → vieil，nouveau → nouvel（un bel homme）。\n练习：把名词和两个形容词放在正确的位置，并注意配合。",
+"exo": [
+{
+"q": "Il porte un ___. (pull, joli, vert)",
+"a": "joli pull vert",
+"alt": [],
+"zh": "他穿着一件漂亮的绿色毛衣。"
+},
+{
+"q": "Elle a une ___. (robe, beau, rouge)",
+"a": "belle robe rouge",
+"alt": [],
+"zh": "她有一条漂亮的红裙子。"
+},
+{
+"q": "J'habite dans une ___. (maison, petit, blanc)",
+"a": "petite maison blanche",
+"alt": [],
+"zh": "我住在一座白色的小房子里。"
+},
+{
+"q": "Mon grand-père a un ___. (chien, vieux, noir)",
+"a": "vieux chien noir",
+"alt": [],
+"zh": "我爷爷有一条黑色的老狗。"
+},
+{
+"q": "Je mange un ___. (gâteau, bon, français)",
+"a": "bon gâteau français",
+"alt": [],
+"zh": "我吃一块好吃的法国蛋糕。"
+},
+{
+"q": "C'est le ___. (exercice, premier, difficile)",
+"a": "premier exercice difficile",
+"alt": [],
+"zh": "这是第一道难题。"
+},
+{
+"q": "Elle porte une ___. (jupe, joli, orange)",
+"a": "jolie jupe orange",
+"alt": [],
+"zh": "她穿着一条漂亮的橙色裙子。"
+},
+{
+"q": "J'aime bien les ___. (chaussures, petit, marron)",
+"a": "petites chaussures marron",
+"alt": [],
+"zh": "我很喜欢那双棕色的小鞋。"
+},
+{
+"q": "Regarde ses ___. (yeux, grand, bleu)",
+"a": "grands yeux bleus",
+"alt": [],
+"zh": "看他那双蓝色的大眼睛。"
+},
+{
+"q": "C'est un ___. (homme, beau, intelligent)",
+"a": "bel homme intelligent",
+"alt": [],
+"zh": "这是一个英俊聪明的男人。"
+},
+{
+"q": "Nous avons un ___. (appartement, nouveau, moderne)",
+"a": "nouvel appartement moderne",
+"alt": [],
+"zh": "我们有一套新的现代化公寓。"
+},
+{
+"q": "Rome est une ___. (ville, vieux, italien)",
+"a": "vieille ville italienne",
+"alt": [],
+"zh": "罗马是一座古老的意大利城市。"
+}
+],
+"img": "bangs"
+},
+{
+"id": "g-maison",
+"lvl": "A1",
+"ch": 10,
+"theme": "La maison",
+"tfr": "Dans la maison",
+"tzh": "在家里",
+"rfr": "Pour présenter, on dit « il y a un / une / des ». Pour situer, on utilise « dans, sur, sous, devant, derrière, entre, à côté de ». « À côté de » devient « à côté du » devant un nom masculin : à côté du lit.",
+"rzh": "介绍某处有某物用 « il y a un / une / des »。表示位置用 « dans、sur、sous、devant、derrière、entre、à côté de »。« à côté de » 在阳性名词前变成 « à côté du »：à côté du lit。",
+"exo": [
+{
+"q": "Dans le salon, il y a ___ canapé et une table. [m. · je ne connais pas]",
+"a": "un",
+"alt": [],
+"zh": "客厅里有一张沙发和一张桌子。"
+},
+{
+"q": "Dans le jardin, il y a ___ fleurs. [f. pl. · je ne connais pas]",
+"a": "des",
+"alt": [],
+"zh": "花园里有花。"
+},
+{
+"q": "Le chat est ___ la table.",
+"a": "sous",
+"alt": [],
+"zh": "猫在桌子下面。"
+},
+{
+"q": "Le livre est ___ la table.",
+"a": "sur",
+"alt": [],
+"zh": "书在桌子上。"
+},
+{
+"q": "La voiture est ___ la maison.",
+"a": "devant",
+"alt": [],
+"zh": "汽车在房子前面。"
+},
+{
+"q": "Le jardin est ___ la maison.",
+"a": "derrière",
+"alt": [],
+"zh": "花园在房子后面。"
+},
+{
+"q": "La lampe est ___ le lit et la table.",
+"a": "entre",
+"alt": [],
+"zh": "台灯在床和桌子之间。"
+},
+{
+"q": "L'armoire est ___ du lit.",
+"a": "à côté",
+"alt": [],
+"zh": "衣柜在床边。"
+}
+]
+},
+{
+"id": "g-medecin",
+"lvl": "A1",
+"ch": 13,
+"theme": "Chez le médecin",
+"tfr": "Chez le médecin",
+"tzh": "看医生",
+"rfr": "Pour dire où on a mal, on utilise « avoir mal au / à la / à l' / aux » : au ventre, à la tête, à l'oreille, aux dents. On dit aussi « j'ai de la fièvre ». Le médecin donne des conseils à l'impératif : « Prenez ce médicament », « Restez au lit », « Buvez de l'eau ».",
+"rzh": "表达身体疼痛用 « avoir mal au / à la / à l' / aux »：au ventre、à la tête、à l'oreille、aux dents。还可以说 « j'ai de la fièvre »。医生用命令式给建议：« Prenez ce médicament »、« Restez au lit »、« Buvez de l'eau »。",
+"exo": [
+{
+"q": "J'ai mal ___ ventre. [m. · je connais]",
+"a": "au",
+"alt": [],
+"zh": "我肚子疼。"
+},
+{
+"q": "J'ai mal ___ tête. [f. · je connais]",
+"a": "à la",
+"alt": [],
+"zh": "我头疼。"
+},
+{
+"q": "J'ai mal ___ oreille. [f. voyelle · je connais]",
+"a": "à l'",
+"alt": [],
+"zh": "我耳朵疼。"
+},
+{
+"q": "J'ai mal ___ dents. [f. pl. · je connais]",
+"a": "aux",
+"alt": [],
+"zh": "我牙疼。"
+},
+{
+"q": "J'ai de la ___.",
+"a": "fièvre",
+"alt": [],
+"zh": "我发烧了。"
+},
+{
+"q": "Vous ___ malade. (être)",
+"a": "êtes",
+"alt": [],
+"zh": "您生病了。"
+},
+{
+"q": "___ ce médicament. (prendre)",
+"a": "Prenez",
+"alt": [
+"prenez"
+],
+"zh": "吃这个药。"
+},
+{
+"q": "___ au lit et buvez de l'eau. (rester)",
+"a": "Restez",
+"alt": [
+"restez"
+],
+"zh": "卧床休息，多喝水。"
+}
+]
+},
+{
+"id": "g-articles",
+"lvl": "A1",
+"ch": 4,
+"theme": "Les articles définis, indéfinis et partitifs",
+"tfr": "Le, un, du : les trois articles",
+"tzh": "定冠词、不定冠词和部分冠词",
+"rfr": "Il y a trois familles d'articles. Regarde d'abord le nom : masculin {m:m.}, féminin {f:f.} ou pluriel {p:pl.}.\n| | {m:masculin} | {f:féminin} | {p:pluriel} | sens |\n| **défini** | le / l' | la / l' | les | je connais, c'est précis |\n| **indéfini** | un | une | des | je ne connais pas, un parmi d'autres |\n| **partitif** | du / de l' | de la / de l' | des | une partie, on ne compte pas |\n**le** gâteau de maman (je le connais) · **un** gâteau (n'importe lequel) · **du** gâteau (une part).\nDevant une voyelle ou un h muet : le, la → **l'** (l'eau, l'homme) ; du, de la → **de l'** (de l'eau).\nAprès une négation : un, une, du, de la, des → **de / d'** : Je n'ai pas **de** chat.\nLes indices des exercices : {m:m.} masculin · {f:f.} féminin · {p:pl.} pluriel · voyelle = le nom commence par a, e, i, o, u ou h muet.",
+"rzh": "法语有三类冠词。先看名词：阳性 {m:m.}、阴性 {f:f.} 还是复数 {p:pl.}。\n| | {m:阳性} | {f:阴性} | {p:复数} | 意思 |\n| **定冠词** | le / l' | la / l' | les | 我知道是哪个，特指 |\n| **不定冠词** | un | une | des | 不知道是哪个，泛指其中一个 |\n| **部分冠词** | du / de l' | de la / de l' | des | 一部分，不可数 |\n元音或哑音 h 前：le, la → l'；du, de la → de l'。\n否定句中：un, une, du, de la, des → de / d'：Je n'ai pas de chat。",
+"exo": [
+{
+"q": "J'ai ___ chat. [m. · je ne connais pas]",
+"a": "un",
+"alt": [],
+"zh": "我有一只猫。"
+},
+{
+"q": "___ chat de Marie est noir. [m. · je connais]",
+"a": "Le",
+"alt": [
+"le"
+],
+"zh": "玛丽的那只猫是黑色的。"
+},
+{
+"q": "Je bois ___ eau. [f. voyelle · une partie]",
+"a": "de l'",
+"alt": [],
+"zh": "我喝一些水。"
+},
+{
+"q": "Elle mange ___ gâteau. [m. · une partie]",
+"a": "du",
+"alt": [],
+"zh": "她吃一些蛋糕。"
+},
+{
+"q": "Nous avons ___ voiture. [f. · je ne connais pas]",
+"a": "une",
+"alt": [],
+"zh": "我们有一辆车。"
+},
+{
+"q": "___ voiture de mon père est rouge. [f. · je connais]",
+"a": "La",
+"alt": [
+"la"
+],
+"zh": "我父亲的那辆车是红色的。"
+},
+{
+"q": "Tu veux ___ fruits ? [m. pl. · je ne connais pas]",
+"a": "des",
+"alt": [],
+"zh": "你想要一些水果吗？"
+},
+{
+"q": "Je ne mange pas ___ viande. [f.]",
+"a": "de",
+"alt": [],
+"zh": "我不吃肉。"
+},
+{
+"q": "Il n'y a pas ___ chocolat. [m.]",
+"a": "de",
+"alt": [],
+"zh": "没有巧克力了。"
+},
+{
+"q": "___ enfants jouent dans le jardin. [m. pl. · je connais]",
+"a": "Les",
+"alt": [
+"les"
+],
+"zh": "孩子们在花园里玩。"
+},
+{
+"q": "Prends ___ part de gâteau. [f. · je ne connais pas]",
+"a": "une",
+"alt": [],
+"zh": "拿一块蛋糕吧。"
+},
+{
+"q": "Elle achète ___ pain. [m. · une partie]",
+"a": "du",
+"alt": [],
+"zh": "她买一些面包。"
+}
+],
+"img": "articles"
+},
+{
+"id": "g-demonstratifs",
+"lvl": "A1",
+"ch": 8,
+"theme": "Les adjectifs démonstratifs",
+"tfr": "Ce, cet, cette, ces",
+"tzh": "指示形容词",
+"rfr": "Ce, cet, cette, ces servent à **montrer** une chose.\n| {m:m.} | {m:m. + voyelle} | {f:f.} | {p:pl.} |\n| **ce** pull | **cet** anorak | **cette** robe | **ces** chaussures |\n**cet** devant un nom masculin qui commence par une voyelle ou un h muet : cet homme, cet été.",
+"rzh": "ce, cet, cette, ces 用来指示（这个/那个）。\n| {m:阳性} | {m:阳性+元音} | {f:阴性} | {p:复数} |\n| ce pull | cet anorak | cette robe | ces chaussures |\ncet 用在以元音或哑音 h 开头的阳性名词前：cet homme。",
+"exo": [
+{
+"q": "___ pull est très chaud. [m.]",
+"a": "Ce",
+"alt": [
+"ce"
+],
+"zh": "这件毛衣很暖和。"
+},
+{
+"q": "___ robe est jolie. [f.]",
+"a": "Cette",
+"alt": [
+"cette"
+],
+"zh": "这条连衣裙很漂亮。"
+},
+{
+"q": "Je prends ___ chemise blanche. [f.]",
+"a": "cette",
+"alt": [],
+"zh": "我买这件白衬衫。"
+},
+{
+"q": "___ chaussures sont neuves. [f. pl.]",
+"a": "Ces",
+"alt": [
+"ces"
+],
+"zh": "这双鞋是新的。"
+},
+{
+"q": "Il met ___ anorak. [m. voyelle]",
+"a": "cet",
+"alt": [],
+"zh": "他穿上这件滑雪服。"
+},
+{
+"q": "___ pantalon est trop grand. [m.]",
+"a": "Ce",
+"alt": [
+"ce"
+],
+"zh": "这条裤子太大了。"
+},
+{
+"q": "Elle achète ___ jupe. [f.]",
+"a": "cette",
+"alt": [],
+"zh": "她买这条裙子。"
+},
+{
+"q": "___ manteaux sont dans le placard. [m. pl.]",
+"a": "Ces",
+"alt": [
+"ces"
+],
+"zh": "这些大衣在衣柜里。"
+},
+{
+"q": "Tu aimes ___ écharpe ? [f. voyelle]",
+"a": "cette",
+"alt": [],
+"zh": "你喜欢这条围巾吗？"
+},
+{
+"q": "___ imperméable est bleu. [m. voyelle]",
+"a": "Cet",
+"alt": [
+"cet"
+],
+"zh": "这件雨衣是蓝色的。"
+}
+]
+},
+{
+"id": "g-possessifs2",
+"lvl": "A1",
+"ch": 4,
+"theme": "Les adjectifs possessifs (notre, votre, leur)",
+"tfr": "Notre, nos, votre, vos, leur, leurs",
+"tzh": "主有形容词：我们的、你们的、他们的",
+"rfr": "Le possessif s'accorde avec la **chose** (le nom), pas avec la personne.\n| | {m:m.} | {f:f.} | {p:pl.} |\n| je | mon | ma | mes |\n| tu | ton | ta | tes |\n| il / elle | son | sa | ses |\n| nous | notre | notre | nos |\n| vous | votre | votre | vos |\n| ils / elles | leur | leur | leurs |\n**mon** père, **ma** mère, **mes** parents · **leur** fils, **leurs** enfants.\nNom féminin qui commence par une voyelle → mon, ton, son : **mon** amie, **son** école.\n**sa** sœur = la sœur de Paul OU la sœur de Marie : on regarde le nom « sœur » (f.), pas la personne.",
+"rzh": "物主形容词与被拥有的“东西”（名词）配合，而不是与人配合。\n| | {m:阳性} | {f:阴性} | {p:复数} |\n| je 我 | mon | ma | mes |\n| tu 你 | ton | ta | tes |\n| il / elle 他/她 | son | sa | ses |\n| nous 我们 | notre | notre | nos |\n| vous 你们/您 | votre | votre | vos |\n| ils / elles 他们 | leur | leur | leurs |\n以元音开头的阴性名词用 mon, ton, son：mon amie。\nsa sœur 可以是“他的”或“她的”姐妹：看名词 sœur（阴性），不看人。",
+"exo": [
+{
+"q": "___ maison est grande. (nous) [f.]",
+"a": "Notre",
+"alt": [
+"notre"
+],
+"zh": "我们的房子很大。"
+},
+{
+"q": "___ enfants vont à l'école. (nous) [pl.]",
+"a": "Nos",
+"alt": [
+"nos"
+],
+"zh": "我们的孩子去上学。"
+},
+{
+"q": "___ père travaille à Paris. (vous) [m.]",
+"a": "Votre",
+"alt": [
+"votre"
+],
+"zh": "您的父亲在巴黎工作。"
+},
+{
+"q": "___ amis arrivent demain. (vous) [pl.]",
+"a": "Vos",
+"alt": [
+"vos"
+],
+"zh": "您的朋友们明天到。"
+},
+{
+"q": "___ fille est médecin. (ils) [f.]",
+"a": "Leur",
+"alt": [
+"leur"
+],
+"zh": "他们的女儿是医生。"
+},
+{
+"q": "___ parents habitent à Lyon. (ils) [pl.]",
+"a": "Leurs",
+"alt": [
+"leurs"
+],
+"zh": "他们的父母住在里昂。"
+},
+{
+"q": "___ frère a dix ans. (elles) [m.]",
+"a": "Leur",
+"alt": [
+"leur"
+],
+"zh": "她们的兄弟十岁。"
+},
+{
+"q": "___ sœurs sont gentilles. (elles) [pl.]",
+"a": "Leurs",
+"alt": [
+"leurs"
+],
+"zh": "她们的姐妹很友善。"
+},
+{
+"q": "___ grand-mère prépare le dîner. (nous) [f.]",
+"a": "Notre",
+"alt": [
+"notre"
+],
+"zh": "我们的祖母在准备晚饭。"
+},
+{
+"q": "___ cousins viennent ce soir. (vous) [pl.]",
+"a": "Vos",
+"alt": [
+"vos"
+],
+"zh": "您的表兄弟们今晚来。"
+}
+]
+},
+{
+"id": "g-visage",
+"lvl": "A1",
+"ch": 9,
+"theme": "Le visage et la description",
+"tfr": "Les cheveux et les yeux",
+"tzh": "头发和眼睛",
+"rfr": "Pour décrire une personne, on utilise « avoir » : « Elle a les cheveux longs. »\nL'adjectif s'accorde avec le nom : les cheveux (m. pl.) → blonds, bruns, roux, noirs, longs, courts ; les yeux (m. pl.) → bleus, verts, marron, noirs.\n« marron » ne change pas : des yeux marron.\nOn dit « Elle porte des lunettes » et « Il a une barbe ».",
+"rzh": "描写一个人时用「avoir」：「Elle a les cheveux longs.」（她留着长头发。）\n形容词和名词配合：les cheveux（阳性复数）→ blonds（金色）、bruns（棕色）、roux（红棕色）、noirs（黑色）、longs（长）、courts（短）；les yeux（阳性复数）→ bleus（蓝色）、verts（绿色）、marron（栗色）、noirs（黑色）。\n「marron」不变：des yeux marron。\n「Elle porte des lunettes」（她戴眼镜），「Il a une barbe」（他留着胡子）。",
+"exo": [
+{
+"q": "La personne 1 a les cheveux ___ et blonds.",
+"a": "longs",
+"alt": [],
+"zh": "1号人物留着金色长头发。"
+},
+{
+"q": "La personne 1 a les yeux ___.",
+"a": "bleus",
+"alt": [],
+"zh": "1号人物有一双蓝眼睛。"
+},
+{
+"q": "La personne 2 a les cheveux courts et ___.",
+"a": "bruns",
+"alt": [],
+"zh": "2号人物留着棕色短发。"
+},
+{
+"q": "La personne 2 a les yeux ___.",
+"a": "verts",
+"alt": [],
+"zh": "2号人物有一双绿眼睛。"
+},
+{
+"q": "La personne 2 porte des ___.",
+"a": "lunettes",
+"alt": [],
+"zh": "2号人物戴着眼镜。"
+},
+{
+"q": "La personne 3 a les cheveux courts et ___.",
+"a": "roux",
+"alt": [],
+"zh": "3号人物留着红棕色短发。"
+},
+{
+"q": "La personne 3 a les yeux ___.",
+"a": "marron",
+"alt": [],
+"zh": "3号人物有一双栗色眼睛。"
+},
+{
+"q": "La personne 4 a les cheveux ___ et noirs.",
+"a": "courts",
+"alt": [],
+"zh": "4号人物留着黑色短发。"
+},
+{
+"q": "La personne 4 a une ___.",
+"a": "barbe",
+"alt": [],
+"zh": "4号人物留着胡子。"
+},
+{
+"q": "La personne 1 a les cheveux longs et ___.",
+"a": "blonds",
+"alt": [],
+"zh": "1号人物留着金色长头发。"
+}
+],
+"img": "visage"
+},
+{
+"id": "g-pieces",
+"lvl": "A1",
+"ch": 10,
+"theme": "Les pièces de la maison",
+"tfr": "Les pièces de la maison",
+"tzh": "家里的房间",
+"rfr": "Pour parler de la maison, on utilise « il y a » et les articles : « Dans la cuisine, il y a une table. »\nQuelques pièces : la cuisine (on prépare les repas), le salon (on regarde la télévision), la chambre (on dort), la salle de bains (on se lave), les toilettes, la salle à manger (on mange), le bureau (on travaille).\n« les toilettes » est toujours au pluriel.",
+"rzh": "谈论房子时用「il y a」和冠词：「Dans la cuisine, il y a une table.」（厨房里有一张桌子。）\n几个房间：la cuisine（厨房，做饭的地方）、le salon（客厅，看电视的地方）、la chambre（卧室，睡觉的地方）、la salle de bains（浴室，洗澡的地方）、les toilettes（厕所）、la salle à manger（餐厅，吃饭的地方）、le bureau（书房，工作的地方）。\n「les toilettes」永远是复数。",
+"exo": [
+{
+"q": "Le numéro 1, c'est ___. [f. · je connais]",
+"a": "la cuisine",
+"alt": [
+"cuisine"
+],
+"zh": "1号是厨房。"
+},
+{
+"q": "Le numéro 2, c'est ___. [m. · je connais]",
+"a": "le salon",
+"alt": [
+"salon"
+],
+"zh": "2号是客厅。"
+},
+{
+"q": "Le numéro 3, c'est ___. [f. · je connais]",
+"a": "la chambre",
+"alt": [
+"chambre"
+],
+"zh": "3号是卧室。"
+},
+{
+"q": "Le numéro 4, c'est ___. [f. · je connais]",
+"a": "la salle de bains",
+"alt": [
+"salle de bains"
+],
+"zh": "4号是浴室。"
+},
+{
+"q": "Le numéro 5, c'est ___. [f. pl. · je connais]",
+"a": "les toilettes",
+"alt": [
+"toilettes"
+],
+"zh": "5号是厕所。"
+},
+{
+"q": "Le numéro 6, c'est ___. [f. · je connais]",
+"a": "la salle à manger",
+"alt": [
+"salle à manger"
+],
+"zh": "6号是餐厅。"
+},
+{
+"q": "Le numéro 7, c'est ___. [m. · je connais]",
+"a": "le bureau",
+"alt": [
+"bureau"
+],
+"zh": "7号是书房。"
+},
+{
+"q": "On prépare le dîner dans ___. (n° 1) [f. · je connais]",
+"a": "la cuisine",
+"alt": [
+"cuisine"
+],
+"zh": "我们在1号厨房做晚饭。"
+},
+{
+"q": "On regarde la télévision dans ___. (n° 2) [m. · je connais]",
+"a": "le salon",
+"alt": [
+"salon"
+],
+"zh": "我们在2号客厅看电视。"
+},
+{
+"q": "On dort dans ___. (n° 3) [f. · je connais]",
+"a": "la chambre",
+"alt": [
+"chambre"
+],
+"zh": "我们在3号卧室睡觉。"
+}
+],
+"img": "pieces"
+},
+{
+"id": "g-fruits",
+"lvl": "A1",
+"ch": 12,
+"theme": "Les fruits et légumes",
+"tfr": "Au marché : fruits et légumes",
+"tzh": "在市场：水果和蔬菜",
+"rfr": "Pour acheter, on utilise les articles : « J'achète une pomme » (une parmi d'autres), « J'achète la pomme » (celle que je connais), « J'achète des fraises » (une partie, plusieurs).\nDevant un nom qui commence par une voyelle, « le/la » devient « l' » ; « un/une » ne change pas : « l'oignon », « une orange ».\n« du raisin » : le raisin est un aliment qu'on ne compte pas.",
+"rzh": "买东西时用冠词：「J'achète une pomme」（我买一个苹果，众多中的一个）、「J'achète la pomme」（我买那个苹果，已知的）、「J'achète des fraises」（我买一些草莓，一部分）。\n名词以元音开头时，「le/la」变成「l'」，而「un/une」不变：「l'oignon」（洋葱）、「une orange」（橙子）。\n「du raisin」：葡萄是不可数的食物。",
+"exo": [
+{
+"q": "J'achète ___ (n° 1) [f. · je ne connais pas]",
+"a": "une pomme",
+"alt": [
+"pomme"
+],
+"zh": "我买一个苹果（1号）。"
+},
+{
+"q": "J'achète ___ (n° 2) [f. · je ne connais pas]",
+"a": "une banane",
+"alt": [
+"banane"
+],
+"zh": "我买一根香蕉（2号）。"
+},
+{
+"q": "Le numéro 3, ce sont ___. [f. pl. · je connais]",
+"a": "les fraises",
+"alt": [
+"fraises"
+],
+"zh": "3号是草莓。"
+},
+{
+"q": "J'achète ___ (n° 4) [f. voyelle · je ne connais pas]",
+"a": "une orange",
+"alt": [
+"orange"
+],
+"zh": "我买一个橙子（4号）。"
+},
+{
+"q": "Le numéro 5, c'est ___. [f. · je connais]",
+"a": "la tomate",
+"alt": [
+"tomate"
+],
+"zh": "5号是西红柿。"
+},
+{
+"q": "J'achète ___ (n° 6) [f. · je ne connais pas]",
+"a": "une carotte",
+"alt": [
+"carotte"
+],
+"zh": "我买一根胡萝卜（6号）。"
+},
+{
+"q": "Le numéro 7, c'est ___. [f. · je connais]",
+"a": "la pomme de terre",
+"alt": [
+"pomme de terre"
+],
+"zh": "7号是土豆。"
+},
+{
+"q": "J'achète ___ (n° 8) [f. · je ne connais pas]",
+"a": "une salade",
+"alt": [
+"salade"
+],
+"zh": "我买一棵生菜（8号）。"
+},
+{
+"q": "Le numéro 9, c'est ___. [m. voyelle · je connais]",
+"a": "l'oignon",
+"alt": [
+"oignon"
+],
+"zh": "9号是洋葱。"
+},
+{
+"q": "Je mange ___ (n° 10) [m. · une partie]",
+"a": "du raisin",
+"alt": [
+"raisin"
+],
+"zh": "我吃一些葡萄（10号）。"
+}
+],
+"img": "fruits"
+},
+{
+"id": "g-restaurant",
+"lvl": "A1",
+"ch": 11,
+"theme": "Au restaurant",
+"tfr": "Au restaurant",
+"tzh": "在餐厅",
+"rfr": "Pour commander poliment, on dit « Je voudrais… » ou « Pour moi, … s'il vous plaît ».\nOn utilise les articles : « un verre d'eau » (un parmi d'autres), « la carte » (l'objet précis), « du pain » (une partie).\nLe matériel de table : une assiette, un verre, une fourchette, un couteau, une cuillère, une serviette, une carafe d'eau, la carte (le menu).",
+"rzh": "礼貌点餐时说「Je voudrais…」（我想要……）或「Pour moi, … s'il vous plaît」（我要……，谢谢）。\n使用冠词：「un verre d'eau」（一杯水，众多中的一个）、「la carte」（那份菜单，确切的东西）、「du pain」（一些面包，一部分）。\n餐具：une assiette（盘子）、un verre（杯子）、une fourchette（叉子）、un couteau（刀）、une cuillère（勺子）、une serviette（餐巾）、une carafe d'eau（水壶）、la carte（菜单）。",
+"exo": [
+{
+"q": "Je voudrais ___ d'eau, s'il vous plaît. (n° 2) [m. · je ne connais pas]",
+"a": "un verre",
+"alt": [
+"verre"
+],
+"zh": "请给我一杯水（2号）。"
+},
+{
+"q": "Pour moi, ___ salade, s'il vous plaît. [f. · je ne connais pas]",
+"a": "une",
+"alt": [],
+"zh": "我要一份沙拉，谢谢。"
+},
+{
+"q": "Le numéro 1, c'est ___. [f. voyelle · je connais]",
+"a": "l'assiette",
+"alt": [
+"assiette"
+],
+"zh": "1号是盘子。"
+},
+{
+"q": "Le numéro 3, c'est ___. [f. · je connais]",
+"a": "la fourchette",
+"alt": [
+"fourchette"
+],
+"zh": "3号是叉子。"
+},
+{
+"q": "Le numéro 4, c'est ___. [m. · je connais]",
+"a": "le couteau",
+"alt": [
+"couteau"
+],
+"zh": "4号是刀。"
+},
+{
+"q": "Le numéro 5, c'est ___. [f. · je connais]",
+"a": "la cuillère",
+"alt": [
+"cuillère"
+],
+"zh": "5号是勺子。"
+},
+{
+"q": "Le numéro 6, c'est ___. [f. · je connais]",
+"a": "la serviette",
+"alt": [
+"serviette"
+],
+"zh": "6号是餐巾。"
+},
+{
+"q": "Le numéro 7, c'est ___. [f. · je connais]",
+"a": "la carafe d'eau",
+"alt": [
+"carafe d'eau",
+"carafe"
+],
+"zh": "7号是水壶。"
+},
+{
+"q": "Le numéro 8, c'est ___. [f. · je connais]",
+"a": "la carte",
+"alt": [
+"carte"
+],
+"zh": "8号是菜单。"
+},
+{
+"q": "Apportez-nous ___ pain, s'il vous plaît. [m. · une partie]",
+"a": "du",
+"alt": [],
+"zh": "请给我们拿一些面包。"
+},
+{
+"q": "Pour moi, ___ poulet, s'il vous plaît. [m. · une partie]",
+"a": "du",
+"alt": [],
+"zh": "我要一份鸡肉，谢谢。"
+},
+{
+"q": "Où est ___ addition ? [f. voyelle · je connais]",
+"a": "l'addition",
+"alt": [
+"addition"
+],
+"zh": "账单在哪里？"
+}
+],
+"img": "restaurant"
+},
+{
+"id": "g-aimer",
+"lvl": "A1",
+"ch": 1,
+"theme": "Les goûts",
+"tfr": "J'aime, je n'aime pas",
+"tzh": "我喜欢，我不喜欢",
+"rfr": "**Aimer, adorer, détester** expriment le goût.\n| verbe | je | tu | il/elle | nous | vous | ils/elles |\n| aimer | j'aime | tu aimes | il aime | nous aimons | vous aimez | ils aiment |\n| adorer | j'adore | tu adores | il adore | nous adorons | vous adorez | ils adorent |\n| détester | je déteste | tu détestes | il déteste | nous détestons | vous détestez | ils détestent |\n**Article défini** : on parle du nom en général, donc **le / la / l' / les**, jamais « du ».\n| genre | article | exemple |\n| masculin | le | J'aime **le** chocolat. |\n| féminin | la | J'aime **la** musique. |\n| voyelle ou h muet | l' | J'aime **l'**école. |\n| pluriel | les | J'aime **les** fleurs. |\n**Négation** : ne + verbe + pas. Devant une voyelle, ne devient **n'** : Je **n'**aime **pas** le café. Je **n'**adore **pas** le thé.\n{m:J'aime le chocolat.} {f:J'aime la musique.} {p:J'aime les fleurs.}",
+"rzh": "**表达喜好**：aimer（喜欢）、adorer（很喜欢）、détester（讨厌）。\n| 人称 | aimer | adorer | détester |\n| je | j'aime | j'adore | je déteste |\n| tu | tu aimes | tu adores | tu détestes |\n| il/elle | il aime | il adore | il déteste |\n| nous | nous aimons | nous adorons | nous détestons |\n| vous | vous aimez | vous adorez | vous détestez |\n| ils/elles | ils aiment | ils adorent | ils détestent |\n喜欢某类东西时用定冠词 le / la / l' / les，不用 du：j'aime **le** chocolat。否定用 ne...pas 夹住动词，元音前 ne 变成 n'：je **n'**aime **pas** le café。",
+"exo": [
+{
+"q": "J'___ le sport. (aimer)",
+"a": "aime",
+"alt": [],
+"zh": "我喜欢运动。"
+},
+{
+"q": "Je ___ le café. (aimer, négatif)",
+"a": "n'aime pas",
+"alt": [],
+"zh": "我不喜欢咖啡。"
+},
+{
+"q": "Tu ___ la musique classique ? (aimer)",
+"a": "aimes",
+"alt": [],
+"zh": "你喜欢古典音乐吗？"
+},
+{
+"q": "Elle ___ les fleurs. (adorer)",
+"a": "adore",
+"alt": [],
+"zh": "她喜欢花。"
+},
+{
+"q": "Nous ___ les films français. (aimer)",
+"a": "aimons",
+"alt": [],
+"zh": "我们喜欢法国电影。"
+},
+{
+"q": "Ils ___ les légumes. (détester)",
+"a": "détestent",
+"alt": [],
+"zh": "他们讨厌蔬菜。"
+},
+{
+"q": "Vous ___ le thé ? (aimer, négatif)",
+"a": "n'aimez pas",
+"alt": [],
+"zh": "你们不喜欢茶吗？"
+},
+{
+"q": "J'aime ___ chocolat. [m. · je connais]",
+"a": "le",
+"alt": [],
+"zh": "我喜欢巧克力。"
+},
+{
+"q": "Il aime ___ cuisine française. [f. · je connais]",
+"a": "la",
+"alt": [],
+"zh": "他喜欢法国菜。"
+},
+{
+"q": "Nous aimons ___ animaux. [pl. · je connais]",
+"a": "les",
+"alt": [],
+"zh": "我们喜欢动物。"
+},
+{
+"q": "Il aime ___ école. [f. · voyelle · je connais]",
+"a": "l'",
+"alt": [],
+"zh": "他喜欢学校。"
+},
+{
+"q": "Mon père ___ le sport. (aimer, négatif)",
+"a": "n'aime pas",
+"alt": [],
+"zh": "我爸爸不喜欢运动。"
+}
+]
+},
+{
+"id": "g-aimer-sport",
+"lvl": "A1",
+"ch": 14,
+"theme": "Sport et loisirs",
+"tfr": "J'aime + infinitif, je fais du sport",
+"tzh": "我喜欢做某事，我做运动",
+"rfr": "**Aimer / préférer + infinitif** : le deuxième verbe reste à l'infinitif.\n| verbe | exemple |\n| aimer | J'aime **nager**. |\n| ne pas aimer | Je **n'aime pas** courir. |\n| préférer | Je **préfère** lire. |\n**Faire du sport** : faire + du / de la / de l'.\n| sport | article | exemple |\n| judo (m.) | du | Je fais **du** judo. |\n| natation (f.) | de la | Elle fait **de la** natation. |\n| équitation (f.) | de l' | Nous faisons **de l'**équitation. |\n**Jouer** : au / à la pour un sport, du / de la pour un instrument.\n| verbe | sport | instrument |\n| faire | du judo, de la natation | — |\n| jouer | au tennis, à la pétanque | du piano, de la guitare |\n**Négation** : Je **ne fais pas de** sport. Je **ne joue pas au** tennis. Après pas, du / de la / des deviennent **de** (ou d').\n{m:Je fais du judo.} {f:Elle fait de la natation.} {p:Ils jouent au football.}",
+"rzh": "**喜欢 / 更喜欢 + 动词原形**：第二个动词不变位。J'aime nager.（我喜欢游泳。）Je préfère lire.（我更喜欢看书。）\n**faire + 部分冠词** 表示做某项运动：\n| 运动 | 冠词 | 例子 |\n| judo（阳） | du | Je fais du judo. |\n| natation（阴） | de la | Elle fait de la natation. |\n| équitation（阴） | de l' | Nous faisons de l'équitation. |\n**jouer**：球类运动用 au / à la，乐器用 du / de la。\n| 动词 | + 运动 | + 乐器 |\n| faire | du judo, de la natation | — |\n| jouer | au tennis, à la pétanque | du piano, de la guitare |\n否定：Je ne fais pas **de** sport.（我不做运动。）Je ne joue pas **au** tennis.",
+"exo": [
+{
+"q": "J'___ nager. (aimer)",
+"a": "aime",
+"alt": [],
+"zh": "我喜欢游泳。"
+},
+{
+"q": "Elle ___ danser. (préférer)",
+"a": "préfère",
+"alt": [],
+"zh": "她更喜欢跳舞。"
+},
+{
+"q": "Nous aimons ___ au football. (jouer)",
+"a": "jouer",
+"alt": [],
+"zh": "我们喜欢踢足球。"
+},
+{
+"q": "Il fait ___ judo. [une partie]",
+"a": "du",
+"alt": [],
+"zh": "他练柔道。"
+},
+{
+"q": "Elle fait ___ natation. [une partie]",
+"a": "de la",
+"alt": [],
+"zh": "她游泳。"
+},
+{
+"q": "Nous faisons ___ équitation. [une partie · voyelle]",
+"a": "de l'",
+"alt": [],
+"zh": "我们骑马。"
+},
+{
+"q": "Je joue ___ tennis. [à + le]",
+"a": "au",
+"alt": [],
+"zh": "我打网球。"
+},
+{
+"q": "Elle joue ___ pétanque. [à + la]",
+"a": "à la",
+"alt": [],
+"zh": "她玩法式滚球。"
+},
+{
+"q": "Il joue ___ guitare. [instrument · f.]",
+"a": "de la",
+"alt": [],
+"zh": "他弹吉他。"
+},
+{
+"q": "Ma sœur joue ___ piano. [instrument · m.]",
+"a": "du",
+"alt": [],
+"zh": "我妹妹弹钢琴。"
+},
+{
+"q": "Je ne fais pas ___ sport. [négatif]",
+"a": "de",
+"alt": [],
+"zh": "我不做运动。"
+},
+{
+"q": "Je n'aime pas ___ au tennis. (jouer)",
+"a": "jouer",
+"alt": [],
+"zh": "我不喜欢打网球。"
+}
+]
+},
+{
+"id": "t-ch1",
+"lvl": "A1",
+"ch": 1,
+"theme": "Se présenter",
+"tfr": "Traduire : se présenter",
+"tzh": "翻译：自我介绍",
+"rfr": "**Se présenter** :\n| question | réponse |\n| Comment tu t'appelles ? | Je m'appelle Li Ming. |\n| Tu es de quelle nationalité ? | Je suis chinois / chinoise. |\n| Tu habites où ? | J'habite à Pékin. |\n| Tu as quel âge ? | J'ai vingt ans. |\n| Tu aimes ? | J'aime la France. Je n'aime pas le café. |\n**Accord** : {m:Je suis chinois.} {f:Je suis chinoise.} {m:Je suis étudiant.} {f:Je suis étudiante.}\n**Négation** : je **n'**aime **pas** le café.",
+"rzh": "**自我介绍**：\n| 问题 | 回答 |\n| 你叫什么名字？ | Je m'appelle Li Ming. |\n| 你是哪国人？ | Je suis chinois / chinoise. |\n| 你住在哪里？ | J'habite à Pékin. |\n| 你多大了？ | J'ai vingt ans. |\n| 你喜欢什么？ | J'aime la France. Je n'aime pas le café. |\n注意阴阳性：chinois → chinoise，étudiant → étudiante。否定用 ne...pas。",
+"exo": [
+{
+"q": "___",
+"a": "Je m'appelle Li Ming.",
+"alt": [
+"Moi, c'est Li Ming.",
+"Mon nom est Li Ming."
+],
+"zh": "我叫李明。"
+},
+{
+"q": "___",
+"a": "Je suis chinois.",
+"alt": [
+"Je suis chinoise.",
+"Moi, je suis chinois.",
+"Je suis de nationalité chinoise."
+],
+"zh": "我是中国人。"
+},
+{
+"q": "___",
+"a": "J'habite à Pékin.",
+"alt": [
+"J'habite à Beijing.",
+"Je vis à Pékin."
+],
+"zh": "我住在北京。"
+},
+{
+"q": "___",
+"a": "J'aime la France.",
+"alt": [
+"J'adore la France.",
+"J'aime bien la France.",
+"Moi, j'aime la France."
+],
+"zh": "我喜欢法国。"
+},
+{
+"q": "___",
+"a": "Je n'aime pas le café.",
+"alt": [
+"J'aime pas le café.",
+"Je n'aime pas du tout le café.",
+"Moi, je n'aime pas le café."
+],
+"zh": "我不喜欢咖啡。"
+},
+{
+"q": "___",
+"a": "J'ai vingt ans.",
+"alt": [
+"J'ai 20 ans.",
+"Moi, j'ai vingt ans."
+],
+"zh": "我二十岁。"
+},
+{
+"q": "___",
+"a": "Je suis étudiant.",
+"alt": [
+"Je suis étudiante.",
+"Moi, je suis étudiant.",
+"Je suis un étudiant."
+],
+"zh": "我是学生。"
+},
+{
+"q": "___",
+"a": "Je suis content de te connaître.",
+"alt": [
+"Je suis contente de te connaître.",
+"Enchanté de faire ta connaissance.",
+"Ravi de te connaître."
+],
+"zh": "认识你我很高兴。"
+}
+]
+},
+{
+"id": "t-ch9",
+"lvl": "A1",
+"ch": 9,
+"theme": "Décrire une personne",
+"tfr": "Traduire : décrire une personne",
+"tzh": "翻译：描写一个人",
+"rfr": "**Accord des adjectifs** :\n| masculin | féminin | masculin pluriel | féminin pluriel |\n| grand | grande | grands | grandes |\n| beau | belle | beaux | belles |\n| gentil | gentille | gentils | gentilles |\n| heureux | heureuse | heureux | heureuses |\n**BANGS** : **B**eauté, **A**ge, **N**ombre, **G** bon / mauvais, **S**ize (taille) → avant le nom : un **beau** garçon, une **petite** fille, deux **jeunes** hommes.\nLes autres adjectifs → après le nom : une fille **blonde**, un garçon **blond**, des yeux **bleus**.\n**Avoir** : il a **les** yeux bleus, elle a **les** cheveux noirs.\n{m:un beau grand garçon} {f:une petite fille blonde} {p:des yeux bleus}",
+"rzh": "**形容词配合**：\n| 阳性 | 阴性 | 复数 |\n| grand | grande | grands / grandes |\n| beau | belle | beaux / belles |\n| gentil | gentille | gentils / gentilles |\n**BANGS**：表示美、年龄、数量、评价、大小的形容词放在名词前：un **beau** garçon，une **petite** fille。其他形容词放在名词后：une fille **blonde**，les yeux **bleus**。\n用 avoir 描述身体：il a **les** yeux bleus。",
+"exo": [
+{
+"q": "___",
+"a": "C'est une petite fille blonde.",
+"alt": [
+"C'est une petite fille aux cheveux blonds.",
+"C'est une jeune fille blonde.",
+"C'est une fillette blonde."
+],
+"zh": "她是一个金发的小女孩。"
+},
+{
+"q": "___",
+"a": "Il a les yeux bleus.",
+"alt": [
+"Il a des yeux bleus.",
+"Il a les yeux très bleus.",
+"Ses yeux sont bleus."
+],
+"zh": "他有一双蓝眼睛。"
+},
+{
+"q": "___",
+"a": "C'est un beau grand garçon.",
+"alt": [
+"C'est un grand et beau garçon.",
+"C'est un grand beau garçon.",
+"Il est grand et beau."
+],
+"zh": "他是一个又高又帅的男孩。"
+},
+{
+"q": "___",
+"a": "Ma mère est très gentille.",
+"alt": [
+"Ma maman est très gentille."
+],
+"zh": "我的妈妈很温柔。"
+},
+{
+"q": "___",
+"a": "J'ai une petite sœur.",
+"alt": [
+"J'ai une jeune sœur.",
+"J'ai une sœur plus jeune.",
+"Moi, j'ai une petite sœur."
+],
+"zh": "我有一个小妹妹。"
+},
+{
+"q": "___",
+"a": "Il a les cheveux noirs.",
+"alt": [
+"Ses cheveux sont noirs.",
+"Il a des cheveux noirs.",
+"Il a les cheveux très noirs."
+],
+"zh": "他的头发是黑色的。"
+},
+{
+"q": "___",
+"a": "C'est une grande femme.",
+"alt": [
+"C'est une femme grande.",
+"Elle est grande."
+],
+"zh": "她是一个高个子女人。"
+},
+{
+"q": "___",
+"a": "Ce sont des étudiants intelligents.",
+"alt": [
+"Ce sont des étudiantes intelligentes.",
+"Ce sont des élèves intelligents.",
+"Ils sont étudiants et intelligents."
+],
+"zh": "他们是聪明的学生。"
+}
+]
+},
+{
+"id": "t-ch10",
+"lvl": "A1",
+"ch": 10,
+"theme": "La maison",
+"tfr": "Traduire : ma maison",
+"tzh": "翻译：我的家",
+"rfr": "**Il y a** : une seule forme, pour un objet ou plusieurs : il y a un salon, il y a des chaises. Négatif : il **n'y a pas de** jardin.\n| préposition | sens | exemple |\n| dans | 在……里 | dans la maison |\n| sur | 在……上 | sur la table |\n| sous | 在……下 | sous le lit |\n| à côté de | 在……旁边 | à côté de la cuisine |\n| devant | 在……前面 | devant la porte |\n| derrière | 在……后面 | derrière le canapé |\n**Possessifs** :\n| personne | masculin | féminin | pluriel |\n| je | mon | ma | mes |\n| tu | ton | ta | tes |\n| il/elle | son | sa | ses |\n| nous | notre | notre | nos |\n| vous | votre | votre | vos |\n| ils/elles | leur | leur | leurs |\nExemple : **ma** chambre est blanche ; **mes** livres sont sur **mon** bureau.\n{f:ma chambre} {p:mes livres}",
+"rzh": "**il y a** 表示“有”，只有一种形式：il y a un salon（有一个客厅），il n'y a pas de jardin（没有花园）。\n| 介词 | 意思 | 例子 |\n| dans | 在……里 | dans la maison |\n| sur | 在……上 | sur la table |\n| sous | 在……下 | sous le lit |\n| à côté de | 在……旁边 | à côté de la cuisine |\n| devant | 在……前面 | devant la porte |\n| derrière | 在……后面 | derrière le canapé |\n**主有形容词**：\n| 人称 | 阳性 | 阴性 | 复数 |\n| je | mon | ma | mes |\n| tu | ton | ta | tes |\n| il/elle | son | sa | ses |\n| nous | notre | notre | nos |\n| vous | votre | votre | vos |\n| ils/elles | leur | leur | leurs |\n例子：**ma** chambre est blanche。",
+"exo": [
+{
+"q": "___",
+"a": "Il y a un salon dans ma maison.",
+"alt": [
+"Dans ma maison, il y a un salon.",
+"Il y a un salon chez moi.",
+"Ma maison a un salon."
+],
+"zh": "我家有一个客厅。"
+},
+{
+"q": "___",
+"a": "Le chat est sous la table.",
+"alt": [
+"Le chat est en dessous de la table.",
+"Il y a un chat sous la table.",
+"Un chat est sous la table."
+],
+"zh": "猫在桌子下面。"
+},
+{
+"q": "___",
+"a": "Ma chambre est au premier étage.",
+"alt": [
+"Ma chambre se trouve au premier étage.",
+"La chambre est au premier étage."
+],
+"zh": "我的房间在二楼。"
+},
+{
+"q": "___",
+"a": "Le livre est sur la table.",
+"alt": [
+"Le livre est posé sur la table.",
+"Il y a un livre sur la table.",
+"Un livre est sur la table."
+],
+"zh": "书在桌子上。"
+},
+{
+"q": "___",
+"a": "Il y a un parc à côté de chez moi.",
+"alt": [
+"À côté de chez moi, il y a un parc.",
+"Un parc est à côté de chez moi.",
+"Il y a un parc à côté de ma maison."
+],
+"zh": "我家旁边有一个公园。"
+},
+{
+"q": "___",
+"a": "Ma chambre est blanche.",
+"alt": [
+"Ma chambre est de couleur blanche.",
+"La chambre est blanche.",
+"Ma chambre est toute blanche."
+],
+"zh": "我的房间是白色的。"
+},
+{
+"q": "___",
+"a": "Il y a une fenêtre derrière le canapé.",
+"alt": [
+"Derrière le canapé, il y a une fenêtre.",
+"Une fenêtre est derrière le canapé."
+],
+"zh": "沙发后面有一个窗户。"
+},
+{
+"q": "___",
+"a": "Il y a cinq pièces dans ma maison.",
+"alt": [
+"Ma maison a cinq pièces.",
+"Dans ma maison, il y a cinq pièces.",
+"Mon appartement a cinq pièces."
+],
+"zh": "我家有五间房。"
+}
+]
+},
+{
+"id": "g-ch10-prep",
+"lvl": "A1",
+"ch": 10,
+"theme": "Les prépositions de lieu",
+"tfr": "Sur, sous, dans, devant, derrière, à côté de",
+"tzh": "上面、下面、里面、前面、后面、旁边",
+"rfr": "**Prépositions de lieu** :\n| préposition | sens | exemple |\n| sur | 在……上面 | Le livre est sur la table. |\n| sous | 在……下面 | Le chat est sous la chaise. |\n| dans | 在……里面 | Le chat est dans la boîte. |\n| devant | 在……前面 | Il est devant la porte. |\n| derrière | 在……后面 | Elle est derrière le canapé. |\n| à côté de | 在……旁边 | Le chat est à côté de la table. |\n| entre | 在……之间 | entre la table et la fenêtre |\n| en face de | 在……对面 | en face de l'école |\n| au-dessus de | 在……上方 | au-dessus du lit |\n**Contraction** : à côté de + le = **à côté du** ; à côté de + les = **à côté des**. de + le = **du** ; de + les = **des**.\n{m:Le chat est à côté du canapé.} {f:La lampe est à côté de la table.} {p:Les chaises sont à côté des fenêtres.}",
+"rzh": "**方位介词**：\n| 介词 | 意思 | 例子 |\n| sur | 在……上面 | Le livre est sur la table. |\n| sous | 在……下面 | Le chat est sous la chaise. |\n| dans | 在……里面 | Le chat est dans la boîte. |\n| devant | 在……前面 | Il est devant la porte. |\n| derrière | 在……后面 | Elle est derrière le canapé. |\n| à côté de | 在……旁边 | à côté de la table |\n| entre | 在……之间 | entre la table et la fenêtre |\n| en face de | 在……对面 | en face de l'école |\n| au-dessus de | 在……上方 | au-dessus du lit |\n注意缩合：à côté de + le = **à côté du**。",
+"exo": [
+{
+"q": "Le chat est ___ la table. [上面]",
+"a": "sur",
+"alt": [],
+"zh": "猫在桌子上。"
+},
+{
+"q": "Le chat est ___ la table. [下面]",
+"a": "sous",
+"alt": [],
+"zh": "猫在桌子下面。"
+},
+{
+"q": "Le chat est ___ la boîte. [里面]",
+"a": "dans",
+"alt": [],
+"zh": "猫在盒子里。"
+},
+{
+"q": "Le chat est ___ la porte. [前面]",
+"a": "devant",
+"alt": [],
+"zh": "猫在门前面。"
+},
+{
+"q": "Le chat est ___ la porte. [后面]",
+"a": "derrière",
+"alt": [],
+"zh": "猫在门后面。"
+},
+{
+"q": "Le chat est ___ la chaise. [旁边]",
+"a": "à côté de",
+"alt": [
+"près de"
+],
+"zh": "猫在椅子旁边。"
+},
+{
+"q": "Le chat est ___ le canapé. [旁边 · + le]",
+"a": "à côté du",
+"alt": [
+"près du"
+],
+"zh": "猫在沙发旁边。"
+},
+{
+"q": "Le chat est ___ la table. [在……上方]",
+"a": "au-dessus de",
+"alt": [],
+"zh": "猫在桌子上方。"
+},
+{
+"q": "L'école est ___ la maison. [对面]",
+"a": "en face de",
+"alt": [],
+"zh": "学校在房子对面。"
+},
+{
+"q": "La cuisine est ___ le salon et la chambre. [在……之间]",
+"a": "entre",
+"alt": [],
+"zh": "厨房在客厅和卧室之间。"
+}
+]
+},
+{
+"id": "g-adverbes",
+"lvl": "A1",
+"ch": 9,
+"theme": "Les adverbes",
+"tfr": "Placer l'adverbe : très, trop, assez, bien, beaucoup",
+"tzh": "副词的位置：很、太、相当、好、很多",
+"rfr": "**Très, trop, assez** se placent devant un adjectif.\n| adverbe | sens | exemple |\n| très | 很 | Il est **très** grand. |\n| trop | 太 | Elle est **trop** fatiguée. |\n| assez | 相当 | Ce livre est **assez** cher. |\n**Beaucoup, bien, mal** se placent après le verbe.\n| adverbe | exemple |\n| beaucoup | Elle travaille **beaucoup**. |\n| bien | Il parle **bien**. |\n| mal | Il chante **mal**. |\n**Passé composé** : l'adverbe court se place entre l'auxiliaire et le participe passé : j'ai **bien** mangé, elle a **beaucoup** travaillé.\n{m:Il est très grand.} {f:Elle est trop fatiguée.} {p:Ils parlent bien.}",
+"rzh": "**副词位置**：très（很）、trop（太）、assez（相当）放在形容词前：Il est **très** grand。\n| 副词 | 意思 | 例子 |\n| très | 很 | très grand |\n| trop | 太 | trop fatiguée |\n| assez | 相当 | assez cher |\n**beaucoup**（很多）、**bien**（好）、**mal**（不好）放在动词后：Il parle **bien**。\n复合过去时中，短副词放在助动词和过去分词之间：j'ai **bien** mangé，elle a **beaucoup** travaillé。",
+"exo": [
+{
+"q": "Il est ___. (grand, très)",
+"a": "très grand",
+"alt": [],
+"zh": "他很高。"
+},
+{
+"q": "Elle est ___. (fatigué, trop)",
+"a": "trop fatiguée",
+"alt": [],
+"zh": "她太累了。"
+},
+{
+"q": "Ce livre est ___. (cher, assez)",
+"a": "assez cher",
+"alt": [],
+"zh": "这本书相当贵。"
+},
+{
+"q": "Il parle ___. (bien)",
+"a": "bien",
+"alt": [],
+"zh": "他话说得好。"
+},
+{
+"q": "Elle travaille ___. (beaucoup)",
+"a": "beaucoup",
+"alt": [],
+"zh": "她工作很多。"
+},
+{
+"q": "Il chante ___. (mal)",
+"a": "mal",
+"alt": [],
+"zh": "他唱得不好。"
+},
+{
+"q": "J'ai ___ mangé. (bien)",
+"a": "bien",
+"alt": [],
+"zh": "我吃得好。"
+},
+{
+"q": "Elle a ___ travaillé. (beaucoup)",
+"a": "beaucoup",
+"alt": [],
+"zh": "她工作了很多。"
+},
+{
+"q": "Tu es ___. (gentil, très)",
+"a": "très gentil",
+"alt": [
+"très gentille"
+],
+"zh": "你很善良。"
+},
+{
+"q": "Elles sont ___. (sympathique, très)",
+"a": "très sympathiques",
+"alt": [],
+"zh": "她们非常友善。"
 }
 ]
 }
