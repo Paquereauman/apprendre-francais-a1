@@ -14,6 +14,12 @@ git checkout main            # revenir à la dernière version
 
 ---
 
+## v7.3 — 2026-12-11 — Chapitre 17 : tous les verbes du A1
+- Fiche « Les verbes du parcours » : être et avoir conjugués, puis les 56 verbes du 1er et du 2e groupe rencontrés dans les 17 chapitres (je porte, j'habite, je me lève…), rangés par thème.
+- Fiche « Les 23 verbes du 3e groupe » : aller, faire, prendre, vouloir, pouvoir… (infinitif + forme avec je).
+- Remplace les anciennes fiches Verbes essentiels, Conjugaison, 7 verbes du 3e groupe et Verbes du quotidien dans le chapitre 17.
+- Audio Denise pour les nouvelles formes ; quiz serveur mis à jour.
+
 ## v7.2 — 2026-12-11 — Illustrations A2
 
 - Une illustration de la mascotte baguette pour chacun des 12 chapitres A2 (`img-ill/ch18.svg` à `ch29.svg`), dans le style de l'A1 (dessinées avec Gemini).
