@@ -64,7 +64,7 @@ aeroport:[["Avant le vol · 登机前",["le billet","le passeport","la valise","
 classe2:[["Parler en classe · 课堂交流",["Répétez après moi","Pouvez-vous répéter ?","Plus lentement, s'il vous plaît","Je ne comprends pas","J'ai une question"]],["Traduire · 翻译",["Comment dit-on… en français ?","Pouvez-vous traduire cette phrase ?","Quelle est la traduction de… ?","Essayez de le dire en français"]],
  ["Le matériel · 学习用品",["Le livre","Le cahier","Le stylo","Le crayon","La gomme","La règle"]],["La classe · 教室",["La classe","Le tableau","L'exercice"]]],
 verbes:[["Regarder, écouter, parler · 看、听、说",["Regardez / Regarde","Écoutez / Écoute","Parlez / Parle"]],["Écrire et colorier · 写和涂色",["Écrivez / Écris","Coloriez / Colorie","Soulignez / Souligne","Entourez / Entoure","Recopiez / Recopie"]],
- ["Manipuler · 动手操作",["Coupez / Coupe","Collez / Colle","Ouvrez / Ouvre","Prenez / Prends","Distribuez / Distribue"]],["Lire et répéter · 读和重复",["Lisez / Lis","Répétez / Répète"]],["Bouger en classe · 课堂动作",["Asseyez-vous / Assis-toi","Levez-vous / Lève-toi","Levez le doigt / Lève le doigt"]]],
+ ["Manipuler · 动手操作",["Coupez / Coupe","Collez / Colle","Ouvrez / Ouvre","Prenez / Prends","Distribuez / Distribue"]],["Lire et répéter · 读和重复",["Lisez / Lis","Répétez / Répète"]],["Bouger en classe · 课堂动作",["Asseyez-vous / Assieds-toi","Levez-vous / Lève-toi","Levez le doigt / Lève le doigt"]]],
 verbes2:[["Communiquer · 交流",["parler","demander","répondre","appeler"]],["Apprendre · 学习",["écouter","regarder","lire","écrire","comprendre","apprendre","répéter"]],["Chercher et aider · 寻找与帮助",["chercher","trouver","aider","attendre"]],["Commencer et finir · 开始与结束",["commencer","finir","ouvrir","fermer"]],
  ["La vie de tous les jours · 日常生活",["travailler","habiter","manger","boire","acheter","dormir"]],["Se déplacer · 移动",["partir","arriver"]]],
 etre:[["Être et avoir · 是与有",["être","avoir"]],["Aller, venir, faire · 去、来、做",["aller","venir","faire"]],["Vouloir, pouvoir, devoir, savoir · 想要、能、必须、知道",["vouloir","pouvoir","devoir","savoir"]],["Prendre, donner, dire… · 拿、给、说……",["prendre","donner","dire","voir","mettre","aimer"]]],
@@ -126,7 +126,7 @@ const REPLACE={
  animaux:{"le poisson":["le poisson rouge","lə pwa.sɔ̃ ʁuʒ","金鱼","jīnyú","🐠"]},
  cheveux:{"gris":["les cheveux gris","le ʃə.vø gʁi","灰白的头发","huībái de tóufa","👵"],"marron":["les yeux marron","le zjø ma.ʁɔ̃","棕色的眼睛","zōngsè de yǎnjing","🟤"]},
  sports:{"le vélo":["le cyclisme","lə si.klism","自行车运动","zìxíngchē yùndòng","🚴"]},
- classe2:{"Le tableau":["Le tableau noir","lə ta.blo nwaʁ","黑板","hēibǎn","🧑‍🏫"]}
+ classe2:{"Le tableau":["Le tableau noir","lə ta.blo nwaʁ","黑板","hēibǎn","⬛"]}
 };
 const ADD={
  conj:[["vous avez","vu za.ve","您有 / 你们有","nín yǒu","👥"],["ils ont","il zɔ̃","他们有","tāmen yǒu","👬"],["tu parles","ty paʁl","你说","nǐ shuō","🗣️"],["il parle","il paʁl","他说","tā shuō","👨"],["nous parlons","nu paʁ.lɔ̃","我们说","wǒmen shuō","👫"],["vous parlez","vu paʁ.le","您说 / 你们说","nín shuō","👥"],["ils parlent","il paʁl","他们说","tāmen shuō","👬"]],

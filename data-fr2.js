@@ -171,9 +171,9 @@ le crabe|lə kʁab|螃蟹|pángxiè|🦀`,"Les animaux · 动物");
 
 /* ---- 7. La chambre & la maison ---- */
 addCat("chambre","Dans la chambre · 在卧室里","🛏️","#4895ef",`
-la chambre|la ʃɑ̃bʁ|卧室|wòshì|🛏️
+la chambre|la ʃɑ̃bʁ|卧室|wòshì|🛌
 le lit|lə li|床|chuáng|🛏️
-l'armoire|laʁ.mwaʁ|衣柜|yīguì|🚪
+l'armoire|laʁ.mwaʁ|衣柜|yīguì|🗄️
 le miroir|lə mi.ʁwaʁ|镜子|jìngzi|🪞
 la lampe|la lɑ̃p|灯|dēng|💡
 la fenêtre|la fə.nɛtʁ|窗户|chuānghu|🪟
@@ -210,7 +210,7 @@ la pomme|la pɔm|苹果|píngguǒ|🍎`,"Fruits & légumes · 水果和蔬菜");
 setItems("viandes",`
 les œufs|le zø|鸡蛋|jīdàn|🥚
 le bœuf|lə bœf|牛肉|niúròu|🥩
-le porc|lə pɔʁ|猪肉|zhūròu|🥓
+le porc|lə pɔʁ|猪肉|zhūròu|🐖
 le poisson|lə pwa.sɔ̃|鱼|yú|🐟
 le poulet|lə pu.lɛ|鸡肉|jīròu|🍗
 le fromage|lə fʁɔ.maʒ|奶酪|nǎilào|🧀
@@ -218,7 +218,7 @@ le lait|lə lɛ|牛奶|niúnǎi|🥛
 le yaourt|lə ja.uʁt|酸奶|suānnǎi|🥣
 le riz|lə ʁi|米饭|mǐfàn|🍚
 les pâtes|le pat|意大利面|yìdàlìmiàn|🍝
-les céréales|le se.ʁe.al|谷物|gǔwù|🥣
+les céréales|le se.ʁe.al|谷物|gǔwù|🌾
 le jambon|lə ʒɑ̃.bɔ̃|火腿|huǒtuǐ|🍖
 le beurre|lə bœʁ|黄油|huángyóu|🧈
 le sucre|lə sykʁ|糖|táng|🍬
@@ -238,18 +238,18 @@ laver|la.ve|洗|xǐ|🚿
 éplucher|e.ply.ʃe|削皮|xiāopí|🥕
 couper|ku.pe|切|qiē|🔪
 ajouter|a.ʒu.te|加入|jiārù|➕
-mélanger|me.lɑ̃.ʒe|搅拌|jiǎobàn|🥣
+mélanger|me.lɑ̃.ʒe|搅拌|jiǎobàn|🥄
 cuire|kɥiʁ|煮 / 烹饪|zhǔ / pēngrèn|🍳`);
 setItems("resto",`
 l'entrée|lɑ̃.tʁe|前菜|qiáncài|🥗
-le plat principal|lə pla pʁɛ̃.si.pal|主菜|zhǔcài|🍝
+le plat principal|lə pla pʁɛ̃.si.pal|主菜|zhǔcài|🍛
 le dessert|lə de.sɛʁ|甜点|tiándiǎn|🍮
 la carte|la kaʁt|菜单|càidān|📜
 la boisson|la bwa.sɔ̃|饮料|yǐnliào|🥤
 le serveur / la serveuse|lə sɛʁ.vœʁ / la sɛʁ.vøz|服务员|fúwùyuán|🤵
 une assiette|yn a.sjɛt|盘子|pánzi|🍽️
 une bouteille d'eau|yn bu.tɛj do|一瓶水|yì píng shuǐ|💧
-un verre|œ̃ vɛʁ|杯子|bēizi|🥂
+un verre|œ̃ vɛʁ|杯子|bēizi|🥃
 une cuillère|yn kɥi.jɛʁ|勺子|sháozi|🥄
 une fourchette|yn fuʁ.ʃɛt|叉子|chāzi|🍴
 un couteau|œ̃ ku.to|刀|dāozi|🔪
@@ -267,7 +267,7 @@ la boucherie|la bu.ʃə.ʁi|肉店|ròudiàn|🥩
 la boulangerie|la bu.lɑ̃ʒ.ʁi|面包店|miànbāodiàn|🥖
 la fromagerie|la fʁɔ.maʒ.ʁi|奶酪店|nǎilàodiàn|🧀
 le marché|lə maʁ.ʃe|市场|shìchǎng|🧺
-le supermarché|lə sy.pɛʁ.maʁ.ʃe|超市|chāoshì|🛒
+le supermarché|lə sy.pɛʁ.maʁ.ʃe|超市|chāoshì|🏬
 la poissonnerie|la pwa.sɔn.ʁi|鱼店|yúdiàn|🐟
 la librairie|la li.bʁɛ.ʁi|书店|shūdiàn|📚
 le restaurant|lə ʁɛs.to.ʁɑ̃|餐厅|cāntīng|🍽️
@@ -295,7 +295,7 @@ le doigt|lə dwa|手指|shǒuzhǐ|☝️
 le genou|lə ʒə.nu|膝盖|xīgài|🦵
 la jambe|la ʒɑ̃b|腿|tuǐ|🦵
 le dos|lə do|背|bèi|🔙
-la hanche|la ɑ̃ʃ|臀部 / 髋|kuān|🕺
+la hanche|la ɑ̃ʃ|髋部|kuānbù|🕺
 la cheville|la ʃə.vij|脚踝|jiǎohuái|🦶
 le pied|lə pje|脚|jiǎo|🦶`,"Le corps · 身体");
 setItems("docteur",`
@@ -359,7 +359,7 @@ l'église|le.gliz|教堂|jiàotáng|⛪
 la mairie|la mɛ.ʁi|市政厅|shìzhèngtīng|🏛️
 le musée|lə my.ze|博物馆|bówùguǎn|🖼️
 la bibliothèque|la bi.bljɔ.tɛk|图书馆|túshūguǎn|📚
-la police|la pɔ.lis|警察局|jǐngchájú|👮
+la police|la pɔ.lis|警察|jǐngchá|👮
 l'aéroport|la.e.ʁɔ.pɔʁ|机场|jīchǎng|✈️`);
 addCat("directions","Se repérer · 问路和方向","🧭","#2a9d8f",`
 à gauche|a goʃ|左边|zuǒbiān|⬅️
@@ -410,7 +410,7 @@ le lac|lə lak|湖|hú|🛶
 la forêt|la fɔ.ʁɛ|森林|sēnlín|🌲
 le village|lə vi.laʒ|村庄|cūnzhuāng|🏘️
 l'hôtel|lo.tɛl|酒店|jiǔdiàn|🏨
-le camping|lə kɑ̃.piŋ|露营地|lùyíngdì|⛺
+le camping|lə kɑ̃.piŋ|露营地|lùyíngdì|🏕️
 la location|la lo.ka.sjɔ̃|租房|zūfáng|🏠
 la chambre d'hôtes|la ʃɑ̃bʁ dot|民宿|mínsù|🛏️
 la ferme|la fɛʁm|农场|nóngchǎng|🚜
@@ -576,7 +576,7 @@ dix mille|di mil|一万|yīwàn|💴
 un million|œ̃ mi.ljɔ̃|一百万|yībǎiwàn|💰
 Ça coûte cent euros|sa kut sɑ̃ ø.ʁo|这个一百欧元|zhège yìbǎi Ōuyuán|💶`);
 setItems("temps",`
-aujourd'hui|o.ʒuʁ.dɥi|今天|jīntiān|📍
+aujourd'hui|o.ʒuʁ.dɥi|今天|jīntiān|📆
 demain|də.mɛ̃|明天|míngtiān|⏭️
 hier|jɛʁ|昨天|zuótiān|⏮️
 maintenant|mɛ̃t.nɑ̃|现在|xiànzài|⏱️
@@ -671,8 +671,8 @@ C'est au bord de la mer|sɛt o bɔʁ də la mɛʁ|在海边|zài hǎibiān|🌊
 On prend la voiture|ɔ̃ pʁɑ̃ la vwa.tyʁ|我们开车去|wǒmen kāichē qù|🚗`);
 
 ext("manger",`
-J'ai faim|ʒe fɛ̃|我饿了|wǒ è le|😋
-J'ai soif|ʒe swaf|我渴了|wǒ kě le|🥵
+J'ai faim|ʒe fɛ̃|我饿了|wǒ è le|🤤
+J'ai soif|ʒe swaf|我渴了|wǒ kě le|🚰
 Je mange|ʒə mɑ̃ʒ|我吃|wǒ chī|🍽️
 Je bois de l'eau|ʒə bwa də lo|我喝水|wǒ hē shuǐ|💧
 Bon appétit !|bɔ̃ na.pe.ti|祝你好胃口！|zhù nǐ hǎo wèikǒu|😋`);

@@ -1,6 +1,6 @@
 // Niveau A2 (12 unités, voir « Progression A2.md »). Format d'une ligne : français | API | 中文 | pinyin | emoji
 addCat("a2u1v","Nouvelles vies : vocabulaire · 新生活：词汇","🏡","#386641",`
-un déménagement|œ̃ de.me.naʒ.mɑ̃|搬家|bānjiā|📦
+un déménagement|œ̃ de.me.naʒ.mɑ̃|搬家|bānjiā|🧳
 un nouveau départ|œ̃ nu.vo de.paʁ|新的开始|xīn de kāishǐ|🌅
 une étape|yn e.tap|阶段|jiēduàn|🪜
 une rencontre|yn ʁɑ̃.kɔ̃tʁ|相遇|xiāngyù|🤝
@@ -140,9 +140,9 @@ J'invite mes voisins et je reçois mes amis.|ʒɛ̃.vit me vwa.zɛ̃ e ʒə ʁə
 `);
 
 addCat("a2u4v","Tous pareils, tous différents : vocabulaire · 大家都一样，又各不相同：词汇","🌈","#b5179e",`
-un point commun|œ̃ pwɛ̃ kɔ.mœ̃|一个共同点|yí gè gòngtóngdiǎn|🤝
+un point commun|œ̃ pwɛ̃ kɔ.mœ̃|一个共同点|yí gè gòngtóngdiǎn|🔗
 une différence|yn di.fe.ʁɑ̃s|一个差异|yí gè chāyì|↔️
-un préjugé|œ̃ pʁe.ʒy.ʒe|一种偏见|yì zhǒng piānjiàn|🧠
+un préjugé|œ̃ pʁe.ʒy.ʒe|一种偏见|yì zhǒng piānjiàn|🙈
 un stéréotype|œ̃ ste.ʁe.ɔ.tip|一种刻板印象|yì zhǒng kèbǎn yìnxiàng|📌
 la tolérance|la tɔ.le.ʁɑ̃s|宽容|kuānróng|🕊️
 le respect|lə ʁɛs.pɛ|尊重|zūnzhòng|🙏
@@ -379,7 +379,7 @@ une réduction|yn ʁe.dyk.sjɔ̃|折扣|zhékòu|🔻
 les soldes (m.)|le sɔld|打折季|dǎzhé jì|🛒
 un budget|œ̃ byd.ʒɛ|预算|yùsuàn|📊
 consommer|kɔ̃.sɔ.me|消费|xiāofèi|💳
-recycler|ʁə.si.kle|回收|huíshōu|♻️
+recycler|ʁə.si.kle|回收|huíshōu|🔃
 jeter|ʒə.te|扔掉|rēngdiào|🚮
 gaspiller|ɡas.pi.je|浪费|làngfèi|💧
 réparer|ʁe.pa.ʁe|修理|xiūlǐ|🔧

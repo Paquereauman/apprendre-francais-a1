@@ -26,7 +26,7 @@ const CATS=[
 ["Regardez / Regarde","ʁə.gaʁ.de / ʁə.gaʁd","看","kàn","👀"],["Écoutez / Écoute","e.ku.te / e.kut","听","tīng","👂"],["Parlez / Parle","paʁ.le / paʁl","说","shuō","🗣️"],["Écrivez / Écris","e.kʁi.ve / e.kʁi","写","xiě","✍️"],
 ["Coloriez / Colorie","kɔ.lɔ.ʁje / kɔ.lɔ.ʁi","涂色","túsè","🖍️"],["Soulignez / Souligne","su.li.ɲe / su.liɲ","划线","huàxiàn","🔠"],["Entourez / Entoure","ɑ̃.tu.ʁe / ɑ̃.tuʁ","圈出","quān chū","⭕"],["Coupez / Coupe","ku.pe / kup","剪","jiǎn","✂️"],
 ["Ouvrez / Ouvre","u.vʁe / uvʁ","打开","dǎkāi","📕"],["Collez / Colle","kɔ.le / kɔl","粘贴","zhāntiē","🧴"],["Lisez / Lis","li.ze / li","读","dú","📖"],["Prenez / Prends","pʁə.ne / pʁɑ̃","拿","ná","🖊️"],
-["Répétez / Répète","ʁe.pe.te / ʁe.pɛt","重复","chóngfù","🔁"],["Distribuez / Distribue","dis.tʁi.bɥe / dis.tʁi.by","分发","fēnfā","📤"],["Asseyez-vous / Assis-toi","a.sɛ.je vu / a.si twa","请坐","qǐng zuò","🪑"],["Levez-vous / Lève-toi","lə.ve vu / lɛv twa","请起立","qǐng qǐlì","🧍"],
+["Répétez / Répète","ʁe.pe.te / ʁe.pɛt","重复","chóngfù","🔁"],["Distribuez / Distribue","dis.tʁi.bɥe / dis.tʁi.by","分发","fēnfā","📤"],["Asseyez-vous / Assieds-toi","a.sɛ.je vu / a.sje twa","请坐","qǐng zuò","🪑"],["Levez-vous / Lève-toi","lə.ve vu / lɛv twa","请起立","qǐng qǐlì","🧍"],
 ["Levez le doigt / Lève le doigt","lə.ve lə dwa / lɛv lə dwa","举手","jǔ shǒu","☝️"],["Recopiez / Recopie","ʁə.kɔ.pje / ʁə.kɔ.pi","抄写","chāoxiě","📋"]]},
 {id:"verbes2",name:"Verbes du quotidien · 日常动词",icon:"🏃",color:"#9b5de5",items:[
 ["parler","paʁ.le","说话","shuōhuà","🗣️"],["écouter","e.ku.te","听","tīng","👂"],["regarder","ʁə.gaʁ.de","看","kàn","👁️"],["lire","liʁ","读","dú","📖"],["écrire","e.kʁiʁ","写","xiě","✏️"],["comprendre","kɔ̃.pʁɑ̃dʁ","明白 / 懂","dǒng","💡"],
@@ -45,7 +45,7 @@ const CATS=[
 {id:"resto",name:"Au restaurant · 餐厅",icon:"🍽️",color:"#e76f51",items:[
 ["la carte","la kaʁt","菜单","càidān","📜"],["l'addition","la.di.sjɔ̃","账单","zhàngdān","🧾"],["une table","yn tabl","一张桌子","yì zhāng zhuōzi","🪑"],["le serveur","lə sɛʁ.vœʁ","服务员","fúwùyuán","🤵"],["l'entrée","lɑ̃.tʁe","前菜","qiáncài","🥗"],
 ["le plat","lə pla","主菜","zhǔcài","🍝"],["le dessert","lə de.sɛʁ","甜点","tiándiǎn","🍮"],["Je voudrais","ʒə vu.dʁɛ","我想要","wǒ xiǎng yào","🙏"],["C'est combien ?","sɛ kɔ̃.bjɛ̃","多少钱？","duōshao qián","💶"],["C'est délicieux","sɛ de.li.sjø","真好吃","zhēn hǎochī","😋"],
-["une fourchette","yn fuʁ.ʃɛt","叉子","chāzi","🍴"],["un couteau","œ̃ ku.to","刀","dāo","🔪"],["une cuillère","yn kɥi.jɛʁ","勺子","sháozi","🥄"],["un verre","œ̃ vɛʁ","杯子","bēizi","🥂"]]},
+["une fourchette","yn fuʁ.ʃɛt","叉子","chāzi","🍴"],["un couteau","œ̃ ku.to","刀","dāo","🔪"],["une cuillère","yn kɥi.jɛʁ","勺子","sháozi","🥄"],["un verre","œ̃ vɛʁ","杯子","bēizi","🥃"]]},
 {id:"docteur",name:"Chez le docteur · 看医生",icon:"🩺",color:"#2bb673",items:[
 ["le médecin","lə med.sɛ̃","医生","yīshēng","👨‍⚕️"],["l'hôpital","lo.pi.tal","医院","yīyuàn","🏥"],["la pharmacie","la faʁ.ma.si","药店","yàodiàn","💊"],["le médicament","lə me.di.ka.mɑ̃","药","yào","💊"],
 ["J'ai mal","ʒe mal","我疼","wǒ téng","😣"],["la tête","la tɛt","头","tóu","🤕"],["le ventre","lə vɑ̃tʁ","肚子","dùzi","🤢"],["la gorge","la gɔʁʒ","喉咙","hóulóng","😮"],["la dent","la dɑ̃","牙齿","yáchǐ","🦷"],
@@ -68,10 +68,10 @@ const CATS=[
 ["le métro","lə me.tʁo","地铁","dìtiě","🚇"],["la voiture","la vwa.tyʁ","汽车","qìchē","🚗"],["le bus","lə bys","公交车","gōngjiāochē","🚌"],["le train","lə tʁɛ̃","火车","huǒchē","🚆"],["l'avion","la.vjɔ̃","飞机","fēijī","✈️"]]},
 {id:"taxi",name:"Taxi & hôtel · 出租车和酒店",icon:"🚕",color:"#fb8500",items:[
 ["le taxi","lə tak.si","出租车","chūzūchē","🚕"],["à gauche","a goʃ","向左","xiàng zuǒ","⬅️"],["à droite","a dʁwat","向右","xiàng yòu","➡️"],["tout droit","tu dʁwa","直走","zhí zǒu","⬆️"],["Où est… ?","u ɛ","……在哪里？","zài nǎlǐ","📍"],
-["l'hôtel","lo.tɛl","酒店","jiǔdiàn","🏨"],["la chambre","la ʃɑ̃bʁ","房间","fángjiān","🛏️"],["la clé","la kle","钥匙","yàoshi","🔑"],["la valise","la va.liz","行李箱","xínglixiāng","🧳"],["le passeport","lə pas.pɔʁ","护照","hùzhào","🛂"]]},
+["l'hôtel","lo.tɛl","酒店","jiǔdiàn","🏨"],["la chambre","la ʃɑ̃bʁ","房间","fángjiān","🛌"],["la clé","la kle","钥匙","yàoshi","🔑"],["la valise","la va.liz","行李箱","xínglixiāng","🧳"],["le passeport","lə pas.pɔʁ","护照","hùzhào","🛂"]]},
 {id:"temps",name:"Le temps · 时间",icon:"📅",color:"#06a77d",items:[
 ["lundi","lœ̃.di","星期一","xīngqī yī","1️⃣"],["mardi","maʁ.di","星期二","xīngqī èr","2️⃣"],["mercredi","mɛʁ.kʁə.di","星期三","xīngqī sān","3️⃣"],["jeudi","ʒø.di","星期四","xīngqī sì","4️⃣"],
-["vendredi","vɑ̃.dʁə.di","星期五","xīngqī wǔ","5️⃣"],["samedi","sam.di","星期六","xīngqī liù","6️⃣"],["dimanche","di.mɑ̃ʃ","星期日","xīngqī rì","7️⃣"],["aujourd'hui","o.ʒuʁ.dɥi","今天","jīntiān","📍"],
+["vendredi","vɑ̃.dʁə.di","星期五","xīngqī wǔ","5️⃣"],["samedi","sam.di","星期六","xīngqī liù","6️⃣"],["dimanche","di.mɑ̃ʃ","星期日","xīngqī rì","7️⃣"],["aujourd'hui","o.ʒuʁ.dɥi","今天","jīntiān","📆"],
 ["demain","də.mɛ̃","明天","míngtiān","⏭️"],["hier","jɛʁ","昨天","zuótiān","⏮️"],["le matin","lə ma.tɛ̃","早上","zǎoshang","🌅"],["le soir","lə swaʁ","晚上","wǎnshang","🌆"],["l'heure","lœʁ","小时 / 点钟","xiǎoshí","🕐"],["le jour","lə ʒuʁ","天 / 白天","tiān","☀️"]]},
 {id:"meteo",name:"La météo · 天气",icon:"⛅",color:"#4895ef",items:[
 ["le soleil","lə sɔ.lɛj","太阳","tàiyáng","☀️"],["la pluie","la plɥi","雨","yǔ","🌧️"],["la neige","la nɛʒ","雪","xuě","❄️"],["le vent","lə vɑ̃","风","fēng","💨"],["le nuage","lə nɥaʒ","云","yún","☁️"],["Il fait beau","il fɛ bo","天气好","tiānqì hǎo","🌤️"],["Il fait froid","il fɛ fʁwa","天气冷","tiānqì lěng","🥶"],["Il pleut","il plø","下雨","xiàyǔ","☔"]]},
@@ -80,21 +80,21 @@ const CATS=[
 {id:"loisirs",name:"Loisirs · 爱好",icon:"⚽",color:"#06d6a0",items:[
 ["la musique","la my.zik","音乐","yīnyuè","🎵"],["le sport","lə spɔʁ","运动","yùndòng","🏃"],["le football","lə fut.bol","足球","zúqiú","⚽"],["le cinéma","lə si.ne.ma","电影院","diànyǐngyuàn","🎬"],["le livre","lə livʁ","书","shū","📚"],["voyager","vwa.ja.ʒe","旅行","lǚxíng","🌍"],["nager","na.ʒe","游泳","yóuyǒng","🏊"],["le téléphone","lə te.le.fɔn","手机 / 电话","shǒujī","📱"]]}
 ,{id:"maison",name:"Pièces de la maison · 房间",icon:"🏠",color:"#8d5a97",items:[
-["la cuisine","la kɥi.zin","厨房","chúfáng","🍳"],["la chambre","la ʃɑ̃bʁ","卧室","wòshì","🛏️"],["le salon","lə sa.lɔ̃","客厅","kètīng","🛋️"],["la salle de bains","la sal də bɛ̃","浴室","yùshì","🛁"],["les toilettes","le twa.lɛt","厕所","cèsuǒ","🚽"],
+["la cuisine","la kɥi.zin","厨房","chúfáng","🍳"],["la chambre","la ʃɑ̃bʁ","卧室","wòshì","🛌"],["le salon","lə sa.lɔ̃","客厅","kètīng","🛋️"],["la salle de bains","la sal də bɛ̃","浴室","yùshì","🛁"],["les toilettes","le twa.lɛt","厕所","cèsuǒ","🚽"],
 ["la salle à manger","la sal a mɑ̃.ʒe","餐厅（家里）","fàntīng","🍽️"],["le jardin","lə ʒaʁ.dɛ̃","花园","huāyuán","🌳"],["le balcon","lə bal.kɔ̃","阳台","yángtái","🪴"],["la porte","la pɔʁt","门","mén","🚪"],["la fenêtre","la fə.nɛtʁ","窗户","chuānghu","🪟"],
 ["la table","la tabl","桌子","zhuōzi","🪑"],["la chaise","la ʃɛz","椅子","yǐzi","💺"],["le lit","lə li","床","chuáng","🛏️"],["l'escalier","lɛs.ka.lje","楼梯","lóutī","🪜"]]}
 ,{id:"commerces",name:"Les commerces · 商店",icon:"🏪",color:"#fb8500",items:[
-["la boulangerie","la bu.lɑ̃ʒ.ʁi","面包店","miànbāodiàn","🥖"],["la boucherie","la bu.ʃə.ʁi","肉店","ròudiàn","🥩"],["la pharmacie","la faʁ.ma.si","药店","yàodiàn","💊"],["le supermarché","lə sy.pɛʁ.maʁ.ʃe","超市","chāoshì","🛒"],
+["la boulangerie","la bu.lɑ̃ʒ.ʁi","面包店","miànbāodiàn","🥖"],["la boucherie","la bu.ʃə.ʁi","肉店","ròudiàn","🥩"],["la pharmacie","la faʁ.ma.si","药店","yàodiàn","💊"],["le supermarché","lə sy.pɛʁ.maʁ.ʃe","超市","chāoshì","🏬"],
 ["la librairie","la li.bʁɛ.ʁi","书店","shūdiàn","📚"],["la poste","la pɔst","邮局","yóujú","📮"],["la banque","la bɑ̃k","银行","yínháng","🏦"],["le café","lə ka.fe","咖啡馆","kāfēiguǎn","☕"],["le magasin de vêtements","lə ma.ga.zɛ̃ də vɛt.mɑ̃","服装店","fúzhuāngdiàn","👗"],
 ["la pâtisserie","la pa.tis.ʁi","甜品店","tiánpǐndiàn","🥐"],["le fleuriste","lə flœ.ʁist","花店","huādiàn","💐"],["le marché","lə maʁ.ʃe","市场","shìchǎng","🧺"]]}
 ,{id:"marche",name:"Au marché · 在市场",icon:"🧺",color:"#2bb673",items:[
-["Je voudrais un kilo de…","ʒə vu.dʁɛ œ̃ ki.lo də","我想要一公斤……","wǒ xiǎng yào yì gōngjīn","⚖️"],["un kilo","œ̃ ki.lo","一公斤","yì gōngjīn","⚖️"],["une livre","yn livʁ","一斤（500克）","yì jīn","⚖️"],["Combien ça coûte ?","kɔ̃.bjɛ̃ sa kut","这个多少钱？","zhège duōshao qián","💶"],
+["Je voudrais un kilo de…","ʒə vu.dʁɛ œ̃ ki.lo də","我想要一公斤……","wǒ xiǎng yào yì gōngjīn","⚖️"],["un kilo","œ̃ ki.lo","一公斤","yì gōngjīn","⚖️"],["une livre","yn livʁ","一斤（500克）","yì jīn","⚖️"],["Combien ça coûte ?","kɔ̃.bjɛ̃ sa kut","这个多少钱？","zhège duōshao qián","💰"],
 ["frais","fʁɛ","新鲜","xīnxiān","🌿"],["Un peu plus","œ̃ pø ply","再多一点","zài duō yìdiǎn","➕"],["Un peu moins","œ̃ pø mwɛ̃","再少一点","zài shǎo yìdiǎn","➖"],["C'est tout","sɛ tu","就这些","jiù zhèxiē","✅"],["Voilà","vwa.la","给你","gěi nǐ","🤲"],["la monnaie","la mɔ.nɛ","零钱 / 找零","língqián","🪙"],["le panier","lə pa.nje","篮子","lánzi","🧺"]]}
 ,{id:"fruits",name:"Fruits & légumes · 水果和蔬菜",icon:"🍎",color:"#e63946",items:[
 ["la pomme","la pɔm","苹果","píngguǒ","🍎"],["la banane","la ba.nan","香蕉","xiāngjiāo","🍌"],["l'orange","lɔ.ʁɑ̃ʒ","橙子","chéngzi","🍊"],["la fraise","la fʁɛz","草莓","cǎoméi","🍓"],["le raisin","lə ʁɛ.zɛ̃","葡萄","pútao","🍇"],["le citron","lə si.tʁɔ̃","柠檬","níngméng","🍋"],
 ["la tomate","la tɔ.mat","西红柿","xīhóngshì","🍅"],["la carotte","la ka.ʁɔt","胡萝卜","húluóbo","🥕"],["la pomme de terre","la pɔm də tɛʁ","土豆","tǔdòu","🥔"],["l'oignon","lɔ.ɲɔ̃","洋葱","yángcōng","🧅"],["la salade","la sa.lad","生菜 / 沙拉","shēngcài","🥬"],["le champignon","lə ʃɑ̃.pi.ɲɔ̃","蘑菇","mógu","🍄"]]}
 ,{id:"viandes",name:"Viandes & produits · 肉类和食品",icon:"🥩",color:"#c1121f",items:[
-["le poulet","lə pu.lɛ","鸡肉","jīròu","🍗"],["le bœuf","lə bœf","牛肉","niúròu","🥩"],["le porc","lə pɔʁ","猪肉","zhūròu","🥓"],["le jambon","lə ʒɑ̃.bɔ̃","火腿","huǒtuǐ","🍖"],["les pâtes","le pat","意大利面","yìdàlìmiàn","🍝"],["le beurre","lə bœʁ","黄油","huángyóu","🧈"],
+["le poulet","lə pu.lɛ","鸡肉","jīròu","🍗"],["le bœuf","lə bœf","牛肉","niúròu","🥩"],["le porc","lə pɔʁ","猪肉","zhūròu","🐖"],["le jambon","lə ʒɑ̃.bɔ̃","火腿","huǒtuǐ","🍖"],["les pâtes","le pat","意大利面","yìdàlìmiàn","🍝"],["le beurre","lə bœʁ","黄油","huángyóu","🧈"],
 ["le sucre","lə sykʁ","糖","táng","🍬"],["le sel","lə sɛl","盐","yán","🧂"],["la soupe","la sup","汤","tāng","🍲"],["la glace","la glas","冰淇淋","bīngqílín","🍦"],["le chocolat","lə ʃɔ.kɔ.la","巧克力","qiǎokèlì","🍫"],["le jus d'orange","lə ʒy dɔ.ʁɑ̃ʒ","橙汁","chéngzhī","🧃"]]}
 ,{id:"sports",name:"Les sports · 运动",icon:"⚽",color:"#06d6a0",items:[
 ["le football","lə fut.bol","足球","zúqiú","⚽"],["le basket","lə bas.kɛt","篮球","lánqiú","🏀"],["le tennis","lə te.nis","网球","wǎngqiú","🎾"],["la natation","la na.ta.sjɔ̃","游泳","yóuyǒng","🏊"],["la course","la kuʁs","跑步","pǎobù","🏃"],["le vélo","lə ve.lo","骑自行车","qí zìxíngchē","🚴"],

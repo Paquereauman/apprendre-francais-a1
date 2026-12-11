@@ -7,8 +7,8 @@ window.EXO=[
 "theme": "L'impératif",
 "tfr": "Donner des consignes",
 "tzh": "发出指令",
-"rfr": "L'impératif sert à donner un ordre ou un conseil. Pour « tu », on enlève le -s des verbes en -er. Pour « nous » et « vous », on garde la forme du présent. À la forme négative, on dit « Ne ... pas ».",
-"rzh": "命令式用来发出命令或建议。对于「tu」，以 -er 结尾的动词要去掉 -s。对于「nous」和「vous」，保留现在时的形式。否定形式用「Ne ... pas」。",
+"rfr": "L'impératif sert à donner un ordre ou un conseil. Pour « tu », on enlève le -s des verbes en -er. Pour « nous » et « vous », on garde la forme du présent. À la forme négative, on dit « Ne ... pas ».\n\n**Impératifs irréguliers**\n| Verbe | (tu) | (vous) |\n| faire | **fais** | **faites** |\n| être | **sois** | **soyez** |\n| avoir | **aie** | **ayez** |\n| aller | **va** | **allez** |\n\n**Exemples** : **Fais** tes devoirs ! / **Soyez** gentils !",
+"rzh": "命令式用来发出命令或建议。对于「tu」，以 -er 结尾的动词要去掉 -s。对于「nous」和「vous」，保留现在时的形式。否定形式用「Ne ... pas」。\n\n**不规则命令式**\n| 动词 | (tu) | (vous) |\n| faire（做） | **fais** | **faites** |\n| être（是） | **sois** | **soyez** |\n| avoir（有） | **aie** | **ayez** |\n| aller（去） | **va** | **allez** |\n\n**例句**：**Fais** tes devoirs ! 做你的作业！/ **Soyez** gentils ! 乖一点！",
 "exo": [
 {
 "q": "___ la porte, s'il te plaît. (fermer)",
@@ -122,7 +122,9 @@ window.EXO=[
 {
 "q": "Pour voir un médecin, je vais ___.",
 "a": "à l'hôpital",
-"alt": [],
+"alt": [
+"chez le médecin"
+],
 "zh": "为了看医生，我去医院。"
 },
 {
@@ -263,8 +265,8 @@ window.EXO=[
 "theme": "Être et avoir au présent",
 "tfr": "Je suis, tu as...",
 "tzh": "être 和 avoir 的现在时",
-"rfr": "« Être » et « avoir » sont les deux verbes les plus importants. On dit « je suis », « tu es », « il est » et « j'ai », « tu as », « il a ». Ils servent aussi à se présenter : « Je suis étudiant », « J'ai vingt ans ».",
-"rzh": "「être」和「avoir」是最重要的两个动词。我们说「je suis」「tu es」「il est」，以及「j'ai」「tu as」「il a」。它们也用来介绍自己：「Je suis étudiant」（我是学生）、「J'ai vingt ans」（我二十岁）。",
+"rfr": "« Être » et « avoir » sont les deux verbes les plus importants. On dit « je suis », « tu es », « il est » et « j'ai », « tu as », « il a ». Ils servent aussi à se présenter : « Je suis étudiant », « J'ai vingt ans ».\n\n**Conjugaison**\n| Personne | être | avoir |\n| je | suis | j'ai |\n| tu | es | as |\n| il / elle | est | a |\n| nous | sommes | avons |\n| vous | êtes | avez |\n| ils / elles | sont | ont |\n\n**Exemples** : Je **suis** à la maison. / Ils **ont** un chien.",
+"rzh": "「être」和「avoir」是最重要的两个动词。我们说「je suis」「tu es」「il est」，以及「j'ai」「tu as」「il a」。它们也用来介绍自己：「Je suis étudiant」（我是学生）、「J'ai vingt ans」（我二十岁）。\n\n**变位**\n| 人称 | être | avoir |\n| je | suis | j'ai |\n| tu | es | as |\n| il / elle | est | a |\n| nous | sommes | avons |\n| vous | êtes | avez |\n| ils / elles | sont | ont |\n\n**例句**：Je **suis** à la maison. 我在家。/ Ils **ont** un chien. 他们有一只狗。",
 "exo": [
 {
 "q": "Je ___ étudiant.",
@@ -323,8 +325,8 @@ window.EXO=[
 "theme": "Poser des questions",
 "tfr": "Quel, où, combien...",
 "tzh": "提问",
-"rfr": "« Quel » s'accorde avec le nom : quel, quelle, quels, quelles. On utilise « où » pour le lieu, « quand » pour le temps et « comment » pour la manière. « Combien » demande une quantité.",
-"rzh": "「quel」要和名词配合：quel、quelle、quels、quelles。用「où」问地点，用「quand」问时间，用「comment」问方式。「combien」用来问数量。",
+"rfr": "« Quel » s'accorde avec le nom : quel, quelle, quels, quelles. On utilise « où » pour le lieu, « quand » pour le temps et « comment » pour la manière. « Combien » demande une quantité.\n\n**Qu'est-ce que**\n| Question | Exemple |\n| qu'est-ce que + sujet + verbe | **Qu'est-ce que** tu manges ? |\n| qu'est-ce que c'est ? | **Qu'est-ce que** c'est ? |\n\n**Exemple** : **Qu'est-ce que** tu fais ce soir ?",
+"rzh": "「quel」要和名词配合：quel、quelle、quels、quelles。用「où」问地点，用「quand」问时间，用「comment」问方式。「combien」用来问数量。\n\n**Qu'est-ce que**\n| 问句 | 例句 |\n| qu'est-ce que + 主语 + 动词 | **Qu'est-ce que** tu manges ? 你吃什么？ |\n| qu'est-ce que c'est ? | **Qu'est-ce que** c'est ? 这是什么？ |\n\n**例句**：**Qu'est-ce que** tu fais ce soir ? 你今晚做什么？",
 "exo": [
 {
 "q": "___ âge as-tu ?",
@@ -654,8 +656,8 @@ window.EXO=[
 "theme": "Le présent en -er et -ir",
 "tfr": "Parler, finir...",
 "tzh": "第一组和第二组动词的现在时",
-"rfr": "Les verbes en -er perdent leur terminaison et prennent -e, -es, -e, -ons, -ez, -ent. « Manger » devient « nous mangeons » et « commencer » devient « nous commençons ». Les verbes en -ir comme « finir » font « nous finissons ».",
-"rzh": "以 -er 结尾的动词去掉词尾，加上 -e、-es、-e、-ons、-ez、-ent。「manger」变成「nous mangeons」，「commencer」变成「nous commençons」。像「finir」这样的 -ir 动词变成「nous finissons」。",
+"rfr": "Les verbes en -er perdent leur terminaison et prennent -e, -es, -e, -ons, -ez, -ent. « Manger » devient « nous mangeons » et « commencer » devient « nous commençons ». Les verbes en -ir comme « finir » font « nous finissons ».\n\n**Verbes pronominaux**\n| Personne | Pronom | Exemple |\n| je | me (m') | je **m'appelle** |\n| tu | te (t') | tu **te lèves** |\n| il / elle | se (s') | il **se lave** |\n| nous | nous | nous **nous levons** |\n| vous | vous | vous **vous levez** |\n| ils / elles | se (s') | ils **se couchent** |\n\n**Exemples** : Je **m'appelle** Marie. / Tu **te lèves** à sept heures.",
+"rzh": "以 -er 结尾的动词去掉词尾，加上 -e、-es、-e、-ons、-ez、-ent。「manger」变成「nous mangeons」，「commencer」变成「nous commençons」。像「finir」这样的 -ir 动词变成「nous finissons」。\n\n**代动词**\n| 人称 | 代词 | 例句 |\n| je | me (m') | je **m'appelle** 我叫 |\n| tu | te (t') | tu **te lèves** 你起床 |\n| il / elle | se (s') | il **se lave** 他洗澡 |\n| nous | nous | nous **nous levons** 我们起床 |\n| vous | vous | vous **vous levez** 你们起床 |\n| ils / elles | se (s') | ils **se couchent** 他们睡觉 |\n\n**例句**：Je **m'appelle** Marie. 我叫玛丽。/ Tu **te lèves** à sept heures. 你七点起床。",
 "exo": [
 {
 "q": "Je ___ français. (parler)",
@@ -774,8 +776,8 @@ window.EXO=[
 "theme": "Prépositions de temps",
 "tfr": "Les prépositions de temps",
 "tzh": "时间介词",
-"rfr": "Utilise « à » pour l'heure et « en » pour le mois, l'année ou la saison. On dit « au printemps », mais « en été », « en automne » et « en hiver ». « Pendant » indique une durée, « pour » une durée prévue et « depuis » le début d'une action qui continue. « Dans » indique un moment futur et « avant » / « après » situent par rapport à un autre moment.",
-"rzh": "用「à」表示钟点，用「en」表示月份、年份或季节。春天说「au printemps」，但夏天、秋天、冬天说「en été」、「en automne」、「en hiver」。「pendant」表示持续时间，「pour」表示预计的时长，「depuis」表示动作从过去开始并持续到现在。「dans」表示从现在起的将来时间，「avant」和「après」表示相对于另一个时间的前后。",
+"rfr": "Les prépositions de temps\n| Préposition | Emploi | Exemple |\n| à | heure, moment précis | Le cours commence **à** huit heures. |\n| en | mois, année, saison (sauf le printemps) | Mon anniversaire est **en** mai. |\n| au | printemps seulement | Les fleurs poussent **au** printemps. |\n| pendant | durée complète, action terminée | J'ai habité à Paris **pendant** cinq ans. |\n| pour | durée prévue | Nous partons **pour** une semaine. |\n| depuis | début d'une action qui continue | J'apprends le français **depuis** deux ans. |\n| dans | moment futur | Le médecin arrive **dans** dix minutes. |\n| avant / après | avant ou après un autre moment | Je me lave les dents **avant** et **après** le repas. |\n\n**Saisons** : au printemps, mais **en** été, **en** automne et **en** hiver.\n**Heure et date** : à huit heures, à midi ; le 3 mai, **en** 2020, **au** xxie siècle.\n**Temps du verbe** : **depuis** + présent (« j'apprends ») ; **pendant** + passé composé (« j'ai habité ») ; **dans** + futur (« il arrivera »).",
+"rzh": "时间介词\n| 介词 | 用法 | 例句 |\n| à | 钟点、确切时刻 | Le cours commence **à** huit heures. 课程八点开始。 |\n| en | 月份、年份、季节（春天除外） | Mon anniversaire est **en** mai. 我的生日在五月。 |\n| au | 只用于春天 au printemps | Les fleurs poussent **au** printemps. 花在春天生长。 |\n| pendant | 完整的一段时间，动作已结束 | J'ai habité à Paris **pendant** cinq ans. 我在巴黎住过五年。 |\n| pour | 预计的时长 | Nous partons **pour** une semaine. 我们去一周。 |\n| depuis | 仍在继续的动作的起点 | J'apprends le français **depuis** deux ans. 我学法语两年了。 |\n| dans | 将来的时刻 | Le médecin arrive **dans** dix minutes. 医生十分钟后到。 |\n| avant / après | 在另一时刻之前/之后 | Je me lave les dents **avant** et **après** le repas. 我饭前饭后刷牙。 |\n\n**季节**：au printemps，但 **en** été、**en** automne、**en** hiver。\n**钟点和日期**：à huit heures、à midi；le 3 mai、**en** 2020、**au** xxie siècle。\n**动词时态**：**depuis** + 现在时（j'apprends）；**pendant** + 复合过去时（j'ai habité）；**dans** + 将来时（il arrivera）。",
 "exo": [
 {
 "q": "Le cours commence ___ huit heures.",
@@ -790,7 +792,7 @@ window.EXO=[
 "zh": "我的生日在五月。"
 },
 {
-"q": "Les fleurs poussent ___ printemps.",
+"q": "Les fleurs poussent ___ printemps. [m. · à + le]",
 "a": "au",
 "alt": [],
 "zh": "花在春天生长。"
@@ -807,7 +809,8 @@ window.EXO=[
 "q": "Nous partons en vacances ___ une semaine.",
 "a": "pour",
 "alt": [
-"pendant"
+"pendant",
+"durant"
 ],
 "zh": "我们去度假一周。"
 },
@@ -839,8 +842,8 @@ window.EXO=[
 "theme": "Temps proches et pronoms toniques",
 "tfr": "Le passé récent, le présent continu et le futur proche",
 "tzh": "最近过去时、进行时和最近将来时",
-"rfr": "Le passé récent se forme avec « venir de » + infinitif : « Je viens de manger ». Pour une action en cours, on utilise « être en train de » + infinitif. Le futur proche se forme avec « aller » + infinitif : « Je vais partir ». Après une préposition, on utilise un pronom tonique : « avec moi », « chez elle », « pour eux ».",
-"rzh": "最近过去时用「venir de」+ 动词原形，例如「Je viens de manger」。正在进行的动作用「être en train de」+ 动词原形。最近将来时用「aller」+ 动词原形，例如「Je vais partir」。介词后面用重读人称代词，例如「avec moi」、「chez elle」、「pour eux」。",
+"rfr": "Le passé récent : venir au présent + de + infinitif\n| Personne | Forme | Exemple |\n| je | je viens de + inf. | Je viens d'arriver. |\n| tu | tu viens de + inf. | Tu viens de partir. |\n| il / elle | il vient de + inf. | Elle vient de téléphoner. |\n| nous | nous venons de + inf. | Nous venons de déménager. |\n| vous | vous venez de + inf. | Vous venez de commencer. |\n| ils / elles | ils viennent de + inf. | Ils viennent de s'installer. |\n\n**Attention** : « de » devient « d' » devant une voyelle : je viens d'**arriver**.\n\nL'action en cours : être au présent + en train de + infinitif\n| Personne | Forme | Exemple |\n| je | je suis en train de + inf. | Je suis en train de ranger. |\n| tu | tu es en train de + inf. | Tu es en train de lire. |\n| il / elle | il est en train de + inf. | Elle est en train de cuisiner. |\n| nous | nous sommes en train de + inf. | Nous sommes en train de déménager. |\n| vous | vous êtes en train de + inf. | Vous êtes en train de travailler. |\n| ils / elles | ils sont en train de + inf. | Ils sont en train de discuter. |\n\nLe futur proche : aller au présent + infinitif\n| Personne | Forme | Exemple |\n| je | je vais + inf. | Je vais partir demain. |\n| tu | tu vas + inf. | Tu vas changer de quartier. |\n| il / elle | il va + inf. | Il va s'installer à Lyon. |\n| nous | nous allons + inf. | Nous allons visiter l'appartement. |\n| vous | vous allez + inf. | Vous allez rencontrer les voisins. |\n| ils / elles | ils vont + inf. | Elles vont déménager. |\n\nLes trois moments\n| Moment | Forme | Exemple |\n| passé récent | venir de + inf. | Je viens de signer le bail. |\n| présent continu | être en train de + inf. | Je suis en train de faire les cartons. |\n| futur proche | aller + inf. | Je vais m'installer samedi. |\n\nLes pronoms toniques\n| Personne | Pronom | Exemple |\n| je | moi | avec moi |\n| tu | toi | chez toi |\n| il | lui | pour lui |\n| elle | elle | avec elle |\n| nous | nous | chez nous |\n| vous | vous | pour vous |\n| ils | eux | avec eux |\n| elles | elles | chez elles |\n\nAprès une préposition (avec, chez, pour, sans, à), on utilise le pronom tonique : « Tu viens **avec moi** ? », « Ce cadeau est **pour elle** », « Elles partent **sans lui** ».\n\ndepuis / il y a / pendant\n| Mot | Emploi | Exemple |\n| depuis | début d'une action qui continue | J'habite ici **depuis** deux ans. |\n| il y a | moment passé précis | Je suis arrivé **il y a** deux ans. |\n| pendant | durée complète, action finie | J'ai habité à Paris **pendant** cinq ans. |",
+"rzh": "最近过去时：venir（现在时）+ de + 动词原形\n| 人称 | 形式 | 例句 |\n| je | je viens de + inf. | Je viens d'arriver. 我刚到。 |\n| tu | tu viens de + inf. | Tu viens de partir. 你刚走。 |\n| il / elle | il vient de + inf. | Elle vient de téléphoner. 她刚打过电话。 |\n| nous | nous venons de + inf. | Nous venons de déménager. 我们刚搬家。 |\n| vous | vous venez de + inf. | Vous venez de commencer. 你们刚开始。 |\n| ils / elles | ils viennent de + inf. | Ils viennent de s'installer. 他们刚安顿下来。 |\n\n**注意**：de 在元音前变成 d'：je viens d'**arriver**。\n\n正在进行的动作：être（现在时）+ en train de + 动词原形\n| 人称 | 形式 | 例句 |\n| je | je suis en train de + inf. | Je suis en train de ranger. 我正在收拾。 |\n| tu | tu es en train de + inf. | Tu es en train de lire. 你正在看书。 |\n| il / elle | il est en train de + inf. | Elle est en train de cuisiner. 她正在做饭。 |\n| nous | nous sommes en train de + inf. | Nous sommes en train de déménager. 我们正在搬家。 |\n| vous | vous êtes en train de + inf. | Vous êtes en train de travailler. 你们正在工作。 |\n| ils / elles | ils sont en train de + inf. | Ils sont en train de discuter. 他们正在讨论。 |\n\n最近将来时：aller（现在时）+ 动词原形\n| 人称 | 形式 | 例句 |\n| je | je vais + inf. | Je vais partir demain. 我明天要走。 |\n| tu | tu vas + inf. | Tu vas changer de quartier. 你要换街区。 |\n| il / elle | il va + inf. | Il va s'installer à Lyon. 他要定居里昂。 |\n| nous | nous allons + inf. | Nous allons visiter l'appartement. 我们要去看房。 |\n| vous | vous allez + inf. | Vous allez rencontrer les voisins. 你们要见邻居。 |\n| ils / elles | ils vont + inf. | Elles vont déménager. 她们要搬家。 |\n\n三个时间点\n| 时间 | 形式 | 例句 |\n| 最近过去 | venir de + inf. | Je viens de signer le bail. 我刚签了租约。 |\n| 正在进行 | être en train de + inf. | Je suis en train de faire les cartons. 我正在打包。 |\n| 最近将来 | aller + inf. | Je vais m'installer samedi. 我周六要安顿下来。 |\n\n重读人称代词\n| 人称 | 代词 | 例句 |\n| je | moi | avec moi 和我一起 |\n| tu | toi | chez toi 你家 |\n| il | lui | pour lui 为他 |\n| elle | elle | avec elle 和她一起 |\n| nous | nous | chez nous 我们家 |\n| vous | vous | pour vous 为你们 |\n| ils | eux | avec eux 和他们一起 |\n| elles | elles | chez elles 她们家 |\n\n介词（avec、chez、pour、sans、à）后面用重读代词：Tu viens **avec moi** ?（你和我一起去吗？）\n\ndepuis / il y a / pendant\n| 词 | 用法 | 例句 |\n| depuis | 仍在继续的动作的起点 | J'habite ici **depuis** deux ans. 我在这里住了两年。 |\n| il y a | 过去的确切时间点 | Je suis arrivé **il y a** deux ans. 我两年前到的。 |\n| pendant | 完整的时长，动作已结束 | J'ai habité à Paris **pendant** cinq ans. 我在巴黎住过五年。 |",
 "exo": [
 {
 "q": "Je ___ de finir mes devoirs. (venir)",
@@ -861,31 +864,31 @@ window.EXO=[
 "zh": "我们明天早上出发。"
 },
 {
-"q": "Je vais au marché ; tu viens avec ___ ?",
+"q": "Je vais au marché ; tu viens avec ___ ? [= je · le locuteur]",
 "a": "moi",
 "alt": [],
 "zh": "我要去市场；你跟我一起来吗？"
 },
 {
-"q": "Ce cadeau est pour ma sœur : il est pour ___.",
+"q": "Ce cadeau est pour ma sœur : il est pour ___. [= ma sœur · f.]",
 "a": "elle",
 "alt": [],
 "zh": "这个礼物是给我姐姐的，是给她的。"
 },
 {
-"q": "Mes amis et moi, vous pouvez compter sur ___.",
+"q": "Mes amis et moi, vous pouvez compter sur ___. [= mes amis et moi · pl.]",
 "a": "nous",
 "alt": [],
 "zh": "我和我的朋友们，您可以信赖我们。"
 },
 {
-"q": "Paul est malade, elles sont parties sans ___.",
+"q": "Paul est malade, elles sont parties sans ___. [= Paul · m.]",
 "a": "lui",
 "alt": [],
 "zh": "保罗病了，她们没带他一起走。"
 },
 {
-"q": "Mes grands-parents me manquent ; je pense souvent à ___.",
+"q": "Mes grands-parents me manquent ; je pense souvent à ___. [= mes grands-parents · m. pl.]",
 "a": "eux",
 "alt": [],
 "zh": "我想念我的祖父母，常常想起他们。"
@@ -899,23 +902,23 @@ window.EXO=[
 "theme": "Passé composé avec être",
 "tfr": "Le passé composé avec être",
 "tzh": "以 être 作助动词的复合过去时",
-"rfr": "Les verbes de la « maison d'être » (aller, venir, arriver, partir, entrer, sortir, monter, descendre, tomber, rester, naître, mourir, retourner) forment leur passé composé avec « être ». Le participe passé s'accorde alors avec le sujet : « elle est allée », « ils sont partis ». Les verbes pronominaux se conjuguent aussi avec « être » : « elle s'est levée ».",
-"rzh": "「être 之家」的动词（aller、venir、arriver、partir、entrer、sortir、monter、descendre、tomber、rester、naître、mourir、retourner）用「être」作助动词构成复合过去时。过去分词要与主语性数一致，例如「elle est allée」、「ils sont partis」。代词式动词也用「être」，例如「elle s'est levée」。",
+"rfr": "Le passé composé avec être\n| Sujet | Auxiliaire | Participe passé | Exemple |\n| je | suis | allé(e) | Je suis allé au cinéma. |\n| tu | es | allé(e) | Tu es arrivé à midi. |\n| il / elle / on | est | allé / allée | Elle est partie. |\n| nous | sommes | allé(e)s | Nous sommes restés. |\n| vous | êtes | allé(e)(s) | Vous êtes venus. |\n| ils / elles | sont | allés / allées | Ils sont tombés. |\n\nLes verbes de la « maison d'être »\n| Verbe | Participe passé | Exemple |\n| aller | allé | Elle est allée à Lyon. |\n| venir | venu | Mes parents sont venus. |\n| arriver | arrivé | Paul et Luc sont arrivés. |\n| partir | parti | Les filles sont parties. |\n| entrer | entré | Il est entré. |\n| sortir | sorti | Nous sommes sortis. |\n| monter | monté | Elle est montée. |\n| descendre | descendu | Ils sont descendus. |\n| tomber | tombé | Mon frère est tombé. |\n| rester | resté | Nous sommes restés. |\n| naître | né | Elle est née en 2000. |\n| mourir | mort | Il est mort. |\n| retourner | retourné | Elles sont retournées. |\n\n**Accord** : le participe passé s'accorde avec le sujet.\n| Sujet | Accord | Exemple |\n| masculin singulier | -é | Il est allé. |\n| féminin singulier | -ée | Elle est allée. |\n| masculin pluriel | -és | Ils sont allés. |\n| féminin pluriel | -ées | Elles sont allées. |\n\n**Pronominaux** : auxiliaire être + accord avec le sujet : elle s'est levée, ils se sont levés.",
+"rzh": "用 être 的复合过去时\n| 主语 | 助动词 | 过去分词 | 例句 |\n| je | suis | allé(e) | Je suis allé au cinéma. 我去看了电影。 |\n| tu | es | allé(e) | Tu es arrivé à midi. 你中午到的。 |\n| il / elle / on | est | allé / allée | Elle est partie. 她走了。 |\n| nous | sommes | allé(e)s | Nous sommes restés. 我们留下了。 |\n| vous | êtes | allé(e)(s) | Vous êtes venus. 你们来了。 |\n| ils / elles | sont | allés / allées | Ils sont tombés. 他们摔倒了。 |\n\n“être 家族”动词\n| 动词 | 过去分词 | 例句 |\n| aller | allé | Elle est allée à Lyon. 她去了里昂。 |\n| venir | venu | Mes parents sont venus. 我父母来了。 |\n| arriver | arrivé | Paul et Luc sont arrivés. 保罗和吕克到了。 |\n| partir | parti | Les filles sont parties. 女孩们走了。 |\n| entrer | entré | Il est entré. 他进来了。 |\n| sortir | sorti | Nous sommes sortis. 我们出去了。 |\n| monter | monté | Elle est montée. 她上去了。 |\n| descendre | descendu | Ils sont descendus. 他们下来了。 |\n| tomber | tombé | Mon frère est tombé. 我弟弟摔倒了。 |\n| rester | resté | Nous sommes restés. 我们留下了。 |\n| naître | né | Elle est née en 2000. 她生于2000年。 |\n| mourir | mort | Il est mort. 他去世了。 |\n| retourner | retourné | Elles sont retournées. 她们回去了。 |\n\n**配合**：过去分词与主语性数一致。\n| 主语 | 词尾 | 例句 |\n| 阳性单数 | -é | Il est allé. |\n| 阴性单数 | -ée | Elle est allée. |\n| 阳性复数 | -és | Ils sont allés. |\n| 阴性复数 | -ées | Elles sont allées. |\n\n**代词式动词**：也用 être，并与主语配合：elle s'est levée（她起床了），ils se sont levés（他们起床了）。",
 "exo": [
 {
-"q": "Hier, Marie ___ au cinéma. (aller)",
+"q": "Hier, Marie ___ au cinéma. (aller) [= Marie · f. · accord]",
 "a": "est allée",
 "alt": [],
 "zh": "昨天玛丽去了电影院。"
 },
 {
-"q": "Paul et Luc ___ à midi. (arriver)",
+"q": "Paul et Luc ___ à midi. (arriver) [= Paul et Luc · m. pl. · accord]",
 "a": "sont arrivés",
 "alt": [],
 "zh": "保罗和吕克中午到了。"
 },
 {
-"q": "Nous ___ à la maison. (rester)",
+"q": "Nous ___ à la maison. (rester) [= nous · pl. · accord]",
 "a": "sommes restés",
 "alt": [
 "sommes restées"
@@ -929,7 +932,7 @@ window.EXO=[
 "zh": "她出生于2000年。"
 },
 {
-"q": "Les filles ___ tôt. (partir)",
+"q": "Les filles ___ tôt. (partir) [= les filles · f. pl. · accord]",
 "a": "sont parties",
 "alt": [],
 "zh": "女孩们很早就走了。"
@@ -941,13 +944,13 @@ window.EXO=[
 "zh": "我哥哥从楼梯上摔了下来。"
 },
 {
-"q": "Mes parents ___ hier. (venir)",
+"q": "Mes parents ___ hier. (venir) [= mes parents · m. pl. · accord]",
 "a": "sont venus",
 "alt": [],
 "zh": "我父母昨天来了。"
 },
 {
-"q": "Elles se sont ___ tôt. (lever)",
+"q": "Elles se sont ___ tôt. (lever) [= elles · f. pl. · accord]",
 "a": "levées",
 "alt": [],
 "zh": "她们起得很早。"
@@ -962,8 +965,8 @@ window.EXO=[
 "theme": "Imparfait",
 "tfr": "L'imparfait",
 "tzh": "未完成过去时",
-"rfr": "Pour former l'imparfait, on prend le radical de « nous » au présent et on ajoute -ais, -ais, -ait, -ions, -iez, -aient. Par exemple : « nous parlons » donne « je parlais, nous parlions ». Le verbe « être » est irrégulier : « j'étais, tu étais, il était, nous étions ». On utilise l'imparfait pour les habitudes et les descriptions dans le passé.",
-"rzh": "未完成过去时的构成：取现在时「nous」形式的词干，加上 -ais、-ais、-ait、-ions、-iez、-aient。例如「nous parlons」变成「je parlais, nous parlions」。动词「être」不规则：「j'étais, tu étais, il était, nous étions」。未完成过去时用于表示过去的习惯和描写。",
+"rfr": "L'imparfait\n| Personne | Radical de « nous » | Terminaison | Forme |\n| je | parl- | -ais | je parlais |\n| tu | parl- | -ais | tu parlais |\n| il / elle | parl- | -ait | il parlait |\n| nous | parl- | -ions | nous parlions |\n| vous | parl- | -iez | vous parliez |\n| ils / elles | parl- | -aient | ils parlaient |\n\n**Formation** : radical de « nous » au présent + -ais, -ais, -ait, -ions, -iez, -aient.\n| Infinitif | Présent (nous) | Imparfait (je) |\n| parler | nous parlons | je parlais |\n| préparer | nous préparons | je préparais |\n| faire | nous faisons | je faisais |\n| lire | nous lisons | je lisais |\n| partir | nous partons | je partais |\n\n**Être** (irrégulier) : j'étais, tu étais, il / elle était, nous étions, vous étiez, ils / elles étaient.\n\n**Emploi** : habitude et description dans le passé.\n| Emploi | Exemple |\n| habitude | Quand j'étais petit, j'allais au parc chaque jour. |\n| description | Il était très gentil avec nous. |\n| décor, action en cours | Nous lisions quand le téléphone a sonné. |\n\n**Imparfait + passé composé** : l'imparfait décrit l'action en cours ; le passé composé exprime l'action courte qui l'interrompt.\n| Action en cours (imparfait) | Action qui interrompt (passé composé) |\n| Je **regardais** la télé | quand il **est arrivé**. |\n| Elle **dormait** | quand le téléphone **a sonné**. |\n\n**Exemple** : Je **regardais** la télé quand il **est arrivé**.",
+"rzh": "未完成过去时\n| 人称 | 现在时 nous 的词根 | 词尾 | 形式 |\n| je | parl- | -ais | je parlais |\n| tu | parl- | -ais | tu parlais |\n| il / elle | parl- | -ait | il parlait |\n| nous | parl- | -ions | nous parlions |\n| vous | parl- | -iez | vous parliez |\n| ils / elles | parl- | -aient | ils parlaient |\n\n**构成**：现在时 nous 形式的词根 + -ais, -ais, -ait, -ions, -iez, -aient。\n| 动词原形 | 现在时 (nous) | 未完成过去时 (je) |\n| parler | nous parlons | je parlais |\n| préparer | nous préparons | je préparais |\n| faire | nous faisons | je faisais |\n| lire | nous lisons | je lisais |\n| partir | nous partons | je partais |\n\n**être**（不规则）：j'étais, tu étais, il / elle était, nous étions, vous étiez, ils / elles étaient。\n\n**用法**：过去的习惯和描写。\n| 用法 | 例句 |\n| 习惯 | Quand j'étais petit, j'allais au parc chaque jour. 我小时候每天去公园。 |\n| 描写 | Il était très gentil avec nous. 他对我们很好。 |\n| 背景、正在进行的动作 | Nous lisions quand le téléphone a sonné. 电话响时我们正在看书。 |\n\n**未完成过去时 + 复合过去时**：未完成过去时描写正在进行的动作，复合过去时表示打断它的短暂动作。\n| 正在进行的动作（未完成过去时） | 打断的动作（复合过去时） |\n| Je **regardais** la télé 我在看电视 | quand il **est arrivé** 他来了。 |\n| Elle **dormait** 她在睡觉 | quand le téléphone **a sonné** 电话响了。 |\n\n**例句**：Je **regardais** la télé quand il **est arrivé**. 他到时我正在看电视。",
 "exo": [
 {
 "q": "Quand j'étais petit, j'___ au parc chaque jour. (aller)",
@@ -1022,8 +1025,8 @@ window.EXO=[
 "theme": "Comparatifs et pronoms relatifs",
 "tfr": "Le comparatif et les pronoms relatifs",
 "tzh": "比较级和关系代词",
-"rfr": "Pour comparer, on utilise « plus … que », « moins … que » ou « aussi … que ». « Meilleur » est le comparatif de « bon », et « mieux » celui de « bien ». Les pronoms relatifs « qui », « que » et « où » relient deux phrases : « qui » est sujet, « que » est complément, « où » indique un lieu ou un moment.",
-"rzh": "比较时用「plus … que」、「moins … que」或「aussi … que」。「meilleur」是「bon」的比较级，「mieux」是「bien」的比较级。关系代词「qui」、「que」、「où」用来连接两个句子：「qui」作主语，「que」作宾语，「où」表示地点或时间。",
+"rfr": "Le comparatif\n| Comparaison | Adjectif | Exemple |\n| supériorité | plus + adj. + que | Paul est **plus** grand **que** moi. |\n| infériorité | moins + adj. + que | Ce livre est **moins** intéressant **que** l'autre. |\n| égalité | aussi + adj. + que | Elle est **aussi** grande **que** sa sœur. |\n\n**Adverbes** : aussi **bien** que, plus **vite** que.\n| Adjectif | Comparatif irrégulier |\n| bon | meilleur |\n| bien (adverbe) | mieux |\n\nLe superlatif\n| Forme | Exemple |\n| le / la / les + plus + adj. | C'est le **plus** grand restaurant de la ville. |\n| le / la / les + moins + adj. | C'est la **moins** chère. |\n| le meilleur / la meilleure | C'est le **meilleur** restaurant. |\n\nLes pronoms relatifs\n| Pronom | Fonction | Exemple |\n| qui | sujet | La fille **qui** parle est ma sœur. |\n| que | complément d'objet direct | Le film **que** nous avons vu était drôle. |\n| où | lieu ou moment | La ville **où** je travaille est grande. |\n\n**que** devient **qu'** devant une voyelle : le livre **qu'**il lit.\n\n**Superlatif : accord** : le, la, les et l'adjectif s'accordent avec le nom.\n| Nom | Superlatif | Exemple |\n| masculin singulier | le plus / le moins + adj. | C'est **le** film **le plus** long. |\n| féminin singulier | la plus / la moins + adj. | C'est **la** fille **la plus** grande. |\n| pluriel | les plus / les moins + adj. | Ce sont **les** livres **les plus** chers. |\n| irrégulier | le meilleur / la meilleure / les meilleurs | C'est **la meilleure** élève. |\n\n**Exemple** : C'est **le meilleur** restaurant de la ville. / C'est **la moins** chère.",
+"rzh": "比较级\n| 比较 | 形容词 | 例句 |\n| 较高 | plus + adj. + que | Paul est **plus** grand **que** moi. 保罗比我高。 |\n| 较低 | moins + adj. + que | Ce livre est **moins** intéressant **que** l'autre. 这本书不如那本有趣。 |\n| 相等 | aussi + adj. + que | Elle est **aussi** grande **que** sa sœur. 她和她姐姐一样高。 |\n\n**副词**：aussi **bien** que（和……一样好），plus **vite** que（比……快）。\n| 形容词 | 不规则比较级 |\n| bon | meilleur |\n| bien（副词） | mieux |\n\n最高级\n| 形式 | 例句 |\n| le / la / les + plus + adj. | C'est le **plus** grand restaurant de la ville. 这是城里最大的餐馆。 |\n| le / la / les + moins + adj. | C'est la **moins** chère. 这是最便宜的。 |\n| le meilleur / la meilleure | C'est le **meilleur** restaurant. 这是最好的餐馆。 |\n\n关系代词\n| 代词 | 作用 | 例句 |\n| qui | 主语 | La fille **qui** parle est ma sœur. 说话的女孩是我姐姐。 |\n| que | 直接宾语 | Le film **que** nous avons vu était drôle. 我们看的电影很搞笑。 |\n| où | 地点或时间 | La ville **où** je travaille est grande. 我工作的城市很大。 |\n\n**que** 在元音前变成 **qu'**：le livre **qu'**il lit（他读的书）。\n\n**最高级：配合**：le、la、les 和形容词都要和名词配合。\n| 名词 | 最高级 | 例句 |\n| 阳性单数 | le plus / le moins + adj. | C'est **le** film **le plus** long. 这是最长的电影。 |\n| 阴性单数 | la plus / la moins + adj. | C'est **la** fille **la plus** grande. 这是最高的女孩。 |\n| 复数 | les plus / les moins + adj. | Ce sont **les** livres **les plus** chers. 这些是最贵的书。 |\n| 不规则 | le meilleur / la meilleure / les meilleurs | C'est **la meilleure** élève. 这是最好的学生。 |\n\n**例句**：C'est **le meilleur** restaurant de la ville. 这是城里最好的餐馆。/ C'est **la moins** chère. 这是最便宜的。",
 "exo": [
 {
 "q": "Paul mesure 1,80 m et moi 1,60 m : Paul est ___ grand que moi.",
@@ -1056,19 +1059,19 @@ window.EXO=[
 "zh": "自从你开始运动，你感觉比以前好。"
 },
 {
-"q": "La fille ___ parle est ma sœur.",
+"q": "La fille ___ parle est ma sœur. [= la fille · f. · sujet]",
 "a": "qui",
 "alt": [],
 "zh": "正在说话的女孩是我姐姐。"
 },
 {
-"q": "Le film ___ nous avons vu était drôle.",
+"q": "Le film ___ nous avons vu était drôle. [= le film · m. · COD]",
 "a": "que",
 "alt": [],
 "zh": "我们看的那部电影很有趣。"
 },
 {
-"q": "La ville ___ je travaille est grande.",
+"q": "La ville ___ je travaille est grande. [= la ville · f. · lieu]",
 "a": "où",
 "alt": [],
 "zh": "我工作的城市很大。"
@@ -1082,53 +1085,53 @@ window.EXO=[
 "theme": "Pronoms COD et COI",
 "tfr": "Les pronoms COD et COI",
 "tzh": "直接宾语代词和间接宾语代词",
-"rfr": "Les pronoms COD remplacent un nom sans préposition : le, la, l', les. Les pronoms COI remplacent un nom introduit par « à » : lui, leur. Ils se placent avant le verbe conjugué : « je le vois », « je lui parle ».",
-"rzh": "直接宾语代词代替不带介词的名词：le、la、l'、les。间接宾语代词代替由「à」引导的名词：lui、leur。它们放在变位动词前面，例如「je le vois」、「je lui parle」。",
+"rfr": "Les pronoms COD\n| Personne / chose | Pronom | Exemple |\n| masculin singulier | le | Ce livre, je **le** lis. |\n| féminin singulier | la | Marie ? Je **la** connais. |\n| voyelle | l' | Ce document, il faut **l'**lire. |\n| pluriel | les | Mes clés ? Je **les** cherche. |\n\nLes pronoms COI\n| Personne | Pronom | Exemple |\n| singulier | lui | Tu téléphones à ta mère ? Oui, je **lui** téléphone. |\n| pluriel | leur | Les enfants ont faim, je **leur** donne des bonbons. |\n\n**Place** : devant le verbe conjugué.\n| Forme | Exemple |\n| présent | Je **le** vois. / Je **lui** parle. |\n| infinitif | Il faut **le** lire. / Je vais **lui** parler. |\n| passé composé | Je **les** ai envoyées. |\n\n**COD ou COI ?** Le verbe sans préposition → COD (le, la, l', les). Le verbe avec **à** → COI (lui, leur).\n\n**Pronom + infinitif** : le pronom se place devant l'infinitif, pas devant le verbe conjugué.\n| Verbe conjugué | Infinitif | Exemple |\n| il faut | lire | Il faut **le** lire. |\n| je vais | téléphoner | Je vais **lui** téléphoner. |\n| tu dois | finir | Tu dois **les** finir. |\n\n**Exemple** : Je peux **t'**aider ? / Elle veut **nous** voir.",
+"rzh": "直接宾语代词\n| 人称/事物 | 代词 | 例句 |\n| 阳性单数 | le | Ce livre, je **le** lis. 这本书，我读。 |\n| 阴性单数 | la | Marie ? Je **la** connais. 玛丽？我认识她。 |\n| 元音前 | l' | Ce document, il faut **l'**lire. 这份文件，必须读它。 |\n| 复数 | les | Mes clés ? Je **les** cherche. 我的钥匙？我在找。 |\n\n间接宾语代词\n| 人称 | 代词 | 例句 |\n| 单数 | lui | Tu téléphones à ta mère ? Oui, je **lui** téléphone. 你给妈妈打电话吗？是的，我给她打。 |\n| 复数 | leur | Les enfants ont faim, je **leur** donne des bonbons. 孩子们饿了，我给他们糖。 |\n\n**位置**：放在变位动词前面。\n| 形式 | 例句 |\n| 现在时 | Je **le** vois. 我看见他。/ Je **lui** parle. 我和他说话。 |\n| 动词原形 | Il faut **le** lire. 必须读它。/ Je vais **lui** parler. 我要和他说话。 |\n| 复合过去时 | Je **les** ai envoyées. 我把它们寄出去了。 |\n\n**COD 还是 COI？** 动词后面没有介词 → COD（le, la, l', les）；动词后用 **à** → COI（lui, leur）。\n\n**代词 + 动词原形**：代词放在动词原形前面，不放在变位动词前面。\n| 变位动词 | 动词原形 | 例句 |\n| il faut | lire | Il faut **le** lire. 必须读它。 |\n| je vais | téléphoner | Je vais **lui** téléphoner. 我要给他打电话。 |\n| tu dois | finir | Tu dois **les** finir. 你必须把它们做完。 |\n\n**例句**：Je peux **t'**aider ? 我能帮你吗？/ Elle veut **nous** voir. 她想见我们。",
 "exo": [
 {
-"q": "Tu connais Marie ? Oui, je ___ connais.",
+"q": "Tu connais Marie ? Oui, je ___ connais. [= Marie · f. · COD]",
 "a": "la",
 "alt": [],
 "zh": "你认识玛丽吗？是的，我认识她。"
 },
 {
-"q": "J'ai perdu mes clés, je ___ cherche.",
+"q": "J'ai perdu mes clés, je ___ cherche. [= mes clés · f. pl. · COD]",
 "a": "les",
 "alt": [],
 "zh": "我丢了钥匙，我正在找它们。"
 },
 {
-"q": "Ce livre, je ___ lis chaque soir.",
+"q": "Ce livre, je ___ lis chaque soir. [= ce livre · m. · COD]",
 "a": "le",
 "alt": [],
 "zh": "这本书，我每天晚上都读。"
 },
 {
-"q": "Tu téléphones à ta mère ? Oui, je ___ téléphone.",
+"q": "Tu téléphones à ta mère ? Oui, je ___ téléphone. [= ta mère · f. · COI]",
 "a": "lui",
 "alt": [],
 "zh": "你给妈妈打电话吗？是的，我给她打电话。"
 },
 {
-"q": "Les enfants ont faim, je ___ donne des bonbons.",
+"q": "Les enfants ont faim, je ___ donne des bonbons. [= les enfants · pl. · COI]",
 "a": "leur",
 "alt": [],
 "zh": "孩子们饿了，我给他们糖果。"
 },
 {
-"q": "Marie est malade, je ___ rends visite.",
+"q": "Marie est malade, je ___ rends visite. [= Marie · f. · COI]",
 "a": "lui",
 "alt": [],
 "zh": "玛丽病了，我去看望她。"
 },
 {
-"q": "Ce document, il faut ___ lire.",
+"q": "Ce document, il faut ___ lire. [= ce document · m. · COD]",
 "a": "le",
 "alt": [],
 "zh": "这份文件必须读一下。"
 },
 {
-"q": "Ces lettres, je ___ ai envoyées hier.",
+"q": "Ces lettres, je ___ ai envoyées hier. [= ces lettres · f. pl. · COD]",
 "a": "les",
 "alt": [],
 "zh": "这些信，我昨天把它们寄出去了。"
@@ -1142,8 +1145,8 @@ window.EXO=[
 "theme": "Futur simple",
 "tfr": "Le futur simple",
 "tzh": "简单将来时",
-"rfr": "Le futur simple se forme avec l'infinitif et les terminaisons -ai, -as, -a, -ons, -ez, -ont. Certains verbes sont irréguliers : être → serai, avoir → aurai, aller → irai, faire → ferai, pouvoir → pourrai, venir → viendrai, voir → verrai, devoir → devrai. Après « si » + présent, on utilise le futur : « Si tu viens, nous mangerons ensemble ».",
-"rzh": "简单将来时由动词原形加词尾 -ai、-as、-a、-ons、-ez、-ont 构成。有些动词不规则：être → serai，avoir → aurai，aller → irai，faire → ferai，pouvoir → pourrai，venir → viendrai，voir → verrai，devoir → devrai。在「si」+ 现在时之后，用简单将来时，例如「Si tu viens, nous mangerons ensemble」。",
+"rfr": "Le futur simple\n| Personne | Terminaison | parler | finir |\n| je | -ai | je parlerai | je finirai |\n| tu | -as | tu parleras | tu finiras |\n| il / elle | -a | il parlera | il finira |\n| nous | -ons | nous parlerons | nous finirons |\n| vous | -ez | vous parlerez | vous finirez |\n| ils / elles | -ont | ils parleront | ils finiront |\n\n**Formation** : infinitif + terminaisons du futur. Pour les verbes en -re, on enlève le -e final : prendre → je prendrai.\n\nVerbes irréguliers\n| Infinitif | Futur (je) | Futur (ils) |\n| être | serai | seront |\n| avoir | aurai | auront |\n| aller | irai | iront |\n| faire | ferai | feront |\n| pouvoir | pourrai | pourront |\n| venir | viendrai | viendront |\n| voir | verrai | verront |\n| devoir | devrai | devront |\n\n**si + présent, futur**\n| Condition | Conséquence |\n| Si tu viens, | nous mangerons ensemble. |\n| Si tu travailles bien, | tu réussiras. |\n\n**Repères** : demain, la semaine prochaine, l'année prochaine, dans deux ans, bientôt, plus tard.",
+"rzh": "简单将来时\n| 人称 | 词尾 | parler | finir |\n| je | -ai | je parlerai | je finirai |\n| tu | -as | tu parleras | tu finiras |\n| il / elle | -a | il parlera | il finira |\n| nous | -ons | nous parlerons | nous finirons |\n| vous | -ez | vous parlerez | vous finirez |\n| ils / elles | -ont | ils parleront | ils finiront |\n\n**构成**：动词原形 + 将来时词尾。-re 结尾的动词去掉词尾 e：prendre → je prendrai。\n\n不规则动词\n| 动词原形 | 将来时 (je) | 将来时 (ils) |\n| être | serai | seront |\n| avoir | aurai | auront |\n| aller | irai | iront |\n| faire | ferai | feront |\n| pouvoir | pourrai | pourront |\n| venir | viendrai | viendront |\n| voir | verrai | verront |\n| devoir | devrai | devront |\n\n**si + 现在时，将来时**\n| 条件 | 结果 |\n| Si tu viens, | nous mangerons ensemble. 如果你来，我们一起吃饭。 |\n| Si tu travailles bien, | tu réussiras. 如果你努力，你会成功。 |\n\n**时间标志**：demain（明天）、la semaine prochaine（下周）、l'année prochaine（明年）、dans deux ans（两年后）、bientôt（很快）、plus tard（以后）。",
 "exo": [
 {
 "q": "Demain, tu ___ à la piscine. (aller)",
@@ -1202,23 +1205,23 @@ window.EXO=[
 "theme": "Pronom en et négations",
 "tfr": "Le pronom « en » et les négations",
 "tzh": "代词 en 与否定结构",
-"rfr": "Le pronom « en » remplace une quantité ou un nom introduit par « de » : « J'ai des pommes, j'en ai trois ». Pour nier, on utilise « ne … plus » (fin d'une action), « ne … jamais » (aucun moment), « ne … rien » (zéro chose) et « ne … personne » (zéro personne). À l'oral, on omet souvent « ne », mais il faut l'écrire.",
-"rzh": "代词「en」代替数量或由「de」引导的名词，例如「J'ai des pommes, j'en ai trois」。否定用「ne … plus」（不再）、「ne … jamais」（从不）、「ne … rien」（什么也不）和「ne … personne」（没有人）。口语中常省略「ne」，但书写时要保留。",
+"rfr": "Le pronom « en »\n| Emploi | Exemple |\n| quantité indéfinie | J'ai des pommes, j'**en** ai trois. |\n| partitif (du, de la, des) | Tu veux du pain ? Oui, j'**en** veux. |\n| complément introduit par de | Il parle de son voyage ? Oui, il **en** parle. |\n\n**Place** : devant le verbe.\n| Forme | Exemple |\n| présent | J'**en** mange. |\n| impératif affirmatif | Prends-**en** ! / Mange-**le** ! |\n| négation | Je n'**en** ai pas. |\n\nLes négations\n| Négation | Sens | Exemple |\n| ne … plus | fin d'une action | Il n'y a **plus** de sucre. |\n| ne … jamais | aucun moment | Elle n'a **jamais** voyagé. |\n| ne … rien | zéro chose | Je n'ai **rien** compris. |\n| ne … personne | zéro personne | Il n'y a **personne** dans la classe. |\n\n**Attention** : à l'écrit, on garde « ne ». À l'oral, on l'omet souvent : « J'en ai pas. »\n**Impératif + pronom** : prends-en, mange-le, ne le mange pas.\n\n**Impératif + en**\n| Forme | Exemple |\n| tu (affirmatif) | **Prends-en** ! / **Sers-en** ! |\n| tu, verbe en -er (on garde le -s) | **Manges-en** ! / **Penses-en** ! |\n| négatif | N'**en** mange pas ! |\n\n**Attention** : à l'impératif affirmatif, les verbes en -er reprennent le -s devant « en » : **manges-en** (et non « mange-en »).",
+"rzh": "代词 en\n| 用法 | 例句 |\n| 不定数量 | J'ai des pommes, j'**en** ai trois. 我有苹果，我有三个。 |\n| 部分冠词（du, de la, des） | Tu veux du pain ? Oui, j'**en** veux. 你要面包吗？要，我要一点。 |\n| 由 de 引导的补语 | Il parle de son voyage ? Oui, il **en** parle. 他谈他的旅行吗？是的，他谈。 |\n\n**位置**：放在动词前。\n| 形式 | 例句 |\n| 现在时 | J'**en** mange. 我吃。 |\n| 肯定命令式 | Prends-**en** ! 拿一些！/ Mange-**le** ! 吃掉它！ |\n| 否定 | Je n'**en** ai pas. 我没有。 |\n\n否定\n| 否定 | 意义 | 例句 |\n| ne … plus | 动作结束 | Il n'y a **plus** de sucre. 没有糖了。 |\n| ne … jamais | 从来没有 | Elle n'a **jamais** voyagé. 她从未旅行过。 |\n| ne … rien | 什么都没有 | Je n'ai **rien** compris. 我什么都没懂。 |\n| ne … personne | 没有人 | Il n'y a **personne** dans la classe. 教室里没有人。 |\n\n**注意**：书面语保留 ne，口语常省略：J'en ai pas。\n**命令式 + 代词**：prends-en（拿一些）、mange-le（吃掉它）、ne le mange pas（别吃它）。\n\n**命令式 + en**\n| 形式 | 例句 |\n| tu（肯定） | **Prends-en** ! 拿一些！/ **Sers-en** ! 盛一些！ |\n| 以 -er 结尾的 tu（保留 -s） | **Manges-en** ! 吃一些！/ **Penses-en** ! 想一想！ |\n| 否定 | N'**en** mange pas ! 别吃！ |\n\n**注意**：肯定命令式中，以 -er 结尾的动词在 en 前要恢复 -s：**manges-en**（不是 « mange-en »）。",
 "exo": [
 {
-"q": "Tu veux du pain ? Oui, j'___ veux deux tranches.",
+"q": "Tu veux du pain ? Oui, j'___ veux deux tranches. [= du pain · quantité]",
 "a": "en",
 "alt": [],
 "zh": "你想要面包吗？是的，我要两片。"
 },
 {
-"q": "Combien d'enfants ont-ils ? Ils ___ ont trois.",
+"q": "Combien d'enfants ont-ils ? Ils ___ ont trois. [= des enfants · quantité]",
 "a": "en",
 "alt": [],
 "zh": "他们有几个孩子？他们有三个。"
 },
 {
-"q": "Je bois beaucoup d'eau, j'___ bois deux litres par jour.",
+"q": "Je bois beaucoup d'eau, j'___ bois deux litres par jour. [= de l'eau · quantité]",
 "a": "en",
 "alt": [],
 "zh": "我喝很多水，每天喝两升。"
@@ -1248,7 +1251,7 @@ window.EXO=[
 "zh": "教室里没有人。"
 },
 {
-"q": "Tu as des amis ici ? Non, je n'___ ai pas.",
+"q": "Tu as des amis ici ? Non, je n'___ ai pas. [= des amis · quantité]",
 "a": "en",
 "alt": [],
 "zh": "你在这里有朋友吗？没有，我没有。"
@@ -1262,8 +1265,8 @@ window.EXO=[
 "theme": "Donner un conseil",
 "tfr": "Donner un conseil",
 "tzh": "给出建议",
-"rfr": "Pour conseiller, on utilise « tu devrais » ou « vous devriez » + infinitif, et « il vaut mieux » + infinitif. À l'impératif négatif, on place « ne » avant le verbe et « pas » après : « Ne fume pas ». Les verbes pronominaux ont un pronom qui change avec la personne : « je me soigne », « il se repose ».",
-"rzh": "提建议时用「tu devrais」或「vous devriez」+ 动词原形，以及「il vaut mieux」+ 动词原形。否定命令式把「ne」放在动词前，「pas」放在动词后，例如「Ne fume pas」。代词式动词的代词随人称变化，例如「je me soigne」、「il se repose」。",
+"rfr": "**Donner un conseil**\n\nPour conseiller, on utilise le conditionnel de « devoir » ou « il vaut mieux » + infinitif.\n\n| Forme | Emploi | Exemple |\n| tu devrais + infinitif | conseil à une personne proche | Tu devrais te reposer. |\n| vous devriez + infinitif | conseil poli ou à plusieurs personnes | Vous devriez boire de l'eau. |\n| il vaut mieux + infinitif | conseil général | Il vaut mieux éviter le sucre. |\n\n**« Devoir » au conditionnel**\n\n| Personne | Forme |\n| je | devrais |\n| tu | devrais |\n| il / elle / on | devrait |\n| nous | devrions |\n| vous | devriez |\n| ils / elles | devraient |\n\n**L'impératif négatif**\n\nOn place « ne » avant le verbe et « pas » après : **Ne fume pas.** / **Ne mangez pas trop de sucre.**\n\n| Verbe | Impératif négatif (tu) |\n| avoir | N'aie pas peur ! |\n| faire | Ne fais pas de bruit ! |\n| manger | Ne mange pas si vite ! |\n\n**Les verbes pronominaux**\n\nLe pronom réfléchi change avec la personne.\n\n| Personne | se lever (présent) | se lever (passé composé) |\n| je | me lève | me suis {m:levé} / {f:levée} |\n| tu | te lèves | t'es {m:levé} / {f:levée} |\n| il / elle | se lève | s'est {m:levé} / {f:levée} |\n| nous | nous levons | nous sommes {m:levés} / {f:levées} |\n| vous | vous levez | vous êtes {m:levé} / {f:levée} |\n| ils / elles | se lèvent | se sont {m:levés} / {f:levées} |\n\nExemples : « Je me soigne. » · « Il se repose après le déjeuner. » · « Elles se sont couchées tôt. »",
+"rzh": "**提出建议**\n\n提建议时，用「devoir」的条件式或「il vaut mieux」+ 动词不定式。\n\n| 形式 | 用法 | 例句 |\n| tu devrais + 不定式 | 对亲近的人提建议 | Tu devrais te reposer. 你应该休息。 |\n| vous devriez + 不定式 | 礼貌地建议或对多人说 | Vous devriez boire de l'eau. 您应该喝水。 |\n| il vaut mieux + 不定式 | 一般性建议 | Il vaut mieux éviter le sucre. 最好少吃糖。 |\n\n**「devoir」条件式变位**\n\n| 人称 | 形式 |\n| je | devrais |\n| tu | devrais |\n| il / elle / on | devrait |\n| nous | devrions |\n| vous | devriez |\n| ils / elles | devraient |\n\n**否定命令式**\n\n「ne」放在动词前，「pas」放在动词后：**Ne fume pas.**（别抽烟。）/ **Ne mangez pas trop de sucre.**（别吃太多糖。）\n\n| 动词 | 否定命令式（tu） |\n| avoir | N'aie pas peur ! 别害怕！ |\n| faire | Ne fais pas de bruit ! 别出声！ |\n| manger | Ne mange pas si vite ! 别吃那么快！ |\n\n**代动词**\n\n自反代词随人称变化。\n\n| 人称 | se lever（现在时） | se lever（复合过去时） |\n| je | me lève | me suis {m:levé} / {f:levée} |\n| tu | te lèves | t'es {m:levé} / {f:levée} |\n| il / elle | se lève | s'est {m:levé} / {f:levée} |\n| nous | nous levons | nous sommes {m:levés} / {f:levées} |\n| vous | vous levez | vous êtes {m:levé} / {f:levée} |\n| ils / elles | se lèvent | se sont {m:levés} / {f:levées} |\n\n例句：« Je me soigne. »（我照顾自己。）· « Il se repose après le déjeuner. »（他午饭后休息。）· « Elles se sont couchées tôt. »（她们早睡了。）",
 "exo": [
 {
 "q": "Tu es fatigué, tu ___ te reposer. (devoir)",
@@ -1330,8 +1333,8 @@ window.EXO=[
 "theme": "Discours rapporté et adverbes",
 "tfr": "Le discours rapporté et les adverbes en -ment",
 "tzh": "间接引语和 -ment 副词",
-"rfr": "Au présent, le discours rapporté garde le présent : « Il dit qu'il est malade ». Pour une question, on utilise « il demande si » ou « il demande où ». Les adverbes en -ment se forment souvent à partir du féminin de l'adjectif : « lent » → « lente » → « lentement ».",
-"rzh": "现在时的间接引语保持现在时，例如「Il dit qu'il est malade」。转述疑问句用「il demande si」或「il demande où」。以 -ment 结尾的副词通常由形容词的阴性形式构成，例如「lent」→「lente」→「lentement」。",
+"rfr": "**Le discours rapporté au présent**\n\nAu présent, on garde le temps du discours direct et on introduit la parole avec « que ».\n\n| Discours direct | Discours rapporté |\n| « Je suis malade. » | Il dit qu'il est malade. |\n| « Nous sommes prêts. » | Nous disons que nous sommes prêts. |\n| « Tu viens ? » | Elle demande si je viens. |\n| « Où habites-tu ? » | Il demande où j'habite. |\n\n**La question indirecte**\n\n- Question fermée (oui / non) → **si** : « Est-ce que tu viens ? » → Il demande **si** je viens.\n- Question ouverte → mot interrogatif + ordre sujet-verbe : « Où habites-tu ? » → Il demande **où** j'habite.\n- Pas de point d'interrogation à la fin de la question indirecte.\n\n**Les adverbes en -ment**\n\nOn part souvent du féminin de l'adjectif, puis on ajoute **-ment**.\n\n| Adjectif (m.) | Adjectif (f.) | Adverbe |\n| lent | lente | lentement |\n| rapide | rapide | rapidement |\n| calme | calme | calmement |\n| attentif | attentive | attentivement |\n| heureux | heureuse | heureusement |\n\nExemples : « Elle marche lentement. » · « Il répond rapidement. » · « Nous parlons calmement. »",
+"rzh": "**现在时的引语**\n\n现在时中，引语保持原来的时态，用「que」引出。\n\n| 直接引语 | 间接引语 |\n| « Je suis malade. » | Il dit qu'il est malade. 他说他病了。 |\n| « Nous sommes prêts. » | Nous disons que nous sommes prêts. 我们说我们准备好了。 |\n| « Tu viens ? » | Elle demande si je viens. 她问我来不来。 |\n| « Où habites-tu ? » | Il demande où j'habite. 他问我住在哪里。 |\n\n**间接疑问句**\n\n- 是非问句 → **si**：« Est-ce que tu viens ? » → Il demande **si** je viens.\n- 特殊疑问句 → 疑问词 + 主语-动词顺序：« Où habites-tu ? » → Il demande **où** j'habite.\n- 间接疑问句句末不用问号。\n\n**以 -ment 结尾的副词**\n\n通常由形容词的阴性形式加 **-ment** 构成。\n\n| 形容词（阳） | 形容词（阴） | 副词 |\n| lent | lente | lentement 慢慢地 |\n| rapide | rapide | rapidement 快速地 |\n| calme | calme | calmement 平静地 |\n| attentif | attentive | attentivement 专心地 |\n| heureux | heureuse | heureusement 幸运地 |\n\n例句：« Elle marche lentement. »（她慢慢地走。）· « Il répond rapidement. »（他回答得很快。）· « Nous parlons calmement. »（我们平静地说话。）",
 "exo": [
 {
 "q": "Il dit qu'il ___ malade aujourd'hui. (être)",
@@ -1390,8 +1393,8 @@ window.EXO=[
 "theme": "Conditionnel de politesse",
 "tfr": "Le conditionnel de politesse et l'expression de la cause",
 "tzh": "礼貌条件式和原因、结果表达",
-"rfr": "Le conditionnel de politesse adoucit une demande : « je voudrais », « j'aimerais », « pourriez-vous ». On l'utilise aussi pour un souhait ou une suggestion : « nous devrions partir ». Pour exprimer la cause, on utilise « parce que » ou « car » ; pour la conséquence, « donc » ou « alors ».",
-"rzh": "礼貌条件式让请求更委婉，例如「je voudrais」、「j'aimerais」、「pourriez-vous」。它也用于表达愿望或建议，例如「nous devrions partir」。表示原因用「parce que」或「car」；表示结果用「donc」或「alors」。",
+"rfr": "**Le conditionnel de politesse**\n\nPour adoucir une demande, on utilise le conditionnel : « je voudrais », « j'aimerais », « pourriez-vous ». Il sert aussi à exprimer un souhait ou une suggestion : « nous devrions partir ».\n\nFormation : infinitif + **-ais, -ais, -ait, -ions, -iez, -aient**.\n\n| Personne | vouloir | pouvoir | devoir |\n| je | voudrais | pourrais | devrais |\n| tu | voudrais | pourrais | devrais |\n| il / elle / on | voudrait | pourrait | devrait |\n| nous | voudrions | pourrions | devrions |\n| vous | voudriez | pourriez | devriez |\n| ils / elles | voudraient | pourraient | devraient |\n\nAutres irréguliers : être → serais · avoir → aurais · aller → irais · faire → ferais · savoir → saurais · venir → viendrais · voir → verrais.\n\nExemples : « Je voudrais un café, s'il vous plaît. » · « J'aimerais visiter le musée. » · « Pourriez-vous m'aider ? »\n\n**La cause et la conséquence**\n\n| Relation | Mots | Exemple |\n| cause | parce que / car / comme | Je reste à la maison parce qu'il pleut. |\n| conséquence | donc / alors | Il est malade, donc il ne vient pas. |\n\n- **parce que** répond à « pourquoi ? » ; **car** est plus soutenu ; **comme** se place en début de phrase.\n- **donc** et **alors** introduisent le résultat : « Il fait froid, alors je mets un manteau. »",
+"rzh": "**礼貌条件式**\n\n为了让请求更委婉，用条件式：「je voudrais」「j'aimerais」「pourriez-vous」。它也用于表达愿望或建议：「nous devrions partir」。\n\n构成：不定式 + **-ais, -ais, -ait, -ions, -iez, -aient**。\n\n| 人称 | vouloir | pouvoir | devoir |\n| je | voudrais | pourrais | devrais |\n| tu | voudrais | pourrais | devrais |\n| il / elle / on | voudrait | pourrait | devrait |\n| nous | voudrions | pourrions | devrions |\n| vous | voudriez | pourriez | devriez |\n| ils / elles | voudraient | pourraient | devraient |\n\n其他不规则动词：être → serais · avoir → aurais · aller → irais · faire → ferais · savoir → saurais · venir → viendrais · voir → verrais。\n\n例句：« Je voudrais un café, s'il vous plaît. »（我想要一杯咖啡，谢谢。）· « J'aimerais visiter le musée. »（我想参观博物馆。）· « Pourriez-vous m'aider ? »（您能帮我吗？）\n\n**原因和结果**\n\n| 关系 | 词 | 例句 |\n| 原因 | parce que / car / comme | Je reste à la maison parce qu'il pleut. 因为下雨，我待在家里。 |\n| 结果 | donc / alors | Il est malade, donc il ne vient pas. 他病了，所以不来。 |\n\n- **parce que** 回答「pourquoi ?」（为什么）；**car** 更书面；**comme** 放在句首。\n- **donc** 和 **alors** 引出结果：「Il fait froid, alors je mets un manteau.」（天冷，所以我穿上大衣。）",
 "exo": [
 {
 "q": "Je ___ un café, s'il vous plaît. (vouloir)",
@@ -1458,8 +1461,8 @@ window.EXO=[
 "theme": "Récit au passé et pays",
 "tfr": "Raconter au passé, le pronom « y » et les pays",
 "tzh": "过去叙事、代词 y 和国家名称",
-"rfr": "Dans un récit, le passé composé exprime l'événement et l'imparfait décrit le décor ou l'habitude. Le pronom « y » remplace un lieu : « Je vais à Paris, j'y vais ». Devant une ville, on utilise « à » ; devant un pays féminin, « en » ; devant un pays masculin, « au » ; devant un pays au pluriel, « aux ».",
-"rzh": "叙事时，复合过去时表示事件，未完成过去时描写背景或习惯。代词「y」代替地点，例如「Je vais à Paris, j'y vais」。城市前用「à」；阴性国家前用「en」；阳性国家前用「au」；复数国家前用「aux」。",
+"rfr": "**Raconter au passé**\n\nDans un récit, le passé composé exprime les événements et l'imparfait décrit le décor ou l'habitude.\n\n| Rôle | Temps | Exemple |\n| décor, description, habitude | imparfait | Il pleuvait et le ciel était gris. |\n| événement, action ponctuelle | passé composé | Hier, elle est allée au marché. |\n| habitude passée | imparfait | Nous allions à la mer tous les étés. |\n\nConnecteurs : **d'abord**, **ensuite**, **puis**, **enfin**.\n\n**Le pronom « y »**\n\n« y » remplace un lieu introduit par à / en / au / aux. Il se place avant le verbe.\n\n| Phrase | Avec « y » |\n| Je vais à Paris. | J'y vais. |\n| Nous habitons en France. | Nous y habitons. |\n| Elle va aux États-Unis. | Elle y va. |\n\n**Villes et pays**\n\n| Type de lieu | Préposition | Exemple |\n| ville | à | à Paris |\n| pays féminin | en | en France |\n| pays masculin | au | au Japon |\n| pays pluriel | aux | aux États-Unis |\n\nExemples : « Je vais à Paris demain. » · « Nous habitons en France. » · « Ils partent au Japon. » · « Elle va aux États-Unis. »",
+"rzh": "**叙述过去**\n\n叙事时，复合过去时表达事件，未完成过去时描写背景或习惯。\n\n| 作用 | 时态 | 例句 |\n| 背景、描写、习惯 | 未完成过去时 | Il pleuvait et le ciel était gris. 当时在下雨，天空灰蒙蒙的。 |\n| 事件、一次性动作 | 复合过去时 | Hier, elle est allée au marché. 昨天她去了市场。 |\n| 过去的习惯 | 未完成过去时 | Nous allions à la mer tous les étés. 以前每年夏天我们都去海边。 |\n\n连接词：**d'abord**（首先）、**ensuite**（然后）、**puis**（接着）、**enfin**（最后）。\n\n**代词「y」**\n\n「y」代替由 à / en / au / aux 引出的地点，放在动词前。\n\n| 句子 | 用「y」 |\n| Je vais à Paris. | J'y vais. |\n| Nous habitons en France. | Nous y habitons. |\n| Elle va aux États-Unis. | Elle y va. |\n\n**城市和国家**\n\n| 地点类型 | 介词 | 例子 |\n| 城市 | à | à Paris |\n| 阴性国家 | en | en France |\n| 阳性国家 | au | au Japon |\n| 复数国家 | aux | aux États-Unis |\n\n例句：« Je vais à Paris demain. »（我明天去巴黎。）· « Nous habitons en France. »（我们住在法国。）· « Ils partent au Japon. »（他们去日本。）· « Elle va aux États-Unis. »（她去美国。）",
 "exo": [
 {
 "q": "Quand je suis arrivé, il ___ et le ciel était gris. (pleuvoir)",
@@ -1486,25 +1489,25 @@ window.EXO=[
 "zh": "我明天去巴黎。"
 },
 {
-"q": "Nous habitons ___ France.",
+"q": "Nous habitons ___ France. [France · f.]",
 "a": "en",
 "alt": [],
 "zh": "我们住在法国。"
 },
 {
-"q": "Ils partent ___ Japon.",
+"q": "Ils partent ___ Japon. [Japon · m.]",
 "a": "au",
 "alt": [],
 "zh": "他们去日本。"
 },
 {
-"q": "Elle va ___ États-Unis.",
+"q": "Elle va ___ États-Unis. [États-Unis · pl.]",
 "a": "aux",
 "alt": [],
 "zh": "她去美国。"
 },
 {
-"q": "Je pense à Paris ; j'___ vais chaque année.",
+"q": "Je pense à Paris ; j'___ vais chaque année. [= à Paris]",
 "a": "y",
 "alt": [],
 "zh": "我想到巴黎；我每年都去那里。"
@@ -1518,8 +1521,8 @@ window.EXO=[
 "theme": "Gérondif et durée",
 "tfr": "Le gérondif et l'expression de la durée",
 "tzh": "副动词和持续时间表达",
-"rfr": "Le gérondif se forme avec « en » + participe présent : « en travaillant », « en faisant ». Il exprime la manière ou la simultanéité. « Depuis » indique le début d'une action qui continue ; on peut aussi dire « ça fait … que » + présent : « Ça fait deux ans que j'apprends le chinois ».",
-"rzh": "副动词由「en」+ 现在分词构成，例如「en travaillant」、「en faisant」。它表示方式或同时发生的动作。「Depuis」表示一个动作从过去开始并持续到现在；也可以用「ça fait … que」+ 现在时，例如「Ça fait deux ans que j'apprends le chinois」。",
+"rfr": "**Le gérondif**\n\nLe gérondif se forme avec **en + participe présent**. Le participe présent se forme sur le radical de « nous » au présent + **-ant**.\n\n| Verbe | nous (présent) | Gérondif |\n| travailler | nous travaillons | en travaillant |\n| regarder | nous regardons | en regardant |\n| courir | nous courons | en courant |\n| manger | nous mangeons | en mangeant |\n| être | — | en étant |\n| avoir | — | en ayant |\n\nEmplois : la manière (« Elle apprend le français en regardant des films. »), la simultanéité (« Il écoute de la musique en travaillant. »), la condition (« En travaillant, tu réussiras. »).\n\n**La durée**\n\n| Structure | Exemple |\n| depuis + durée + présent | J'apprends le chinois depuis deux ans. |\n| ça fait + durée + que + présent | Ça fait deux ans que je travaille ici. |\n| il y a + durée + que + présent | Il y a deux ans que je travaille ici. |\n\n« Depuis » et « ça fait… que » insistent sur une action qui continue. « Pendant » indique une durée terminée : « J'ai habité à Paris pendant cinq ans. »\n\n**Les pronoms COD / COI au passé composé**\n\n| Phrase | Pronom | Accord |\n| J'ai lu les CV. | Je les ai lus. | accord avec le COD placé avant |\n| J'ai écrit les lettres. | Je les ai écrites. | accord avec le COD placé avant |\n| J'ai téléphoné à Paul. | Je lui ai téléphoné. | pas d'accord avec le COI |",
+"rzh": "**副动词**\n\n副动词 = **en + 现在分词**。现在分词由现在时「nous」的词根 + **-ant** 构成。\n\n| 动词 | nous（现在时） | 副动词 |\n| travailler | nous travaillons | en travaillant |\n| regarder | nous regardons | en regardant |\n| courir | nous courons | en courant |\n| manger | nous mangeons | en mangeant |\n| être | — | en étant |\n| avoir | — | en ayant |\n\n用法：方式（« Elle apprend le français en regardant des films. » 她通过看电影学法语。）、同时（« Il écoute de la musique en travaillant. » 他一边工作一边听音乐。）、条件（« En travaillant, tu réussiras. » 努力学习，你就会成功。）。\n\n**持续时间**\n\n| 结构 | 例句 |\n| depuis + 时长 + 现在时 | J'apprends le chinois depuis deux ans. 我学中文两年了。 |\n| ça fait + 时长 + que + 现在时 | Ça fait deux ans que je travaille ici. 我在这里工作两年了。 |\n| il y a + 时长 + que + 现在时 | Il y a deux ans que je travaille ici. 我在这里工作两年了。 |\n\n「Depuis」和「ça fait… que」强调仍在继续的动作；「pendant」表示已经结束的时长：「J'ai habité à Paris pendant cinq ans.」（我在巴黎住过五年。）\n\n**复合过去时中的 COD / COI 代词**\n\n| 句子 | 代词 | 配合 |\n| J'ai lu les CV. | Je les ai lus. | COD 前置时配合 |\n| J'ai écrit les lettres. | Je les ai écrites. | COD 前置时配合 |\n| J'ai téléphoné à Paul. | Je lui ai téléphoné. | COI 不配合 |",
 "exo": [
 {
 "q": "Il écoute de la musique ___ travaillant.",
@@ -1584,8 +1587,8 @@ window.EXO=[
 "theme": "Obligation et but",
 "tfr": "L'obligation, l'interdiction et le but",
 "tzh": "义务、禁止和目的",
-"rfr": "Pour exprimer l'obligation, on utilise « il faut » ou « on doit » + infinitif. Pour exprimer l'interdiction, on utilise « il ne faut pas » ou « il est interdit de » + infinitif. Pour exprimer le but, on utilise « pour » ou « afin de » + infinitif.",
-"rzh": "表示义务用「il faut」或「on doit」+ 动词原形。表示禁止用「il ne faut pas」或「il est interdit de」+ 动词原形。表示目的用「pour」或「afin de」+ 动词原形。",
+"rfr": "**L'obligation**\n\n| Structure | Emploi | Exemple |\n| il faut + infinitif | obligation générale | Il faut partir maintenant. |\n| on doit + infinitif | obligation | On doit porter un casque. |\n| devoir + infinitif | obligation personnelle | Je dois finir ce travail. |\n\n**L'interdiction**\n\n| Structure | Exemple |\n| il ne faut pas + infinitif | Il ne faut pas fumer dans la classe. |\n| il est interdit de + infinitif | Il est interdit de stationner ici. |\n| on ne doit pas + infinitif | On ne doit pas jeter de déchets par terre. |\n\n**Le but**\n\n| Structure | Exemple |\n| pour + infinitif | Je travaille pour réussir. |\n| afin de + infinitif | Elle révise afin de réussir son examen. |\n| pour ne pas + infinitif | Je parle doucement pour ne pas réveiller le bébé. |\n\n**Le superlatif avec un nom**\n\n| Structure | Exemple |\n| le plus de + nom | C'est la région qui a le plus de pluie. |\n| le moins de + nom | Il a le moins de temps. |\n\nExemples : « Nous partons tôt pour arriver avant midi. » · « Il est interdit de fumer ici. »",
+"rzh": "**义务**\n\n| 结构 | 用法 | 例句 |\n| il faut + 不定式 | 一般义务 | Il faut partir maintenant. 现在必须走了。 |\n| on doit + 不定式 | 义务 | On doit porter un casque. 必须戴头盔。 |\n| devoir + 不定式 | 个人义务 | Je dois finir ce travail. 我必须完成这项工作。 |\n\n**禁止**\n\n| 结构 | 例句 |\n| il ne faut pas + 不定式 | Il ne faut pas fumer dans la classe. 教室里不准吸烟。 |\n| il est interdit de + 不定式 | Il est interdit de stationner ici. 这里禁止停车。 |\n| on ne doit pas + 不定式 | On ne doit pas jeter de déchets par terre. 不能把垃圾扔在地上。 |\n\n**目的**\n\n| 结构 | 例句 |\n| pour + 不定式 | Je travaille pour réussir. 我努力工作是为了成功。 |\n| afin de + 不定式 | Elle révise afin de réussir son examen. 她复习是为了通过考试。 |\n| pour ne pas + 不定式 | Je parle doucement pour ne pas réveiller le bébé. 我小声说话，以免吵醒宝宝。 |\n\n**名词的最高级**\n\n| 结构 | 例句 |\n| le plus de + 名词 | C'est la région qui a le plus de pluie. 这是雨水最多的地区。 |\n| le moins de + 名词 | Il a le moins de temps. 他的时间最少。 |\n\n例句：« Nous partons tôt pour arriver avant midi. »（我们早出发，以便中午前到达。）· « Il est interdit de fumer ici. »（这里禁止吸烟。）",
 "exo": [
 {
 "q": "Il ___ partir maintenant. (falloir)",
@@ -1795,7 +1798,9 @@ window.EXO=[
 {
 "q": "Nous sommes ___ janvier.",
 "a": "en",
-"alt": [],
+"alt": [
+"au mois de"
+],
 "zh": "现在是一月。"
 },
 {
@@ -1835,7 +1840,9 @@ window.EXO=[
 {
 "q": "Le 1er janvier, c'est le ___ de l'année.",
 "a": "premier jour",
-"alt": [],
+"alt": [
+"premier"
+],
 "zh": "1月1日是一年的第一天。"
 }
 ]
@@ -1847,8 +1854,8 @@ window.EXO=[
 "theme": "L'heure",
 "tfr": "Dire l'heure",
 "tzh": "说时间",
-"rfr": "Pour dire l'heure, on dit « Il est + nombre + heure(s) ». On ajoute « et quart », « et demie » ou « moins le quart ». À 12 heures, on dit « midi » ; à 0 heure, on dit « minuit ». On demande « Quelle heure est-il ? » et « À quelle heure... ? ».",
-"rzh": "说法语时间用 « Il est + 数字 + heure(s) »。可以用 « et quart »（一刻）、« et demie »（半）或 « moins le quart »（差一刻）。12点说 « midi »，0点说 « minuit »。提问用 « Quelle heure est-il ? » 和 « À quelle heure... ? »。",
+"rfr": "Pour dire l'heure, on dit « Il est + nombre + heure(s) ». On ajoute « et quart », « et demie » ou « moins le quart ». À 12 heures, on dit « midi » ; à 0 heure, on dit « minuit ». On demande « Quelle heure est-il ? » et « À quelle heure... ? ».\n\n**Midi et demi / une heure et demie**\n| Expression | Exemple |\n| midi / minuit + demi (invariable) | Il est **midi et demi**. / Il est **minuit et demi**. |\n| heure + demie (accord féminin) | Il est **une heure et demie**. |\n\n**Attention** : « demi » ne s'accorde pas après « midi » et « minuit » ; « demie » s'accorde avec « heure ».\n\n**Après la demie : moins**\n| Heure | On dit |\n| 7 h 50 | huit heures **moins dix** |\n| 7 h 45 | huit heures **moins le quart** |",
+"rzh": "说法语时间用 « Il est + 数字 + heure(s) »。可以用 « et quart »（一刻）、« et demie »（半）或 « moins le quart »（差一刻）。12点说 « midi »，0点说 « minuit »。提问用 « Quelle heure est-il ? » 和 « À quelle heure... ? »。\n\n**Midi et demi / une heure et demie**\n| 表达 | 例句 |\n| midi / minuit + demi（不变） | Il est **midi et demi**. 中午十二点半。/ Il est **minuit et demi**. 午夜十二点半。 |\n| heure + demie（阴性配合） | Il est **une heure et demie**. 一点半。 |\n\n**注意**：midi 和 minuit 后面的 demi 不变；demie 要和 heure 配合。\n\n**过了半点：用 moins（差）**\n| 时间 | 说法 |\n| 7:50 | huit heures **moins dix**（八点差十分） |\n| 7:45 | huit heures **moins le quart**（八点差一刻） |",
 "exo": [
 {
 "q": "8 h 15 : il est huit heures et ___.",
@@ -1865,9 +1872,7 @@ window.EXO=[
 {
 "q": "12 h 30 : il est midi et ___.",
 "a": "demi",
-"alt": [
-"demie"
-],
+"alt": [],
 "zh": "12点30分：现在是中午12点半。"
 },
 {
@@ -2159,7 +2164,9 @@ window.EXO=[
 "q": "___ ce médicament. (prendre)",
 "a": "Prenez",
 "alt": [
-"prenez"
+"prenez",
+"prends",
+"Prends"
 ],
 "zh": "吃这个药。"
 },
@@ -2556,7 +2563,7 @@ window.EXO=[
 "zh": "4号是浴室。"
 },
 {
-"q": "Le numéro 5, c'est ___. [f. pl. · je connais]",
+"q": "Le numéro 5, ce sont ___. [f. pl. · je connais]",
 "a": "les toilettes",
 "alt": [
 "toilettes"
@@ -3050,9 +3057,11 @@ window.EXO=[
 },
 {
 "q": "___",
-"a": "Je suis content de te connaître.",
+"a": "Je suis très content de te connaître.",
 "alt": [
+"Je suis content de te connaître.",
 "Je suis contente de te connaître.",
+"Je suis très contente de te connaître.",
 "Enchanté de faire ta connaissance.",
 "Ravi de te connaître."
 ],
@@ -3132,7 +3141,6 @@ window.EXO=[
 "q": "___",
 "a": "C'est une grande femme.",
 "alt": [
-"C'est une femme grande.",
 "Elle est grande."
 ],
 "zh": "她是一个高个子女人。"
@@ -3386,6 +3394,1094 @@ window.EXO=[
 "a": "très sympathiques",
 "alt": [],
 "zh": "她们非常友善。"
+}
+]
+},
+{
+"id": "t-a2u1",
+"lvl": "A2",
+"ch": 18,
+"theme": "Nouvelles vies",
+"tfr": "Traduire : Nouvelles vies",
+"tzh": "翻译：新生活",
+"rfr": "Traduis chaque phrase chinoise en français.",
+"rzh": "把每个中文句子翻译成法语。",
+"exo": [
+{
+"q": "___",
+"a": "Je viens de déménager dans un nouveau quartier.",
+"alt": [
+"Je viens d'emménager dans un nouveau quartier.",
+"Je viens de m'installer dans un nouveau quartier."
+],
+"zh": "我刚搬进一个新街区。"
+},
+{
+"q": "___",
+"a": "Elle est en train de remplir un formulaire.",
+"alt": [
+"Elle remplit un formulaire en ce moment.",
+"Elle est en train de compléter un formulaire."
+],
+"zh": "她正在填表格。"
+},
+{
+"q": "___",
+"a": "Nous allons signer le bail la semaine prochaine.",
+"alt": [
+"La semaine prochaine, nous allons signer le bail.",
+"Nous signerons le bail la semaine prochaine."
+],
+"zh": "我们下周要签租约。"
+},
+{
+"q": "___",
+"a": "J'habite dans ce quartier depuis trois ans.",
+"alt": [
+"Je vis dans ce quartier depuis trois ans.",
+"Ça fait trois ans que j'habite dans ce quartier."
+],
+"zh": "我住在这一带已经三年了。"
+},
+{
+"q": "___",
+"a": "J'ai rencontré les nouveaux voisins il y a deux ans.",
+"alt": [
+"Il y a deux ans, j'ai rencontré les nouveaux voisins.",
+"J'ai fait la connaissance des nouveaux voisins il y a deux ans."
+],
+"zh": "我两年前认识了新邻居。"
+},
+{
+"q": "___",
+"a": "Tu veux venir avec moi pour la carte de séjour ?",
+"alt": [
+"Est-ce que tu viens avec moi pour la carte de séjour ?",
+"Tu m'accompagnes pour la carte de séjour ?"
+],
+"zh": "你愿意和我一起去办居留卡吗？"
+}
+]
+},
+{
+"id": "v-a2u1",
+"lvl": "A2",
+"ch": 18,
+"theme": "Nouvelles vies",
+"tfr": "Les mots de l'unité : Nouvelles vies",
+"tzh": "本单元词汇：新生活",
+"rfr": "Regarde l'image, puis complète avec le mot qui correspond au numéro.",
+"rzh": "看图片，用与数字对应的词填空。",
+"exo": [
+{
+"q": "Le numéro 1, c'est ___. [m. · je ne connais pas]",
+"a": "un déménagement",
+"alt": [
+"déménagement"
+],
+"zh": "1号是搬家。"
+},
+{
+"q": "Le numéro 2, c'est ___. [f. · je ne connais pas]",
+"a": "une rencontre",
+"alt": [
+"rencontre"
+],
+"zh": "2号是一次相遇。"
+},
+{
+"q": "Le numéro 3, c'est ___. [m. · je ne connais pas]",
+"a": "un quartier",
+"alt": [
+"quartier"
+],
+"zh": "3号是一个街区。"
+},
+{
+"q": "Le numéro 4, c'est ___. [m. · je ne connais pas]",
+"a": "un dossier",
+"alt": [
+"dossier"
+],
+"zh": "4号是一个档案袋。"
+},
+{
+"q": "Le numéro 5, c'est ___. [m. · je ne connais pas]",
+"a": "un formulaire",
+"alt": [
+"formulaire"
+],
+"zh": "5号是一张表格。"
+},
+{
+"q": "Le numéro 6, c'est ___. [m. · je ne connais pas]",
+"a": "un bail",
+"alt": [
+"bail"
+],
+"zh": "6号是一份租约。"
+},
+{
+"q": "Le numéro 7, c'est ___. [f. · je ne connais pas]",
+"a": "une adresse",
+"alt": [
+"adresse"
+],
+"zh": "7号是一个地址。"
+},
+{
+"q": "Le numéro 8, c'est ___. [f. · je ne connais pas]",
+"a": "une carte de séjour",
+"alt": [
+"carte de séjour"
+],
+"zh": "8号是一张居留卡。"
+}
+],
+"img": "v-a2u1"
+},
+{
+"id": "t-a2u2",
+"lvl": "A2",
+"ch": 19,
+"theme": "Je me souviens",
+"tfr": "Traduire : Je me souviens",
+"tzh": "翻译：我记得",
+"rfr": "Traduis chaque phrase chinoise en français.",
+"rzh": "把每个中文句子翻译成法语。",
+"exo": [
+{
+"q": "___",
+"a": "Quand j'étais petit, j'allais chez ma grand-mère chaque été.",
+"alt": [
+"Quand j'étais enfant, j'allais chez ma grand-mère tous les étés.",
+"Petit, j'allais chez ma grand-mère chaque été."
+],
+"zh": "我小时候，每年夏天都去奶奶家。"
+},
+{
+"q": "___",
+"a": "Elle regardait un vieil album quand quelqu'un a frappé à la porte.",
+"alt": [
+"Elle feuilletait un vieil album quand on a frappé à la porte.",
+"Pendant qu'elle regardait un vieil album, quelqu'un a frappé."
+],
+"zh": "她正在看一本旧相册，这时有人敲门。"
+},
+{
+"q": "___",
+"a": "Je suis né en 2000 et j'ai grandi dans une petite ville.",
+"alt": [
+"Je suis née en 2000 et j'ai grandi dans une petite ville.",
+"Né en 2000, j'ai grandi dans une petite ville."
+],
+"zh": "我出生在2000年，在一个小城市长大。"
+},
+{
+"q": "___",
+"a": "À l'époque, nous n'avions pas de téléphone portable.",
+"alt": [
+"Autrefois, nous n'avions pas de portable.",
+"À cette époque, on n'avait pas de téléphone portable."
+],
+"zh": "那时候，我们没有手机。"
+},
+{
+"q": "___",
+"a": "Le mariage a eu lieu un après-midi ensoleillé.",
+"alt": [
+"Le mariage s'est déroulé un après-midi ensoleillé.",
+"Le mariage a été célébré un après-midi ensoleillé."
+],
+"zh": "婚礼是在一个阳光明媚的下午举行的。"
+},
+{
+"q": "___",
+"a": "Je ne me souviens plus de son visage, mais je me souviens de sa voix.",
+"alt": [
+"Je ne me rappelle plus son visage, mais je me rappelle sa voix.",
+"Je ne me souviens plus de son visage, mais sa voix me reste."
+],
+"zh": "我记不清他的脸了，但我记得他的声音。"
+}
+]
+},
+{
+"id": "t-a2u3",
+"lvl": "A2",
+"ch": 20,
+"theme": "Comme à la maison",
+"tfr": "Traduire : Comme à la maison",
+"tzh": "翻译：像在家里一样",
+"rfr": "Traduis chaque phrase chinoise en français.",
+"rzh": "把每个中文句子翻译成法语。",
+"exo": [
+{
+"q": "___",
+"a": "Cet appartement est plus grand que celui-là, mais il est plus bruyant.",
+"alt": [
+"Cet appartement est plus grand mais plus bruyant que l'autre.",
+"Cet appartement est plus grand que l'autre, mais il est plus bruyant."
+],
+"zh": "这个公寓比那个大，但更吵。"
+},
+{
+"q": "___",
+"a": "C'est la meilleure colocation que j'ai visitée.",
+"alt": [
+"C'est la colocation la plus agréable que j'ai visitée.",
+"C'est la meilleure colocation de toutes celles que j'ai vues."
+],
+"zh": "这是我看过的最好的合租房。"
+},
+{
+"q": "___",
+"a": "J'aime la chambre qui donne sur le jardin.",
+"alt": [
+"La chambre qui donne sur le jardin me plaît.",
+"J'aime la chambre où il y a une fenêtre sur le jardin."
+],
+"zh": "我喜欢朝向花园的那个房间。"
+},
+{
+"q": "___",
+"a": "Je vais dans la ville où habitent mes parents.",
+"alt": [
+"Je vais dans la ville où mes parents habitent.",
+"Je pars dans la ville où vivent mes parents."
+],
+"zh": "我要去我父母住的那个城市。"
+},
+{
+"q": "___",
+"a": "Ce logement est moins cher que notre ancien, mais plus lumineux.",
+"alt": [
+"Cet appartement est moins cher que le précédent, mais plus lumineux.",
+"Ce logement coûte moins cher que l'ancien, mais il est plus lumineux."
+],
+"zh": "这套房子比我们以前的便宜，但更明亮。"
+},
+{
+"q": "___",
+"a": "Le locataire doit payer le loyer et les charges.",
+"alt": [
+"Le locataire paie le loyer et les charges.",
+"Le locataire doit régler le loyer et les charges."
+],
+"zh": "房客要付房租和杂费。"
+}
+]
+},
+{
+"id": "v-a2u3",
+"lvl": "A2",
+"ch": 20,
+"theme": "Comme à la maison",
+"tfr": "Les mots de l'unité : Comme à la maison",
+"tzh": "本单元词汇：像在家里一样",
+"rfr": "Regarde l'image, puis complète avec le mot qui correspond au numéro.",
+"rzh": "看图片，用与数字对应的词填空。",
+"exo": [
+{
+"q": "Le numéro 1, c'est ___. [m. · je ne connais pas]",
+"a": "un appartement",
+"alt": [
+"appartement"
+],
+"zh": "1号是一套公寓。"
+},
+{
+"q": "Le numéro 2, c'est ___. [m. · je ne connais pas]",
+"a": "un studio",
+"alt": [
+"studio"
+],
+"zh": "2号是一个单间公寓。"
+},
+{
+"q": "Le numéro 3, c'est ___. [f. · je ne connais pas]",
+"a": "une colocation",
+"alt": [
+"colocation"
+],
+"zh": "3号是合租。"
+},
+{
+"q": "Le numéro 4, c'est ___. [m. · je ne connais pas]",
+"a": "un loyer",
+"alt": [
+"loyer"
+],
+"zh": "4号是一笔房租。"
+},
+{
+"q": "Le numéro 5, c'est ___. [m. · je ne connais pas]",
+"a": "un propriétaire",
+"alt": [
+"propriétaire"
+],
+"zh": "5号是房东。"
+},
+{
+"q": "Le numéro 6, c'est ___. [f. · je ne connais pas]",
+"a": "une locataire",
+"alt": [
+"locataire"
+],
+"zh": "6号是女房客。"
+},
+{
+"q": "Le numéro 7, c'est ___. [f. · je ne connais pas]",
+"a": "une annonce",
+"alt": [
+"annonce"
+],
+"zh": "7号是一则租房广告。"
+},
+{
+"q": "Le numéro 8, c'est ___. [m. · je ne connais pas]",
+"a": "un aspirateur",
+"alt": [
+"aspirateur"
+],
+"zh": "8号是一台吸尘器。"
+}
+],
+"img": "v-a2u3"
+},
+{
+"id": "t-a2u4",
+"lvl": "A2",
+"ch": 21,
+"theme": "Tous pareils, tous différents",
+"tfr": "Traduire : Tous pareils, tous différents",
+"tzh": "翻译：相同又不同",
+"rfr": "Traduis chaque phrase chinoise en français.",
+"rzh": "把每个中文句子翻译成法语。",
+"exo": [
+{
+"q": "___",
+"a": "Je connais Marie, je l'aime beaucoup.",
+"alt": [
+"Je connais Marie et je l'apprécie beaucoup.",
+"Je la connais bien, je l'aime beaucoup."
+],
+"zh": "我认识玛丽，我很喜欢她。"
+},
+{
+"q": "___",
+"a": "Ce livre est intéressant, je le recommande.",
+"alt": [
+"Ce livre est intéressant, je te le recommande.",
+"Je le recommande, ce livre est intéressant."
+],
+"zh": "这本书很有意思，我推荐它。"
+},
+{
+"q": "___",
+"a": "Je leur ai expliqué la règle.",
+"alt": [
+"J'ai expliqué la règle aux enfants.",
+"Je leur explique la règle."
+],
+"zh": "我给他们解释了规则。"
+},
+{
+"q": "___",
+"a": "Il téléphone à sa mère ? Oui, il lui téléphone tous les soirs.",
+"alt": [
+"Est-ce qu'il téléphone à sa mère ? Oui, il lui téléphone chaque soir.",
+"Il appelle sa mère ? Oui, il lui téléphone tous les soirs."
+],
+"zh": "他给妈妈打电话了吗？是的，他每天晚上都给她打。"
+},
+{
+"q": "___",
+"a": "Je pense qu'il n'est pas honnête.",
+"alt": [
+"Je trouve qu'il n'est pas honnête.",
+"À mon avis, il n'est pas honnête."
+],
+"zh": "我觉得他不诚实。"
+},
+{
+"q": "___",
+"a": "Ces deux amis ont des caractères opposés, mais ils se respectent.",
+"alt": [
+"Ces deux amis sont très différents, mais ils se respectent.",
+"Ces deux amis ont des caractères différents, mais ils se respectent."
+],
+"zh": "这两个朋友性格相反，但他们互相尊重。"
+}
+]
+},
+{
+"id": "v-a2u4",
+"lvl": "A2",
+"ch": 21,
+"theme": "Tous pareils, tous différents",
+"tfr": "Les mots de l'unité : Tous pareils, tous différents",
+"tzh": "本单元词汇：相同又不同",
+"rfr": "Regarde l'image, puis complète avec le mot qui correspond au numéro.",
+"rzh": "看图片，用与数字对应的词填空。",
+"exo": [
+{
+"q": "Le numéro 1, c'est ___. [m. · je ne connais pas]",
+"a": "un point commun",
+"alt": [
+"point commun"
+],
+"zh": "1号是一个共同点。"
+},
+{
+"q": "Le numéro 2, c'est ___. [f. · je ne connais pas]",
+"a": "une différence",
+"alt": [
+"différence"
+],
+"zh": "2号是一个差异。"
+},
+{
+"q": "Le numéro 3, c'est ___. [m. · je ne connais pas]",
+"a": "un préjugé",
+"alt": [
+"préjugé"
+],
+"zh": "3号是一种偏见。"
+},
+{
+"q": "Le numéro 4, c'est ___. [m. · je ne connais pas]",
+"a": "un stéréotype",
+"alt": [
+"stéréotype"
+],
+"zh": "4号是一种刻板印象。"
+},
+{
+"q": "Le numéro 5, c'est ___. [f. · je connais]",
+"a": "la tolérance",
+"alt": [
+"tolérance"
+],
+"zh": "5号是宽容。"
+},
+{
+"q": "Le numéro 6, c'est ___. [m. · je connais]",
+"a": "le respect",
+"alt": [
+"respect"
+],
+"zh": "6号是尊重。"
+},
+{
+"q": "Le numéro 7, c'est ___. [m. · je ne connais pas]",
+"a": "un garçon généreux",
+"alt": [
+"généreux"
+],
+"zh": "7号是一个慷慨的男孩。"
+},
+{
+"q": "Le numéro 8, c'est ___. [f. · je ne connais pas]",
+"a": "une fille timide",
+"alt": [
+"timide"
+],
+"zh": "8号是一个害羞的女孩。"
+}
+],
+"img": "v-a2u4"
+},
+{
+"id": "t-a2u5",
+"lvl": "A2",
+"ch": 22,
+"theme": "En route vers le futur",
+"tfr": "Traduire : En route vers le futur",
+"tzh": "翻译：走向未来",
+"rfr": "Traduis chaque phrase chinoise en français.",
+"rzh": "把每个中文句子翻译成法语。",
+"exo": [
+{
+"q": "___",
+"a": "L'année prochaine, j'irai étudier en Chine.",
+"alt": [
+"Je vais aller étudier en Chine l'année prochaine.",
+"L'année prochaine, je partirai étudier en Chine."
+],
+"zh": "明年我要去中国学习。"
+},
+{
+"q": "___",
+"a": "Si tu travailles bien, tu réussiras.",
+"alt": [
+"Si tu travailles dur, tu vas réussir.",
+"Tu réussiras si tu travailles bien."
+],
+"zh": "如果你努力工作，你会成功的。"
+},
+{
+"q": "___",
+"a": "Dans dix ans, que feront les robots ?",
+"alt": [
+"Que feront les robots dans dix ans ?",
+"Qu'est-ce que les robots feront dans dix ans ?"
+],
+"zh": "十年后，机器人会做什么？"
+},
+{
+"q": "___",
+"a": "Nous aurons un avenir meilleur.",
+"alt": [
+"Nous allons avoir un avenir meilleur.",
+"On aura un avenir meilleur."
+],
+"zh": "我们会有一个更好的未来。"
+},
+{
+"q": "___",
+"a": "Il espère inventer une nouvelle application.",
+"alt": [
+"Il espère qu'il inventera une nouvelle application.",
+"Il espère créer une nouvelle application."
+],
+"zh": "他希望能发明一种新的应用程序。"
+},
+{
+"q": "___",
+"a": "La semaine prochaine, nous verrons cette découverte.",
+"alt": [
+"Nous verrons cette découverte la semaine prochaine.",
+"La semaine prochaine, nous allons voir cette découverte."
+],
+"zh": "下星期我们会看到那个发现。"
+}
+]
+},
+{
+"id": "t-a2u6",
+"lvl": "A2",
+"ch": 23,
+"theme": "La nourriture",
+"tfr": "Traduire : La nourriture",
+"tzh": "翻译：食物",
+"rfr": "Traduis chaque phrase chinoise en français.",
+"rzh": "把每个中文句子翻译成法语。",
+"exo": [
+{
+"q": "___",
+"a": "Tu veux du gâteau ? Oui, j'en veux un peu.",
+"alt": [
+"Est-ce que tu veux du gâteau ? Oui, j'en veux un peu.",
+"Tu veux du gâteau ? Oui, j'en prends un peu."
+],
+"zh": "你要蛋糕吗？是的，我要一点。"
+},
+{
+"q": "___",
+"a": "Je ne mets jamais trop de sel.",
+"alt": [
+"Je n'ajoute jamais trop de sel.",
+"Je ne mets jamais beaucoup de sel."
+],
+"zh": "我从来不放太多盐。"
+},
+{
+"q": "___",
+"a": "N'en mange pas, c'est trop épicé.",
+"alt": [
+"Ne mange pas ça, c'est trop épicé.",
+"N'en mange pas, c'est très épicé."
+],
+"zh": "别吃这个，它太辣了。"
+},
+{
+"q": "___",
+"a": "Il n'y a plus de viande dans ce plat.",
+"alt": [
+"Ce plat n'a plus de viande.",
+"Il n'y a plus de viande dans ce plat-ci."
+],
+"zh": "这道菜里没有肉了。"
+},
+{
+"q": "___",
+"a": "La recette demande trois œufs, je n'en ai que deux.",
+"alt": [
+"Il faut trois œufs pour la recette, j'en ai seulement deux.",
+"La recette a besoin de trois œufs, mais je n'en ai que deux."
+],
+"zh": "食谱里需要三个鸡蛋，我只有两个。"
+},
+{
+"q": "___",
+"a": "Il ne veut rien manger parce qu'il est malade.",
+"alt": [
+"Il ne veut rien manger car il est malade.",
+"Il n'a envie de rien manger parce qu'il est malade."
+],
+"zh": "他什么都不想吃，因为他病了。"
+}
+]
+},
+{
+"id": "t-a2u7",
+"lvl": "A2",
+"ch": 24,
+"theme": "La santé",
+"tfr": "Traduire : La santé",
+"tzh": "翻译：健康",
+"rfr": "**Traduire : donner un conseil**\n\n| Structure | Emploi | Exemple |\n| tu devrais / vous devriez + infinitif | conseil | Tu devrais te reposer. |\n| il vaut mieux + infinitif | conseil général | Il vaut mieux éviter le café. |\n| impératif négatif | interdiction | Ne fume pas. |\n| verbe pronominal | action sur soi | Je me sens fatigué. |\n\nVocabulaire : {m:le stress}, {m:le sommeil}, {f:la fatigue}, {f:une ordonnance}, {m:un rendez-vous}, {m:un traitement}, {m:un vaccin}, {f:une allergie}, {p:les urgences}, {f:une activité physique}.\n\nExemple : « Tu devrais prendre rendez-vous chez le médecin. »",
+"rzh": "**翻译：提出建议**\n\n| 结构 | 用法 | 例句 |\n| tu devrais / vous devriez + 不定式 | 提建议 | Tu devrais te reposer. 你应该休息。 |\n| il vaut mieux + 不定式 | 一般性建议 | Il vaut mieux éviter le café. 最好别喝咖啡。 |\n| 否定命令式 | 禁止、劝告 | Ne fume pas. 别抽烟。 |\n| 代动词 | 作用于自身 | Je me sens fatigué. 我觉得累。 |\n\n词汇：{m:le stress} 压力、{m:le sommeil} 睡眠、{f:la fatigue} 疲劳、{f:une ordonnance} 处方、{m:un rendez-vous} 预约、{m:un traitement} 治疗、{m:un vaccin} 疫苗、{f:une allergie} 过敏、{p:les urgences} 急诊、{f:une activité physique} 体育活动。\n\n例句：« Tu devrais prendre rendez-vous chez le médecin. »（你应该预约看医生。）",
+"exo": [
+{
+"q": "___",
+"a": "Tu devrais te coucher tôt et il vaut mieux éviter le café.",
+"alt": [
+"Tu devrais te coucher tôt et il vaut mieux ne pas boire de café.",
+"Tu ferais mieux de te coucher tôt et d'éviter le café.",
+"Il vaut mieux que tu te couches tôt et que tu évites le café."
+],
+"zh": "你应该早点睡觉，而且最好不要喝咖啡。"
+},
+{
+"q": "___",
+"a": "J'ai mal à la tête, donc je suis allé chez le médecin et il m'a donné une ordonnance.",
+"alt": [
+"J'ai mal à la tête, alors je vais chez le médecin qui me donne une ordonnance.",
+"Comme j'ai mal à la tête, je vais chez le médecin ; il m'a fait une ordonnance."
+],
+"zh": "我头疼，所以我去看了医生，他给我开了一张处方。"
+},
+{
+"q": "___",
+"a": "Ne t'inquiète pas, tu es juste fatigué ; tu devrais bien te reposer et ne pas te coucher trop tard.",
+"alt": [
+"Ne t'inquiète pas, tu es seulement fatigué : tu devrais te reposer et éviter de veiller tard.",
+"Il ne faut pas t'inquiéter, tu es juste fatigué ; il vaut mieux que tu te reposes et que tu ne veilles pas tard."
+],
+"zh": "别担心，你只是累了；你应该好好休息，不要睡得太晚。"
+},
+{
+"q": "___",
+"a": "Il est tombé pendant qu'il jouait au basket et s'est cassé le bras ; on l'a emmené aux urgences.",
+"alt": [
+"Il a fait une chute pendant le match de basket et s'est cassé le bras, alors on l'a emmené aux urgences.",
+"Comme il s'est cassé le bras pendant le match de basket, on l'a conduit aux urgences."
+],
+"zh": "他打篮球时摔倒了，摔断了胳膊，于是人们把他送到了急诊。"
+},
+{
+"q": "___",
+"a": "Le médecin m'a conseillé de faire un peu d'activité physique chaque jour et de prendre mon traitement régulièrement.",
+"alt": [
+"Le médecin m'a recommandé un peu d'activité physique tous les jours et de suivre mon traitement.",
+"Le médecin m'a dit de faire un peu de sport chaque jour et de ne pas oublier mon traitement."
+],
+"zh": "医生建议我每天做一点体育活动，并且按时服药。"
+},
+{
+"q": "___",
+"a": "Si tu as une allergie, il vaut mieux prévenir l'infirmière avant le vaccin.",
+"alt": [
+"Si tu es allergique, tu devrais le dire à l'infirmière avant la vaccination.",
+"En cas d'allergie, il vaut mieux informer l'infirmière avant de recevoir le vaccin."
+],
+"zh": "如果你有过敏，最好在接种疫苗之前告诉护士。"
+}
+]
+},
+{
+"id": "t-a2u8",
+"lvl": "A2",
+"ch": 25,
+"theme": "La presse",
+"tfr": "Traduire : La presse",
+"tzh": "翻译：新闻",
+"rfr": "**Traduire : rapporter des paroles**\n\n| Structure | Emploi | Exemple |\n| il dit que + présent | rapporter une affirmation | Il dit qu'il est malade. |\n| il demande si + présent | rapporter une question fermée | Elle demande si je viens. |\n| il demande où + présent | rapporter une question ouverte | Il demande où j'habite. |\n| adverbe en -ment | manière | Il répond calmement. |\n\nVocabulaire : {m:un journal}, {m:un magazine}, {m:un article}, {f:une rubrique}, {m:un journaliste}, {f:une interview}, {m:un reportage}, {f:l'actualité}, {f:une information}, {p:les réseaux sociaux}.\n\nExemple : « Le journaliste explique que l'information est fausse. »",
+"rzh": "**翻译：转述别人的话**\n\n| 结构 | 用法 | 例句 |\n| il dit que + 现在时 | 转述陈述 | Il dit qu'il est malade. 他说他病了。 |\n| il demande si + 现在时 | 转述是非问句 | Elle demande si je viens. 她问我来不来。 |\n| il demande où + 现在时 | 转述特殊疑问句 | Il demande où j'habite. 他问我住在哪里。 |\n| -ment 副词 | 方式 | Il répond calmement. 他平静地回答。 |\n\n词汇：{m:un journal} 报纸、{m:un magazine} 杂志、{m:un article} 文章、{f:une rubrique} 栏目、{m:un journaliste} 记者、{f:une interview} 采访、{m:un reportage} 报道、{f:l'actualité} 时事、{f:une information} 信息、{p:les réseaux sociaux} 社交网络。\n\n例句：« Le journaliste explique que l'information est fausse. »（记者解释说这条信息是假的。）",
+"exo": [
+{
+"q": "___",
+"a": "Le journaliste dit que cet article sera publié demain dans le journal.",
+"alt": [
+"Le journaliste annonce que cet article paraîtra demain dans le journal.",
+"D'après le journaliste, cet article sort demain dans le journal."
+],
+"zh": "记者说这篇文章明天将在报纸上刊登。"
+},
+{
+"q": "___",
+"a": "Elle me demande si j'ai vu le reportage d'hier sur l'économie.",
+"alt": [
+"Elle me demande si j'ai regardé le reportage sur l'économie d'hier.",
+"Elle veut savoir si j'ai vu le reportage d'hier sur l'économie."
+],
+"zh": "她问我有没有看过昨天关于经济的那篇报道。"
+},
+{
+"q": "___",
+"a": "Il explique que ce n'est pas une vraie information, mais une fausse information.",
+"alt": [
+"Il explique qu'il ne s'agit pas d'une information vraie, mais d'une fausse information.",
+"Selon lui, ce n'est pas une information exacte, mais une fausse information."
+],
+"zh": "他解释说这不是真实的信息，而是一条假消息。"
+},
+{
+"q": "___",
+"a": "Quelqu'un téléphone au journal et annonce qu'un accident a eu lieu.",
+"alt": [
+"Quelqu'un appelle le journal pour dire qu'il y a eu un accident.",
+"Une personne a téléphoné au journal pour annoncer un accident."
+],
+"zh": "有人给报社打电话，说发生了一起事故。"
+},
+{
+"q": "___",
+"a": "Avant de lire cet article, je ne savais rien.",
+"alt": [
+"Je ne savais rien avant de lire cet article.",
+"Avant cet article, je n'avais aucune information."
+],
+"zh": "在读这篇文章之前，我什么都不知道。"
+},
+{
+"q": "___",
+"a": "Il lit le journal lentement, puis il explique calmement la situation.",
+"alt": [
+"Il lit lentement le journal, ensuite il explique la situation calmement.",
+"Il parcourt le journal lentement et explique la situation d'une voix calme."
+],
+"zh": "他慢慢地读报纸，然后平静地解释了情况。"
+}
+]
+},
+{
+"id": "t-a2u9",
+"lvl": "A2",
+"ch": 26,
+"theme": "Consommer responsable",
+"tfr": "Traduire : Consommer responsable",
+"tzh": "翻译：负责任地消费",
+"rfr": "**Traduire : consommer responsable**\n\n| Structure | Emploi | Exemple |\n| je voudrais / j'aimerais | demande polie | Je voudrais essayer ce produit. |\n| pourriez-vous + infinitif | demande polie | Pourriez-vous me faire une réduction ? |\n| parce que / car / comme | cause | Comme c'est bio, c'est un peu plus cher. |\n| donc / alors | conséquence | C'est cassé, donc je le répare. |\n\nVocabulaire : {m:un produit}, {m:un emballage}, {m:un déchet}, {m:le recyclage}, {f:l'occasion}, {m:un vide-grenier}, {f:la seconde main}, {f:une réduction}, {m:un budget}, {f:une marque}.\n\nExemple : « J'aimerais acheter ce meuble de seconde main. »",
+"rzh": "**翻译：负责任地消费**\n\n| 结构 | 用法 | 例句 |\n| je voudrais / j'aimerais | 礼貌请求 | Je voudrais essayer ce produit. 我想试试这个产品。 |\n| pourriez-vous + 不定式 | 礼貌请求 | Pourriez-vous me faire une réduction ? 您能给我打个折吗？ |\n| parce que / car / comme | 原因 | Comme c'est bio, c'est un peu plus cher. 因为是有机的，所以贵一点。 |\n| donc / alors | 结果 | C'est cassé, donc je le répare. 它坏了，所以我修好它。 |\n\n词汇：{m:un produit} 产品、{m:un emballage} 包装、{m:un déchet} 垃圾、{m:le recyclage} 回收、{f:l'occasion} 二手、{m:un vide-grenier} 旧货市场、{f:la seconde main} 二手、{f:une réduction} 折扣、{m:un budget} 预算、{f:une marque} 品牌。\n\n例句：« J'aimerais acheter ce meuble de seconde main. »（我想买这件二手家具。）",
+"exo": [
+{
+"q": "___",
+"a": "Je voudrais acheter ce sac de seconde main ; pourriez-vous me faire une réduction ?",
+"alt": [
+"J'aimerais acheter ce sac d'occasion ; est-ce que vous pourriez baisser le prix ?",
+"Je voudrais ce sac de seconde main : vous pourriez me faire un prix ?"
+],
+"zh": "我想买这个二手包，您能给我便宜一点吗？"
+},
+{
+"q": "___",
+"a": "Comme il y a trop d'emballages, nous devrions acheter moins de produits.",
+"alt": [
+"Parce qu'il y a trop d'emballages, il vaut mieux acheter moins.",
+"Il y a trop d'emballages, donc nous devrions consommer moins."
+],
+"zh": "因为包装太多了，所以我们应该少买一些产品。"
+},
+{
+"q": "___",
+"a": "Ce produit est local et bio, donc il est un peu cher.",
+"alt": [
+"Comme ce produit est local et bio, il coûte un peu plus cher.",
+"Ce produit est fabriqué localement et il est bio ; c'est pour cela qu'il est un peu cher."
+],
+"zh": "这个产品是本地生产的，而且是有机的，所以有点贵。"
+},
+{
+"q": "___",
+"a": "Nous devrions recycler nos déchets au lieu de les jeter.",
+"alt": [
+"Il vaut mieux recycler les déchets que de les jeter.",
+"On devrait trier nos déchets plutôt que de les jeter."
+],
+"zh": "我们应该回收垃圾，而不是把它们扔掉。"
+},
+{
+"q": "___",
+"a": "Si cet objet ancien peut encore être réparé, tu ne devrais pas le jeter.",
+"alt": [
+"Si tu peux encore réparer cet objet, il ne faut pas le jeter.",
+"Cet objet d'occasion peut encore être réparé : tu ne devrais pas le jeter."
+],
+"zh": "如果这件旧东西还能修，你就不该把它扔掉。"
+},
+{
+"q": "___",
+"a": "Au vide-grenier, j'ai trouvé une étagère de seconde main très bon marché, donc je n'ai pas acheté de neuf.",
+"alt": [
+"J'ai trouvé une étagère d'occasion pas chère au vide-grenier, alors je n'en ai pas acheté une neuve.",
+"Comme j'ai trouvé une étagère d'occasion très bon marché au vide-grenier, j'ai économisé de l'argent."
+],
+"zh": "在旧货市场，我找到一个很便宜的二手书架，所以我没有买新的。"
+}
+]
+},
+{
+"id": "t-a2u10",
+"lvl": "A2",
+"ch": 27,
+"theme": "Le voyage",
+"tfr": "Traduire : Le voyage",
+"tzh": "翻译：旅行",
+"rfr": "**Traduire : raconter un voyage**\n\n| Structure | Emploi | Exemple |\n| passé composé | événement | Nous sommes partis au Japon. |\n| imparfait | décor, circonstance | Il pleuvait à l'aéroport. |\n| y | remplacer un lieu | J'y vais chaque année. |\n| à / en / au / aux | ville, pays | à Paris · en France · au Japon · aux États-Unis |\n\nConnecteurs : **d'abord**, **ensuite**, **puis**, **enfin**.\n\nVocabulaire : {m:un passeport}, {f:une carte d'embarquement}, {m:un aller-retour}, {f:une escale}, {m:un hôtel}, {f:une auberge de jeunesse}, {m:un camping}, {m:un retard}.\n\nExemple : « D'abord, nous avons pris un taxi, puis nous avons embarqué. »",
+"rzh": "**翻译：讲述旅行**\n\n| 结构 | 用法 | 例句 |\n| 复合过去时 | 事件 | Nous sommes partis au Japon. 我们去了日本。 |\n| 未完成过去时 | 背景、情况 | Il pleuvait à l'aéroport. 机场当时在下雨。 |\n| y | 代替地点 | J'y vais chaque année. 我每年都去那里。 |\n| à / en / au / aux | 城市、国家 | à Paris · en France · au Japon · aux États-Unis |\n\n连接词：**d'abord**、**ensuite**、**puis**、**enfin**。\n\n词汇：{m:un passeport} 护照、{f:une carte d'embarquement} 登机牌、{m:un aller-retour} 往返票、{f:une escale} 中转、{m:un hôtel} 酒店、{f:une auberge de jeunesse} 青年旅舍、{m:un camping} 露营地、{m:un retard} 延误。\n\n例句：« D'abord, nous avons pris un taxi, puis nous avons embarqué. »（我们先坐出租车，然后登机。）",
+"exo": [
+{
+"q": "___",
+"a": "L'été dernier, nous sommes d'abord allés au Japon, puis nous sommes allés en France.",
+"alt": [
+"L'été dernier, nous avons d'abord visité le Japon, ensuite la France.",
+"L'été dernier, nous sommes partis au Japon, puis en France."
+],
+"zh": "去年夏天，我们先去了日本，然后去了法国。"
+},
+{
+"q": "___",
+"a": "Quand je suis arrivé à l'aéroport, il pleuvait et l'avion avait deux heures de retard.",
+"alt": [
+"Quand je suis arrivé à l'aéroport, il pleuvait et l'avion était en retard de deux heures.",
+"À mon arrivée à l'aéroport, il pleuvait ; l'avion avait deux heures de retard."
+],
+"zh": "我到机场时，天在下雨，飞机晚点了两个小时。"
+},
+{
+"q": "___",
+"a": "D'abord, nous avons pris une chambre à l'hôtel, ensuite nous avons visité la vieille ville.",
+"alt": [
+"D'abord, nous nous sommes installés à l'hôtel, puis nous avons visité le vieux quartier.",
+"Nous avons d'abord réservé une chambre à l'hôtel, ensuite nous sommes allés visiter la vieille ville."
+],
+"zh": "我们先在酒店订了房间，然后去参观了老城区。"
+},
+{
+"q": "___",
+"a": "Je vais à Paris chaque année ; j'aime beaucoup cette ville, donc j'y vais souvent.",
+"alt": [
+"Chaque année, je vais à Paris : j'adore cette ville, alors j'y retourne souvent.",
+"Je visite Paris tous les ans et, comme j'aime cette ville, j'y passe souvent."
+],
+"zh": "我每年都去巴黎；我很喜欢这座城市，所以我经常去那里。"
+},
+{
+"q": "___",
+"a": "Elle est restée trois semaines aux États-Unis, puis elle a pris l'avion pour le Canada.",
+"alt": [
+"Elle a passé trois semaines aux États-Unis, ensuite elle est allée au Canada en avion.",
+"Après trois semaines aux États-Unis, elle a pris l'avion pour aller au Canada."
+],
+"zh": "她在美国待了三个星期，然后坐飞机去了加拿大。"
+},
+{
+"q": "___",
+"a": "Notre vol fait escale à Istanbul ; l'arrêt dure deux heures.",
+"alt": [
+"Nous avons une escale de deux heures à Istanbul.",
+"Notre vol passe par Istanbul et nous y attendons deux heures."
+],
+"zh": "我们的航班在伊斯坦布尔转机，中途停留两个小时。"
+}
+]
+},
+{
+"id": "t-a2u11",
+"lvl": "A2",
+"ch": 28,
+"theme": "Le travail",
+"tfr": "Traduire : Le travail",
+"tzh": "翻译：工作",
+"rfr": "**Traduire : parler du travail**\n\n| Structure | Emploi | Exemple |\n| gérondif (en + -ant) | manière, simultanéité | Elle apprend en regardant des films. |\n| pronom COD au passé composé | remplacer un objet | Je les ai lus. |\n| pronom COI au passé composé | remplacer à + personne | Je lui ai téléphoné. |\n| depuis / ça fait… que | durée qui continue | Je travaille ici depuis trois ans. |\n\nVocabulaire : {m:un CV}, {f:une lettre de motivation}, {m:un entretien}, {m:un poste}, {m:un contrat}, {m:un salaire}, {f:une réunion}, {m:le télétravail}, {p:les congés}.\n\nExemple : « En préparant mon CV, j'ai repensé à mes compétences. »",
+"rzh": "**翻译：谈工作**\n\n| 结构 | 用法 | 例句 |\n| 副动词（en + -ant） | 方式、同时 | Elle apprend en regardant des films. 她通过看电影学习。 |\n| 复合过去时中的 COD 代词 | 代替宾语 | Je les ai lus. 我读过了。 |\n| 复合过去时中的 COI 代词 | 代替 à + 人 | Je lui ai téléphoné. 我给他打了电话。 |\n| depuis / ça fait… que | 持续至今 | Je travaille ici depuis trois ans. 我在这里工作三年了。 |\n\n词汇：{m:un CV} 简历、{f:une lettre de motivation} 求职信、{m:un entretien} 面试、{m:un poste} 职位、{m:un contrat} 合同、{m:un salaire} 工资、{f:une réunion} 会议、{m:le télétravail} 远程办公、{p:les congés} 假期。\n\n例句：« En préparant mon CV, j'ai repensé à mes compétences. »（准备简历时，我重新思考了自己的能力。）",
+"exo": [
+{
+"q": "___",
+"a": "Je prépare ma lettre de motivation en écoutant de la musique.",
+"alt": [
+"J'écoute de la musique en préparant ma lettre de motivation.",
+"En écoutant de la musique, je prépare ma lettre de motivation."
+],
+"zh": "我一边听音乐一边准备我的求职信。"
+},
+{
+"q": "___",
+"a": "Elle a amélioré son français en regardant des films français, puis elle a obtenu ce poste.",
+"alt": [
+"Elle a progressé en français en regardant des films français, ensuite elle a décroché ce poste.",
+"C'est en regardant des films français qu'elle a amélioré son français ; après, elle a eu ce poste."
+],
+"zh": "她通过看法国电影提高了法语，然后得到了这个职位。"
+},
+{
+"q": "___",
+"a": "Je lui ai téléphoné et je lui ai envoyé un e-mail, mais il n'a pas répondu.",
+"alt": [
+"Je l'ai appelé et je lui ai écrit un e-mail, mais il n'a pas répondu.",
+"Je lui ai passé un coup de fil et envoyé un e-mail, mais il ne m'a pas répondu."
+],
+"zh": "我给他打了电话，也给他发了邮件，但他没有回复。"
+},
+{
+"q": "___",
+"a": "J'ai rencontré ces candidats hier et j'ai déjà lu leurs CV.",
+"alt": [
+"Ces candidats, je les ai rencontrés hier, et j'ai déjà lu leurs CV.",
+"Je les ai rencontrés hier et j'ai déjà lu leurs CV."
+],
+"zh": "这些应聘者我昨天见过了，他们的简历我也已经看过了。"
+},
+{
+"q": "___",
+"a": "Je travaille dans cette entreprise depuis trois ans et j'aime beaucoup mes collègues.",
+"alt": [
+"Ça fait trois ans que je travaille dans cette entreprise et mes collègues me plaisent beaucoup.",
+"Il y a trois ans que je travaille ici ; j'apprécie beaucoup mes collègues."
+],
+"zh": "我在这家公司工作了三年，我很喜欢我的同事。"
+},
+{
+"q": "___",
+"a": "J'ai écrit ces lettres de motivation hier soir et je les ai envoyées ce matin.",
+"alt": [
+"Ces lettres de motivation, je les ai écrites hier soir et je les ai envoyées ce matin.",
+"Hier soir, j'ai écrit mes lettres de motivation ; je les ai postées ce matin."
+],
+"zh": "这些求职信是我昨晚写的，今天早上我把它们寄出去了。"
+}
+]
+},
+{
+"id": "t-a2u12",
+"lvl": "A2",
+"ch": 29,
+"theme": "La nature",
+"tfr": "Traduire : La nature",
+"tzh": "翻译：自然",
+"rfr": "**Traduire : protéger la nature**\n\n| Structure | Emploi | Exemple |\n| il faut / on doit + infinitif | obligation | Il faut protéger la forêt. |\n| il ne faut pas / il est interdit de | interdiction | Il est interdit de faire du feu. |\n| pour / afin de + infinitif | but | Nous plantons des arbres pour sauver les oiseaux. |\n| le plus de / le moins de + nom | superlatif | C'est la région qui a le plus de pluie. |\n\nVocabulaire : {f:la montagne}, {f:la forêt}, {m:un lac}, {f:une rivière}, {m:un désert}, {f:une île}, {f:la campagne}, {f:la côte}, {f:la pollution}, {m:le climat}.\n\nExemple : « Il faut trier les déchets pour préserver la planète. »",
+"rzh": "**翻译：保护自然**\n\n| 结构 | 用法 | 例句 |\n| il faut / on doit + 不定式 | 义务 | Il faut protéger la forêt. 必须保护森林。 |\n| il ne faut pas / il est interdit de | 禁止 | Il est interdit de faire du feu. 禁止生火。 |\n| pour / afin de + 不定式 | 目的 | Nous plantons des arbres pour sauver les oiseaux. 我们种树救鸟。 |\n| le plus de / le moins de + 名词 | 最高级 | C'est la région qui a le plus de pluie. 这是雨水最多的地区。 |\n\n词汇：{f:la montagne} 山、{f:la forêt} 森林、{m:un lac} 湖、{f:une rivière} 河、{m:un désert} 沙漠、{f:une île} 岛、{f:la campagne} 乡村、{f:la côte} 海岸、{f:la pollution} 污染、{m:le climat} 气候。\n\n例句：« Il faut trier les déchets pour préserver la planète. »（必须垃圾分类以保护地球。）",
+"exo": [
+{
+"q": "___",
+"a": "Nous devons protéger la forêt et il ne faut pas jeter nos déchets par terre.",
+"alt": [
+"On doit protéger la forêt et il est interdit de jeter des déchets par terre.",
+"Il faut protéger la forêt ; on ne doit pas jeter de déchets dans la nature."
+],
+"zh": "我们必须保护森林，不能把垃圾扔在地上。"
+},
+{
+"q": "___",
+"a": "Il est interdit de faire du feu ici, car il y a un risque d'incendie de forêt.",
+"alt": [
+"Il ne faut pas faire de feu ici, parce qu'un incendie de forêt est possible.",
+"Faire du feu est interdit ici, car cela peut provoquer un incendie."
+],
+"zh": "这里禁止生火，因为有引发森林火灾的危险。"
+},
+{
+"q": "___",
+"a": "Pour réduire la pollution, nous devrions prendre plus souvent le vélo.",
+"alt": [
+"Afin de réduire la pollution, il vaut mieux utiliser le vélo plus souvent.",
+"Nous devrions faire plus de vélo pour réduire la pollution."
+],
+"zh": "为了减少污染，我们应该多骑自行车。"
+},
+{
+"q": "___",
+"a": "Cette région est celle qui reçoit le plus de pluie en France.",
+"alt": [
+"C'est la région de France où il y a le plus de pluie.",
+"Cette région est la plus pluvieuse de France."
+],
+"zh": "这个地区是法国雨水最多的地区。"
+},
+{
+"q": "___",
+"a": "C'est sur cette île qu'il y a le plus d'espèces animales.",
+"alt": [
+"Cette île est celle qui compte le plus d'espèces animales.",
+"Il y a plus d'espèces animales sur cette île que partout ailleurs."
+],
+"zh": "这个岛上的动物种类最多。"
+},
+{
+"q": "___",
+"a": "Nous devons planter des arbres pour empêcher la disparition des espèces.",
+"alt": [
+"Il faut planter des arbres afin de protéger les espèces en danger.",
+"Pour éviter la disparition des animaux, nous devons planter des arbres."
+],
+"zh": "我们应该种树，以免物种消失。"
+}
+]
+},
+{
+"id": "g-pc-etre-a1",
+"ch": 16,
+"lvl": "A1",
+"tfr": "Le passé composé avec être",
+"tzh": "以 être 作助动词的复合过去时",
+"theme": "",
+"rfr": "Le passé composé avec être\n| Personne | Auxiliaire | Exemple (masculin / féminin) |\n| je | suis | je suis allé / allée |\n| tu | es | tu es parti / partie |\n| il / elle | est | il est venu / elle est venue |\n| nous | sommes | nous sommes arrivés / arrivées |\n| vous | êtes | vous êtes restés / restées |\n| ils / elles | sont | ils sont sortis / elles sont sorties |\n\n**Verbes avec être** : aller, venir, partir, arriver, rester, tomber, naître, mourir, entrer, sortir, monter, descendre (sens intransitif) + les verbes pronominaux (se lever, se coucher...).\n\n**Accord** : le participe passé s'accorde avec le sujet : elle est **partie**, ils sont **partis**, elles sont **parties**.\n\n**Exemples** : Hier, je **suis allé** à la plage. / Nous **nous sommes levés** à huit heures.",
+"rzh": "以 être 作助动词的复合过去时\n| 人称 | 助动词 | 例句（阳性 / 阴性） |\n| je | suis | je suis allé / allée 我去了 |\n| tu | es | tu es parti / partie 你走了 |\n| il / elle | est | il est venu 他来了 / elle est venue 她来了 |\n| nous | sommes | nous sommes arrivés / arrivées 我们到了 |\n| vous | êtes | vous êtes restés / restées 你们留下了 |\n| ils / elles | sont | ils sont sortis 他们出去了 / elles sont sorties 她们出去了 |\n\n**用 être 的动词**：aller（去）、venir（来）、partir（离开）、arriver（到达）、rester（留下）、tomber（摔倒）、naître（出生）、mourir（去世）、entrer（进入）、sortir（出去）、monter（上去）、descendre（下去，不及物），以及代动词（se lever 起床、se coucher 睡觉等）。\n\n**配合**：过去分词和主语配合：elle est **partie**（她走了）、ils sont **partis**（他们走了）、elles sont **parties**（她们走了）。\n\n**例句**：Hier, je **suis allé** à la plage. 昨天我去了海滩。/ Nous **nous sommes levés** à huit heures. 我们八点起床了。",
+"exo": [
+{
+"q": "L'été dernier, je ___ en France. (aller) [je · m.]",
+"a": "suis allé",
+"alt": [],
+"zh": "去年夏天我去了法国。"
+},
+{
+"q": "Nous ___ à la montagne. (monter) [nous · pl.]",
+"a": "sommes montés",
+"alt": [
+"sommes montées"
+],
+"zh": "我们上了山。"
+},
+{
+"q": "Elle ___ à la gare à midi. (arriver) [elle · f.]",
+"a": "est arrivée",
+"alt": [],
+"zh": "她中午到了火车站。"
+},
+{
+"q": "Ils ___ en vacances hier. (partir) [ils · m. pl.]",
+"a": "sont partis",
+"alt": [],
+"zh": "他们昨天去度假了。"
+},
+{
+"q": "Elles ___ au bord de la mer. (rester) [elles · f. pl.]",
+"a": "sont restées",
+"alt": [],
+"zh": "她们留在海边。"
+},
+{
+"q": "Tu ___ hier soir ? (sortir) [tu · m.]",
+"a": "es sorti",
+"alt": [],
+"zh": "你昨晚出去了吗？"
+},
+{
+"q": "Pendant les vacances, je ___ à sept heures. (se lever) [je · f.]",
+"a": "me suis levée",
+"alt": [],
+"zh": "假期里我七点起床。"
+},
+{
+"q": "Vous ___ à la fête ? (venir) [vous · pl.]",
+"a": "êtes venus",
+"alt": [
+"êtes venues"
+],
+"zh": "你们来参加聚会了吗？"
 }
 ]
 }

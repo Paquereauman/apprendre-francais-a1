@@ -14,6 +14,13 @@ git checkout main            # revenir à la dernière version
 
 ---
 
+## v7.8 — 2026-12-11 — Cohérence A1 + A2, cours A2 complets
+
+- Menu : l'onglet « Prononciation » n'affiche plus « Ressources ».
+- A2 : cours des 12 unités en tableaux avec indices, une fiche de traduction par unité, fiches illustrées (unités 1, 3, 4 ; les autres suivront).
+- Nouveaux cours : passé composé avec être (ch. 16), conjugaison complète être/avoir, impératifs irréguliers, qu'est-ce que, l'heure (midi et demi, moins dix), verbes pronominaux, imparfait/passé composé, superlatif, pronom devant l'infinitif, impératif + en.
+- Vérification de cohérence en deux passes (exercices et vocabulaire, A1 + A2) : réponses acceptées, traductions chinoises et emoji corrigés (Assieds-toi, police, hanche, chambre, armoire, porc, céréales…).
+
 ## v7.7 — 2026-12-11 — Exercice « Écoute et clique sur la bonne image »
 - Nouveau type d'exercice dans chaque chapitre (A1 et A2) : on entend et on voit le mot, on clique sur le bon dessin parmi 4 ; 10 questions, score enregistré (tuile 🎧).
 
