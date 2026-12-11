@@ -14,6 +14,10 @@ git checkout main            # revenir à la dernière version
 
 ---
 
+## v7.5 — 2026-12-11 — Grammaire dans le Parcours, bouton Prononciation
+- Carte « Grammaire » dans le Parcours (fiches illustrées et exercices) ; fil d'Ariane Parcours › Grammaire.
+- Le bouton « Ressources » de la barre du bas devient « Prononciation ».
+
 ## v7.4 — 2026-12-11 — Fiches de grammaire et exercices à trous
 - 29 fiches (13 A1, 15 A2, 1 B1) avec exercices à compléter et correction automatique (234 phrases).
 - Fiches illustrées : la ville, prépositions de lieu et de temps, impératif, passé composé avec avoir / être, subjonctif (B1).

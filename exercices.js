@@ -20,8 +20,8 @@ window.exoTiles=function(n){return EX().filter(f=>f.ch===n+1).map(f=>{const p=be
 
 let F=null,FROM="home";
 window.ficheOpen=function(id,from){const f=EX().find(x=>x.id===id);if(!f)return;F=f;FROM=from||FROM;cur=window.ficheOpen;cat=null;head();
-  const back=FROM==="gram"?[["Ressources · 资源","resourcesPage"],["Grammaire · 语法","grammarPage"]]:FROM==="a2page"?[["🎓 A2","a2page"]]:[];
-  crumb([["🏠 Parcours · 路径","home"],...back.map(([t,g])=>[XL(t),g]),[H(f.tfr)]]);
+  const back=FROM==="gram"?[["Grammaire · 语法","grammarPage"]]:FROM==="a2page"?[["🎓 A2","a2page"]]:[];
+  crumb([[XL("🏠 Parcours · 路径"),"home"],...back.map(([t,g])=>[XL(t),g]),[H(f.tfr)]]);
   const zh=typeof UI!=="function"||UI()!=="fr";
   $.innerHTML=`<div class="hm exo">
    <div class="hm-card"><span class="cm-pill lv">${f.lvl}</span>${f.ch?` <small style="color:var(--mut)">${H(STEP(f.ch).split(" · ")[0])}</small>`:""}<h2 style="margin:6px 0 0">${H(f.tfr)}</h2>${zh&&f.tzh?`<div style="color:var(--mut)">${H(f.tzh)}</div>`:""}</div>

@@ -349,7 +349,7 @@ body.inquiz #bnav{display:none!important}@media(max-width:700px){body.inquiz{pad
 </style></head><body>
 <header><button id="backb" onclick="goBack()" style="display:none" aria-label="Retour">←</button><h1 onclick="home()">🥖 Je parle baguette <small style="font-weight:600;opacity:.85;margin-left:6px">我说法棍</small></h1><span id="xp"></span><span id="streak" onclick="giftCal()" style="cursor:pointer" title="Calendrier · 日历"></span><span id="cld"></span><button id="rkb" onclick="rankPage()" aria-label="Classement">🏆<span class="t">Classement · 排行</span></button><button id="abtb" onclick="teamPage()" aria-label="Qui sommes-nous">ℹ️<span class="t">Qui sommes-nous · 关于</span></button><button id="admb" style="display:none" onclick="adminPage()" aria-label="Administration">🛡️ Admin</button><button id="prfb" onclick="profClick()"></button><button id="lng" onclick="cycLang()"></button><button id="spd" onclick="cycSpd()"></button></header><div id="hp"><i></i></div>
 <div id="crumb"></div><div id="app"></div>
-<nav id="bnav"><button data-k="home" onclick="home()"><i>🏠</i><small>Parcours · 路径</small></button><button data-k="res" onclick="resourcesPage()"><i style="gap:0"><span style="font-size:.8em">📘</span><span style="font-size:.8em;margin-left:-2px">🗣️</span></i><small>Ressources · 资源</small></button><button data-k="comm" onclick="forumPage()"><i>💬</i><small>Communauté · 社区</small></button><button data-k="me" onclick="profClick()"><i>👤</i><small>Profil · 我</small></button></nav>
+<nav id="bnav"><button data-k="home" onclick="home()"><i>🏠</i><small>Parcours · 路径</small></button><button data-k="res" onclick="location.href='prononciation/'"><i>🗣️</i><small>Prononciation · 发音</small></button><button data-k="comm" onclick="forumPage()"><i>💬</i><small>Communauté · 社区</small></button><button data-k="me" onclick="profClick()"><i>👤</i><small>Profil · 我</small></button></nav>
 <div class="modal" id="lang"><div class="box" style="text-align:center"><h3>🌐 Langue du menu · 菜单语言</h3><p style="color:var(--mut)">Tu pourras la changer à tout moment avec le bouton 🌐. · 之后可随时用 🌐 按钮更改。</p>
 <button class="langb" onclick="setLang('fr')">🇫🇷 Français</button><button class="langb" onclick="setLang('zh')">🇨🇳 中文</button><button class="langb" onclick="setLang('both')">🇫🇷 + 🇨🇳 Français + 中文</button></div></div>
 <div class="modal" id="me"><div class="box rpgp">
@@ -400,7 +400,7 @@ body.inquiz #bnav{display:none!important}@media(max-width:700px){body.inquiz{pad
 <script src="data-fr-verbes.js?v=20261211"></script>
 <script src="data-fr-a2.js?v=20261206"></script>
 <script src="exercices-data.js?v=1"></script>
-<script src="exercices.js?v=1"></script>
+<script src="exercices.js?v=2"></script>
 <script src="audio-fr/map.js?v=20261211b"></script>
 <script>
 const $=document.getElementById("app");
@@ -508,7 +508,7 @@ function home(){cur=home;cat=null;head();crumb([]);const st=stats(),T=timerInfo(
   $.innerHTML=`<div class="homegrid"><div class="hm"><div class="hm-top"><img class="hm-banner" src="img-ill/banniere.svg?v=654" alt="Je parle baguette · 我说法棍" width="384" height="303">${syncBanner()||`<div class="hm-sync hm-greet"><div><b>👋 Bonjour${PNAME?" "+esc(PNAME):""} ! · 你好！</b><div class="hm-sub" style="margin:0">On continue le français aujourd'hui ? · 今天继续学法语吧？</div></div></div>`}</div><div class="hm-stats"><div class="hm-card hm-me"><div class="hm-lab">Niveau · 等级</div><div class="hm-val">Niveau ${L} · ${L}级 <small>⭐ ${S.xp} XP</small></div>${bar((S.xp-lo)/(hi-lo)*100)}</div>
   <div class="hm-card"><div class="hm-lab">Aujourd'hui · 今天</div><div class="hm-val">${dn}<small> / ${gd} mots · 个词</small></div>${bar(dn/gd*100)}<div class="hm-sub" onclick="giftCal()" style="cursor:pointer">🔥 ${S.streak||0} jour${S.streak>1?"s":""} de suite · 连续${S.streak||0}天 📅</div></div>
   <div class="hm-card" onclick="plan()" style="cursor:pointer"><div class="hm-lab">Parcours A1 + A2 · A1+A2路径</div><div class="hm-val">${Math.round(st.all)} %<small> · ${st.done}/${st.n} chapitres · 章</small></div>${bar(st.all)}<div class="hm-sub">${sub}</div></div></div>
-  ${questHtml()}<div class="hm-acts">${acts}<div class="hm-act" onclick="a2page()"><span style="font-size:1.4rem">🎓</span><div>Niveau A2 · A2级别<small>12 chapitres, page à part · 12章，独立页面</small></div></div><div class="hm-act" onclick="plan()"><span style="font-size:1.4rem">📊</span><div>Mon plan · 我的计划<small>quiz de chaque chapitre, échéance · 各章测验与期限</small></div></div></div>`+
+  ${questHtml()}<div class="hm-acts">${acts}<div class="hm-act" onclick="a2page()"><span style="font-size:1.4rem">🎓</span><div>Niveau A2 · A2级别<small>12 chapitres, page à part · 12章，独立页面</small></div></div><div class="hm-act" onclick="grammarPage()"><span style="font-size:1.4rem">📘</span><div>Grammaire · 语法<small>fiches illustrées et exercices · 图解卡片与练习</small></div></div><div class="hm-act" onclick="plan()"><span style="font-size:1.4rem">📊</span><div>Mon plan · 我的计划<small>quiz de chaque chapitre, échéance · 各章测验与期限</small></div></div></div>`+
   STEPS.map((x,n)=>n<A2N?chSec(n):"").join("")+`</div></div>`;illFit()}
 const A2N=17;
 function chSec(n){const [t,ids]=STEPS[n];return`<section class="hm-sec ill-host ill-top p-${["sit","peek","back"][n%3]}" style="--sc:${CHC[n%CHC.length]}"><img class="ill ${["sit","peek","back"][n%3]}" src="img-ill/ch${String(n+1).padStart(2,"0")}.svg?v=${n<A2N?652:711}" alt="" loading="lazy" height="84"><h2><span class="hm-n">${n<A2N?n+1:n-A2N+1}</span>${t}<small>${PNAME?(chB(n)>=80?"✅ ":"")+chB(n)+" %":"🔒"}</small></h2><div class="hm-grid">${STEPS[n][1].map(tile).join("")}${window.exoTiles?exoTiles(n):""}${chTile(n)}</div></section>`}
@@ -1126,7 +1126,7 @@ function setMsgBadge(n){const i=document.querySelector('#bnav button[data-k="com
 let MSGN=0;const TITLE0=document.title;
 function msgNotify(n){setMsgBadge(n);document.title=n?"("+n+") "+TITLE0:TITLE0;if(n>MSGN&&MSGN>=0&&cur!==msgThread)toast("💬 Nouveau message · 新消息");MSGN=n}
 async function msgPoll(){if(!PNAME){msgNotify(0);return}try{const r=await fetch(msgApi("list"),{cache:"no-store"});if(r.ok){const j=await r.json();msgNotify(j.unread|0)}}catch(e){}}
-setTimeout(()=>{const g=new URLSearchParams(location.search).get("go");if(g==="msg")msgPage();else if(g==="comm")forumPage();else if(g==="res")resourcesPage();else if(g==="rank")rankPage();else if(g==="me")profClick()},700);setTimeout(()=>{MSGN=-1;msgPoll().then(()=>{if(MSGN<0)MSGN=0})},1500);setInterval(msgPoll,15000);
+setTimeout(()=>{const g=new URLSearchParams(location.search).get("go");if(g==="msg")msgPage();else if(g==="comm")forumPage();else if(g==="res")location.href="prononciation/";else if(g==="rank")rankPage();else if(g==="me")profClick()},700);setTimeout(()=>{MSGN=-1;msgPoll().then(()=>{if(MSGN<0)MSGN=0})},1500);setInterval(msgPoll,15000);
 const msgWhen=t=>{const d=new Date(t*1000),n=new Date();return d.toLocaleString(UI()==="zh"?"zh-CN":"fr-FR",d.toDateString()===n.toDateString()?{hour:"2-digit",minute:"2-digit"}:{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})};
 const msgNeedLogin=()=>{$.innerHTML=`<div class="hm"><h2>💬 Messages · 消息</h2><div class="hm-card">Connecte-toi pour écrire aux autres élèves. · 登录后即可给其他学生发消息。<div class="nav"><button onclick="profOpen()">👤 Connexion · 登录</button></div></div></div>`};
 function msgAv(u,px){px=px||44;const a=u&&u.av;if(a&&!Array.isArray(a)&&a.sty!==undefined&&typeof avSVG==="function"){try{const f=avDone(a)?a:Object.assign(avStart(),a);return`<span class="mt-av" style="width:${px}px;height:${px}px">${avSVG(f,px*2,{vb:AVCROP.icon,lite:1})}</span>`}catch(e){}}return`<span class="mt-emo" style="width:${px}px;height:${px}px;font-size:${Math.round(px*.62)}px">${escH((u&&u.emo)||"🙂")}</span>`}
@@ -1868,5 +1868,5 @@ async function rankPage(){cur=rankPage;cat=null;head();crumb([["🏠 Parcours ·
 try{speechSynthesis.getVoices()}catch(e){}
 touchStreak();home();loc(document.body);accLoad();setTimeout(giftCheck,3500);pull();admStatus();loadClasses();loadQV();if(!S.uiChosen)langOpen();
 </script><script>try{if("serviceWorker"in navigator&&location.protocol==="https:")addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}catch(e){}</script>
-<script src="community.js?v=664"></script>
+<script src="community.js?v=665"></script>
 </body></html>
