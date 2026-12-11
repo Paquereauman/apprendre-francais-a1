@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72 88 428 424" width="428" height="424">
+<g transform="translate(190 340) scale(0.76) rotate(-5)">
+  <defs><clipPath id="a2m26"><rect x="-92" y="-170" width="184" height="350" rx="92"/></clipPath></defs>
+  <rect x="-60" y="160" width="50" height="36" rx="18" fill="#22304a"/><rect x="10" y="160" width="50" height="36" rx="18" fill="#22304a"/>
+  <path d="M-82 20 Q-130 -10 -128 -70" fill="none" stroke="#e8892c" stroke-width="28" stroke-linecap="round"/>
+  <g clip-path="url(#a2m26)">
+    <rect x="-92" y="-170" width="184" height="350" fill="#ffb347"/>
+    <rect x="44" y="-170" width="60" height="350" fill="#f29a32"/>
+    <rect x="-72" y="-130" width="18" height="90" rx="9" fill="#ffd28a"/>
+    <rect x="-92" y="10" width="184" height="104" fill="#ffffff"/>
+    <rect x="-92" y="28" width="184" height="12" fill="#1f5fd1"/><rect x="-92" y="56" width="184" height="12" fill="#1f5fd1"/><rect x="-92" y="84" width="184" height="12" fill="#1f5fd1"/>
+    <rect x="44" y="10" width="60" height="104" fill="#000" opacity=".07"/>
+    <rect x="-40" y="128" width="80" height="18" rx="9" fill="#ffd994" transform="rotate(-20 0 137)"/>
+  </g>
+  <path d="M-60 -70 Q-32 -104 -4 -70" fill="none" stroke="#2d2d2d" stroke-width="11" stroke-linecap="round"/><path d="M6 -70 Q34 -104 62 -70" fill="none" stroke="#2d2d2d" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="-62" cy="-28" rx="16" ry="10" fill="#ff7f8f" opacity=".75"/><ellipse cx="66" cy="-28" rx="16" ry="10" fill="#ff7f8f" opacity=".75"/>
+  <path d="M-14 -34 Q4 -2 22 -34 Z" fill="#8a2a1a"/><path d="M-6 -20 Q4 -11 14 -20 Q4 -27 -6 -20 Z" fill="#ff7a7a"/>
+  <path d="M-94 -6 Q0 16 94 -6 V20 Q0 42 -94 20 Z" fill="#ff4b4b"/>
+  <path d="M-94 14 Q0 36 94 14 V20 Q0 42 -94 20 Z" fill="#d93636"/>
+  <circle cx="-30" cy="22" r="12" fill="#ff4b4b"/>
+  <path d="M-36 30 L-56 74 L-34 74 L-26 34 Z" fill="#ff4b4b"/><path d="M-24 30 L-14 70 L4 62 L-18 30 Z" fill="#d93636"/>
+  <path d="M-100 -150 Q-92 -226 0 -226 Q98 -226 104 -154 Q0 -128 -100 -150 Z" fill="#1f5fd1"/>
+  <path d="M-100 -150 Q0 -128 104 -154 Q104 -142 100 -136 Q0 -114 -96 -134 Q-102 -140 -100 -150 Z" fill="#174ba8"/>
+  <path d="M-2 -226 Q4 -250 22 -250" fill="none" stroke="#1f5fd1" stroke-width="12" stroke-linecap="round"/>
+  <path d="M84 30 Q130 40 142 10" fill="none" stroke="#e8892c" stroke-width="28" stroke-linecap="round"/>
+  <g transform="translate(142 10)"><path d="M-20 14 V-6 Q-20 -24 0 -24 Q20 -24 20 -6 V14" fill="none" stroke="#a0673a" stroke-width="10" stroke-linecap="round"/><rect x="-44" y="12" width="88" height="102" rx="14" fill="#fff8ec"/><path d="M-44 92 H44 V100 Q44 114 30 114 H-30 Q-44 114 -44 100 Z" fill="#ffd994"/><path d="M-12 72 Q-12 42 16 42 Q16 72 -12 72 Z" fill="#58cc02"/><path d="M-12 72 Q-12 52 16 42" fill="none" stroke="#46a302" stroke-width="4" stroke-linecap="round"/></g><circle cx="142" cy="10" r="15" fill="#e8892c"/>
+</g>
+<g transform="translate(430 400)">
+  <circle cx="-32" cy="98" r="10" fill="#22304a"/><circle cx="32" cy="98" r="10" fill="#22304a"/>
+  <path d="M-56 -55 H56 L46 85 Q44 96 32 96 H-32 Q-44 96 -46 85 Z" fill="#58cc02"/>
+  <path d="M16 -55 H56 L46 85 Q44 96 32 96 H12 Z" fill="#46a302"/>
+  <rect x="-66" y="-76" width="132" height="24" rx="12" fill="#46a302"/>
+  <path d="M-17 6 A22 22 0 0 1 14 3" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/><path d="M20 11 L9 7 L19 -2 Z" fill="#ffffff"/>
+  <path d="M21 12 A22 22 0 0 1 8 41" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/><path d="M-2 43 L10 35 L8 47 Z" fill="#ffffff"/>
+  <path d="M-4 42 A22 22 0 0 1 -22 16" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/><path d="M-20 6 L-28 17 L-15 16 Z" fill="#ffffff"/>
+</g>
+<g transform="translate(430 175) rotate(18)">
+  <path d="M0 -54 Q52 -10 0 54 Q-52 -10 0 -54 Z" fill="#58cc02"/>
+  <path d="M0 -54 Q52 -10 0 54 Z" fill="#46a302"/>
+  <path d="M0 54 V-28 M0 16 L-18 -2 M0 -2 L16 -18" fill="none" stroke="#fff8ec" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path transform="translate(310 110)" d="M0 -18 Q3 -3 18 0 Q3 3 0 18 Q-3 3 -18 0 Q-3 -3 0 -18 Z" fill="#ffc800"/>
+</svg>

@@ -14,6 +14,11 @@ git checkout main            # revenir à la dernière version
 
 ---
 
+## v7.2 — 2026-12-11 — Illustrations A2
+
+- Une illustration de la mascotte baguette pour chacun des 12 chapitres A2 (`img-ill/ch18.svg` à `ch29.svg`), dans le style de l'A1 (dessinées avec Gemini).
+- Page A2 : chapitres numérotés de 1 à 12 ; cache `jpb-v7`.
+
 ## v7.1 — 2026-12-11 — Niveau A2 sur sa page, bonnes voix
 
 - **Page A2 à part** : l'accueil ne montre plus que les 17 chapitres A1 ; le bouton 🎓 « Niveau A2 » ouvre une page avec les 12 chapitres A2 et leur progression. Le fil d'Ariane et le retour d'une fiche A2 ramènent à cette page.
