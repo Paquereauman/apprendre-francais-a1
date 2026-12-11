@@ -14,6 +14,12 @@ git checkout main            # revenir à la dernière version
 
 ---
 
+## v7.4 — 2026-12-11 — Fiches de grammaire et exercices à trous
+- 29 fiches (13 A1, 15 A2, 1 B1) avec exercices à compléter et correction automatique (234 phrases).
+- Fiches illustrées : la ville, prépositions de lieu et de temps, impératif, passé composé avec avoir / être, subjonctif (B1).
+- Nouvelle fiche B1 « Le roi Avoir et le roi Être » : accord du participe passé, COD placé avant, exceptions.
+- Chaque fiche apparaît dans son chapitre et dans Ressources › Grammaire.
+
 ## v7.3 — 2026-12-11 — Chapitre 17 : tous les verbes du A1
 - Fiche « Les verbes du parcours » : être et avoir conjugués, puis les 56 verbes du 1er et du 2e groupe rencontrés dans les 17 chapitres (je porte, j'habite, je me lève…), rangés par thème.
 - Fiche « Les 23 verbes du 3e groupe » : aller, faire, prendre, vouloir, pouvoir… (infinitif + forme avec je).

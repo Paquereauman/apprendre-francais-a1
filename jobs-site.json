@@ -1,0 +1,74 @@
+[
+    {
+        "prompt":  "Wide 16:9 banner: the baguette mascot waving joyfully in front of a simple stylized Paris skyline with the Eiffel Tower on the left and a small Chinese pagoda and lanterns on the right, connected by a gentle arc, evoking a bridge between French and Chinese culture. Leave empty space in the center-top for a title. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere. Override: format wide 16:9, not square.",
+        "name":  "00-banniere"
+    },
+    {
+        "prompt":  "The baguette mascot greeting a cute Chinese dumpling character, both waving hello, small speech bubbles with only a heart and a smiley icon inside. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "01-salutations"
+    },
+    {
+        "prompt":  "The baguette mascot as a student sitting at a school desk with an open notebook and pencil, a blackboard behind with simple chalk doodles (no letters). Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "02-classe"
+    },
+    {
+        "prompt":  "The baguette mascot holding a birthday cake with candles, with a few floating question-mark shaped balloons and colorful number-free dice. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "03-age-questions"
+    },
+    {
+        "prompt":  "A family of baguette characters: two adult baguettes, a small child baguette and a croissant pet dog, standing together smiling, a small house in the background. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "04-famille"
+    },
+    {
+        "prompt":  "The baguette mascot standing next to a large wall calendar with blank colored squares, a sun and a moon icon, flipping a page. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "05-jours-mois"
+    },
+    {
+        "prompt":  "The baguette mascot pointing at a big round wall clock with hands but no digits, with gold coins stacked beside it. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "06-heure"
+    },
+    {
+        "prompt":  "The baguette mascot holding a red umbrella, with a sun, a cloud, raindrops and a small snowflake around it, split into four seasonal quarters. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "07-meteo"
+    },
+    {
+        "prompt":  "The baguette mascot in front of a mirror trying on a striped marinière sweater, with a clothes rack showing colorful shirts, a coat and shoes. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "08-vetements"
+    },
+    {
+        "prompt":  "The baguette mascot drawing a portrait on an easel; around it three simple friendly characters with different hair colors, heights and glasses. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "09-description"
+    },
+    {
+        "prompt":  "Cutaway view of a cozy small house with rooms (kitchen, bedroom, living room), the baguette mascot relaxing on a bed in the bedroom. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "10-maison"
+    },
+    {
+        "prompt":  "The baguette mascot as a waiter with a tray serving a table with cheese, a croissant, fruit, vegetables and a glass of juice in a small French bistro. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "11-restaurant"
+    },
+    {
+        "prompt":  "The baguette mascot pushing a shopping basket at an open-air market stall with fruits, vegetables, a cheese stall and a small bakery awning. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "12-courses"
+    },
+    {
+        "prompt":  "The baguette mascot sitting on a doctor\u0027s bench while a friendly doctor character with stethoscope checks it, a small first-aid kit and pill bottle nearby. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "13-medecin"
+    },
+    {
+        "prompt":  "The baguette mascot playing football, with a tennis racket, a bicycle and a guitar around it, energetic and joyful. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "14-sports"
+    },
+    {
+        "prompt":  "The baguette mascot holding a map at a city crossroads with a signpost (arrows only, no words), a bus, a metro entrance and small buildings. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "15-ville"
+    },
+    {
+        "prompt":  "The baguette mascot with a suitcase and sunglasses at an airport, an airplane in the sky, a beach with a parasol in the distance. Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "16-voyage"
+    },
+    {
+        "prompt":  "The baguette mascot as a superhero with a cape, juggling small colorful action icons (running shoe, speech bubble, fork, book, heart). Use the attached mascot (the baguette character with navy beret and red scarf) exactly as reference: same character, same flat vector style, clean outlines, soft rounded shapes, subtle shading, palette navy #22304a, blue #2f5fa8, red #e63946, gold #f4a300, green #2bb673, very light blue background #f3f7ff. Friendly, simple, uncluttered, suitable for a language-learning app card. Square 1:1. Absolutely no text, letters, numbers written as text or words anywhere.",
+        "name":  "17-verbes"
+    }
+]
