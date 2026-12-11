@@ -14,6 +14,9 @@ git checkout main            # revenir à la dernière version
 
 ---
 
+## v7.7 — 2026-12-11 — Exercice « Écoute et clique sur la bonne image »
+- Nouveau type d'exercice dans chaque chapitre (A1 et A2) : on entend et on voit le mot, on clique sur le bon dessin parmi 4 ; 10 questions, score enregistré (tuile 🎧).
+
 ## v7.6 — 2026-12-11 — Cours en tableaux, nouvelles fiches et images Gemini
 - Cours présentés en tableaux colorés (m. bleu, f. rose, pl. vert) avant chaque exercice.
 - Indices dans les exercices : genre du nom (m., f., pl., voyelle) et sens de l'article (je connais, je ne connais pas, une partie) ; traduction chinoise sous chaque phrase.
